@@ -92,8 +92,10 @@ test("accessibilità: pulsante con ARIA, chiusura, ripiego senza JavaScript e sa
     const k = TESTI_NAV[l];
     assert.match(html, new RegExp(`<button type="button" class="menu-tasto" data-menu-tasto aria-controls="${ID_MENU}" aria-expanded="false" aria-label="${k.apri}" hidden>`), `${l}: pulsante`);
     assert.match(html, new RegExp(`<a class="menu-tasto" id="${ID_APRI}" href="#${ID_MENU}" data-menu-ancora>`), `${l}: ancora senza JS`);
-    assert.match(menuDi(html), new RegExp(`<a class="menu-chiudi" href="#${ID_APRI}" data-menu-chiudi-ancora>`), `${l}: chiusura senza JS verso il pulsante della testata`);
-    assert.match(menuDi(html), /<button type="button" class="menu-chiudi" data-menu-chiudi hidden>/, `${l}: chiusura con JS`);
+    assert.match(menuDi(html), new RegExp(`<a class="menu-chiudi" href="#${ID_APRI}" data-menu-chiudi-ancora aria-label="${k.chiudi}">`), `${l}: chiusura senza JS verso il pulsante della testata`);
+    assert.match(menuDi(html), new RegExp(`<button type="button" class="menu-chiudi" data-menu-chiudi hidden aria-label="${k.chiudi}">`), `${l}: chiusura con JS`);
+    assert.match(menuDi(html), /class="menu-titolo" aria-hidden="true">Cartuccia Hub<\/p>/);
+    assert.equal((menuDi(html).match(/<span aria-hidden="true">✕<\/span><\/(?:a|button)>/g) || []).length, 2, `${l}: solo X visibile nei controlli di chiusura`);
     assert.match(menuDi(html), new RegExp(`<nav class="menu-nav" aria-label="${k.nav}">`), `${l}: etichetta nav`);
     for (const a of ["apri", "chiudi", "comprimi", "espandi"]) assert.ok(menuDi(html).includes(`data-${a}="${k[a]}"`), `${l}: testo ${a}`);
     assert.ok(html.indexOf('class="salta" href="#contenuto"') < html.indexOf("menu-laterale"), `${l}: il salto al contenuto deve precedere il menu`);
@@ -196,4 +198,11 @@ test("icone SVG: una per voce, sprite con i soli simboli usati, categorie nei co
   const js = fs.readFileSync(path.join(ROOT, "public", "navigazione.js"), "utf8");
   assert.match(js, /"focusin"[\s\S]*:focus-visible[\s\S]*mostraSuggerimento/, "suggerimento anche da tastiera");
   assert.match(js, /e\.key === "Escape" && !suggerimento\.hidden/, "suggerimento chiudibile con Escape");
+});
+
+test("selettore lingue: livello sopra gli articoli e lista scrollabile sui display piccoli", () => {
+  const css = fs.readFileSync(path.join(ROOT, "src", "navigazione.css"), "utf8");
+  assert.match(css, /\.testata:has\(\.lingue\[open\]\)\s*\{\s*z-index:\s*25/);
+  assert.match(css, /\.lingue ul\s*\{[^}]*overflow-y:\s*auto/);
+  assert.match(css, /@media \(max-width: 620px\)\s*\{[\s\S]*?\.testata\s*\{\s*position:\s*relative/);
 });
