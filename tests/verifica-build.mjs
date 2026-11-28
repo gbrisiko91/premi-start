@@ -1,4 +1,5 @@
 import fs from "node:fs";
+const sondaggioPagina = (l) => fs.readFileSync(`dist/${l === "it" ? "" : l + "/"}${R[l].seg.sondaggio}/index.html`, "utf8");
 import assert from "node:assert/strict";
 import matter from "gray-matter";
 import { LINGUE } from "../lingue.mjs";
@@ -94,7 +95,9 @@ for (const lingua of Object.keys(LINGUE)) {
 
   assert.ok(home.includes('class="flusso homepage-ultime"'), `Ultime notizie non evidenziate in homepage: ${lingua}`);
   assert.ok(home.indexOf('class="flusso homepage-ultime"') < home.indexOf('id="t-digest"'), `Ultime notizie troppo in basso: ${lingua}`);
-  assert.ok(home.indexOf('class="flusso homepage-ultime"') < home.indexOf('id="t-uscite"'), `Calendario prima delle notizie: ${lingua}`);
+  // Navigation Update: il calendario non è più un blocco della home; resta il collegamento, dopo le notizie.
+  const corpoHome = home.slice(home.indexOf('<main id="contenuto">'));
+  assert.ok(corpoHome.indexOf('class="flusso homepage-ultime"') < corpoHome.indexOf(`href="/${prefix}${R[lingua].seg.uscite}/"`), `Calendario prima delle notizie: ${lingua}`);
   const sezioniHome = ['homepage-ultime','t-digest','t-retro','t-archivio'];
   const collegamentiHome = [];
   for (let j = 0; j < sezioniHome.length; j++) {
@@ -108,7 +111,8 @@ for (const lingua of Object.keys(LINGUE)) {
     collegamentiHome.push(...matches);
   }
   assert.ok(new Set(collegamentiHome).size === collegamentiHome.length, `Articoli duplicati in homepage: ${lingua}`);
-  assert.ok(home.includes("mondi-griglia"), `Categorie assenti: ${lingua}`);
+  // Navigation Update: le categorie passano dalla griglia "Esplora il tuo mondo" al menu laterale.
+  for (const k of ["console", "pc", "retro", "industria"]) assert.ok(new RegExp(`class="menu-voce" href="/${prefix}[^"]+/${k}/" data-colore=`).test(home), `Categoria ${k} assente dal menu: ${lingua}`);
   assert.ok(home.includes("classifica-nota"), `Spiegazione Hype mancante: ${lingua}`);
   assert.ok(home.includes('id="t-indie"'), `Scoperta indie non presente in homepage: ${lingua}`);
   const indiePercorso = `${prefix}indie/index.html`;
@@ -169,7 +173,9 @@ for (const lingua of Object.keys(LINGUE)) {
 
   const uscite = fs.readFileSync(`dist/${prefix}${R[lingua].seg.uscite}/index.html`, "utf8");
   assert.ok(uscite.includes("data-conto") && uscite.includes("data-uscita="), `Calendario uscite incompleto: ${lingua}`);
-  assert.ok(home.includes("uscite-box") && home.includes("data-sondaggio"), `Uscite o sondaggio assenti dalla home: ${lingua}`);
+  // Navigation Update: calendario e voto vivono nelle loro pagine (controllate qui sopra e sotto); la home li richiama.
+  assert.ok(home.includes(`href="/${prefix}${R[lingua].seg.uscite}/"`) && home.includes(`href="/${prefix}${R[lingua].seg.sondaggio}/"`), `Uscite o sondaggio non raggiungibili dalla home: ${lingua}`);
+  assert.ok(sondaggioPagina(lingua).includes("data-sondaggio"), `Modulo del sondaggio assente: ${lingua}`);
   const sondaggio = fs.readFileSync(`dist/${prefix}${R[lingua].seg.sondaggio}/index.html`, "utf8");
   assert.ok(sondaggio.includes("data-sondaggi-dati") && sondaggio.includes('src="/sondaggio.js"'), `Sondaggio incompleto: ${lingua}`);
   assert.equal(home.includes('class="newsletter"'), lingua === "it", `Newsletter nella lingua sbagliata: ${lingua}`);
