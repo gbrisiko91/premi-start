@@ -109,3 +109,21 @@ test("senza JavaScript: il pannello si apre e il «Chiudi» porta al pulsante de
   assert.ok(page.url().endsWith("#menu-apri"));
   assert.equal(await page.isVisible('.menu-voce[href="/quiz/"]'), false);
 }, { javaScript: false }));
+
+test("selettore lingue sopra il carosello: tutte le voci raggiungibili anche su mobile", { skip: salta }, () => conBrowser(async (page, base) => {
+  for (const viewport of [{ width: 320, height: 568 }, { width: 390, height: 844 }, { width: 1440, height: 900 }]) {
+    await page.setViewportSize(viewport);
+    await page.goto(base + "/");
+    await page.click(".lingue summary");
+    const lista = page.locator(".lingue ul");
+    assert.equal(await lista.locator("a").count(), 9);
+    const ultimo = lista.locator("a").last();
+    await ultimo.scrollIntoViewIfNeeded();
+    const risultato = await ultimo.evaluate(el => {
+      const r = el.getBoundingClientRect();
+      const x = r.left + r.width / 2, y = r.top + r.height / 2;
+      return { davanti: el.contains(document.elementFromPoint(x, y)), inVista: y >= 0 && y < innerHeight };
+    });
+    assert.deepEqual(risultato, { davanti: true, inVista: true }, JSON.stringify(viewport));
+  }
+}));
