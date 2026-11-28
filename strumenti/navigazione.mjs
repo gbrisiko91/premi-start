@@ -120,7 +120,7 @@ export function renderNavigazione({ l, percorso, gruppi }) {
   // e si chiude con l'ancora interna. Con JavaScript le ancore lasciano il posto a veri pulsanti (navigazione.js).
   return `<aside class="menu-laterale" id="${ID_MENU}" data-menu aria-label="${esc(k.menu)}" data-apri="${esc(k.apri)}" data-chiudi="${esc(k.chiudi)}" data-comprimi="${esc(k.comprimi)}" data-espandi="${esc(k.espandi)}">
   <svg class="menu-sprite" aria-hidden="true" focusable="false">${[...usate].map((n) => `<symbol id="mi-${n}" viewBox="0 0 24 24"><path d="${ICONE_MENU[n]}"/></symbol>`).join("")}</svg>
-  <div class="menu-testa"><p class="menu-titolo" aria-hidden="true">${esc(k.menu)}</p><a class="menu-chiudi" href="#${ID_APRI}" data-menu-chiudi-ancora>${esc(k.chiudi)} <span aria-hidden="true">✕</span></a><button type="button" class="menu-chiudi" data-menu-chiudi hidden>${esc(k.chiudi)} <span aria-hidden="true">✕</span></button></div>
+  <div class="menu-testa"><p class="menu-titolo" aria-hidden="true">Cartuccia Hub</p><a class="menu-chiudi" href="#${ID_APRI}" data-menu-chiudi-ancora aria-label="${esc(k.chiudi)}"><span aria-hidden="true">✕</span></a><button type="button" class="menu-chiudi" data-menu-chiudi hidden aria-label="${esc(k.chiudi)}"><span aria-hidden="true">✕</span></button></div>
   <nav class="menu-nav" aria-label="${esc(k.nav)}">${blocchi}</nav>
 </aside>`;
 }
