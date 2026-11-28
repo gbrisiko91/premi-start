@@ -26,7 +26,7 @@ import { META_RUBRICHE } from "./strumenti/meta-rubriche.mjs";
 import { localizzaLinkArticoli } from "./strumenti/localizza-link-articoli.mjs";
 import { selezionaCarosello, urlImmagineSicuro, TESTI_CAROSELLO, FALLBACK_CAROSELLO, ROTAZIONE_MS } from "./strumenti/carosello-home.mjs";
 import { R, USCITE, SONDAGGI, NEWSLETTER } from "./rubriche.mjs";
-import { TESTI_NAV, renderNavigazione, tastoMenu, selezionaOriginali, pianoHome, ancoreHome, filtraAncore } from "./strumenti/navigazione.mjs";
+import { TESTI_NAV, renderNavigazione, tastoMenu, selezionaOriginali, pianoHome, ancoreHome, filtraAncore, selezionaRecensioni } from "./strumenti/navigazione.mjs";
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const CONTENUTI = path.join(ROOT, "content", "articoli");
@@ -59,6 +59,7 @@ const P = {
   archivio: (l) => `${pre(l)}/${T[l].seg.archivio}/`,
   indie: (l) => `${pre(l)}/indie/`,
   specialeGta6: () => "/speciale-gta-6/",
+  recensioni: () => "/recensioni/",
   autore: (l) => `${pre(l)}/autore/gianmarco-buono/`,
   rss: (l) => `${pre(l)}/rss.xml`,
   quiz: (l) => `${pre(l)}/quiz/`,
@@ -325,6 +326,7 @@ const TITOLI_HOME_SEO = Object.freeze({
 // Navigation Update: voci del menu laterale. Solo percorsi generati da questo build o ancore di sezioni della homepage;
 // le voci disponibili in una sola lingua (Speciale GTA 6, Sfondi pixel, Newsletter) compaiono solo dove esistono.
 let MENU_SPECIALE_GTA6 = false;
+let MENU_RECENSIONI = false;
 // Ancore generate dalla homepage di ogni lingua (calcolate con lo stesso piano usato da home()).
 let ANCORE_HOME = {};
 function gruppiMenu(l) {
@@ -343,6 +345,7 @@ function vociMenu(l) {
     ] },
     { id: "categorie", titolo: k.gruppi.categorie, voci: Object.keys(config.categorie).map((c) => ({ id: c, etichetta: nomeCat(l, c), href: P.categoria(l, c), colore: colore(c), icona: c })) },
     { id: "rubriche", titolo: k.gruppi.rubriche, voci: [
+      l === PRINCIPALE && MENU_RECENSIONI ? { id: "recensioni", etichetta: "Recensioni", href: P.recensioni(), icona: "recensioni" } : null,
       { id: "indie", etichetta: u.indieTitle, href: P.indie(l), icona: "indie" },
       l === PRINCIPALE && MENU_SPECIALE_GTA6 ? { id: "gta6", etichetta: "Speciale GTA 6", href: P.specialeGta6(), icona: "gta6" } : null,
       { id: "digest", etichetta: u.digest, href: `${P.home(l)}#t-digest`, icona: "digest" },
@@ -586,7 +589,7 @@ function home(l, articoli) {
   </aside>
 </section>
 ${ultime.length ? `<section class="flusso homepage-ultime" aria-labelledby="t-ultime"><div class="blocco-heading"><div><span class="eyebrow">01 / ${esc(t.ultimeNotizie)}</span><h2 id="t-ultime" class="titolo-sezione">${esc(t.ultime)}</h2></div><a class="intro-link" href="${P.archivio(l)}">${esc(u.viewAll)} ↗</a></div><div class="griglia">${ultime.map(scheda).join("")}</div>${digest.length ? `<div class="home-digest" aria-labelledby="t-digest"><h3 id="t-digest" class="home-digest-titolo"><span class="menu-simbolo" aria-hidden="true">◷</span>${esc(u.digest)}</h3><p class="home-digest-lead">${esc(u.digestLead)}</p><div class="digest-griglia">${digest.map((a,i)=>`<article class="digest-voce"><span class="digest-numero" aria-hidden="true">0${i+1}</span><h4><a href="${a.url}">${esc(a.titolo)}</a></h4><p>${esc(a.sommario)}</p></article>`).join("")}</div></div>` : ""}</section>` : ""}
-${cardRedazione.length ? `<section class="blocco-novita home-redazione" aria-labelledby="t-redazione"><div class="blocco-heading"><div><span class="eyebrow">02 / ${esc(k.redazione)}</span><h2 id="t-redazione" class="titolo-sezione">${esc(k.redazione)}</h2><p>${esc(k.redazioneLead)}</p></div></div><div class="redazione-griglia">${cardRedazione.join("")}</div></section>` : ""}
+${cardRedazione.length ? `<section class="blocco-novita home-redazione" aria-labelledby="t-redazione"><div class="blocco-heading"><div><span class="eyebrow">02 / ${esc(k.redazione)}</span><h2 id="t-redazione" class="titolo-sezione">${esc(k.redazione)}</h2><p>${esc(k.redazioneLead)}</p></div>${l === PRINCIPALE && MENU_RECENSIONI ? `<a class="intro-link" href="${P.recensioni()}">Tutte le recensioni ↗</a>` : ""}</div><div class="redazione-griglia">${cardRedazione.join("")}</div></section>` : ""}
 <section class="blocco-novita home-community" aria-labelledby="t-community"><div class="blocco-heading"><div><span class="eyebrow">03 / ${esc(k.gruppi.community)}</span><h2 id="t-community" class="titolo-sezione">${esc(k.community)}</h2><p>${esc(k.communityLead)}</p></div></div>
 <div class="community-griglia">${cardCommunity.join("")}</div>
 <div class="checkpoint" id="checkpoint" data-checkpoint data-prima="${esc(u.checkpointFirst)}" data-nuovi="${esc(u.checkpointFresh)}" data-aggiornato="${esc(u.checkpointNoNew)}" data-vuoto="${esc(u.checkpointNoNew)}" data-nessun-salvato="${esc(u.savedEmpty)}" data-errore="${esc(u.searchError)}" data-attiva="${esc(u.checkpointOn)}" data-disattiva="${esc(u.checkpointOff)}" data-spento="${esc(u.checkpointOffText)}" role="region" aria-labelledby="t-checkpoint"><div class="blocco-heading"><div><span class="eyebrow">Checkpoint</span><h3 id="t-checkpoint" class="checkpoint-titolo">${esc(u.checkpoint)}</h3><p>${esc(u.checkpointLead)}</p></div><button type="button" class="bottone-salva" data-checkpoint-toggle aria-pressed="false">${esc(u.checkpointOn)}</button></div><div class="checkpoint-layout"><div class="checkpoint-gruppo"><h4>${esc(u.checkpointFresh)}</h4><p class="checkpoint-stato" data-checkpoint-stato aria-live="polite"></p><ul class="checkpoint-lista" data-checkpoint-news></ul></div><div class="checkpoint-gruppo"><h4>${esc(u.checkpointSaved)}</h4><ul class="checkpoint-lista" data-checkpoint-salvati></ul></div></div></div>
@@ -670,6 +673,7 @@ function paginaArticolo(a, stessaLingua, versioni) {
   ${notaTraduzione}
   ${boxRimando}
   ${linkSpeciale}
+  ${l === PRINCIPALE && selezionaRecensioni([a]).length ? `<nav class="speciale-gta6-rimando" aria-label="Recensioni"><a href="${P.recensioni()}">Tutte le recensioni di Soffia Cartuccia →</a></nav>` : ""}
   ${a.tag.length ? `<p class="tag">${a.tag.map((x) => `<span>#${esc(x)}</span>`).join("")}</p>` : ""}
   ${a.bozza ? "" : `<div class="like-fine"><p>${esc(t.tiPiaciuta)}</p>${tastoLike(a)}</div>`}
   ${condivisione(a)}
@@ -995,6 +999,36 @@ function introduzioneIndie(l) {
   </section>`;
 }
 
+// Hub editoriale italiano: solo recensioni pubblicate, nessun voto dedotto o articolo duplicato.
+function paginaRecensioni(lista) {
+  const l = PRINCIPALE;
+  const percorso = P.recensioni();
+  const recensioni = selezionaRecensioni(lista);
+  const descrizione = "Le recensioni di videogiochi di Soffia Cartuccia: esperienze di gioco, opinioni della redazione e approfondimenti su titoli indie e non solo.";
+  const dati = {
+    "@context": "https://schema.org", "@type": "CollectionPage",
+    name: "Recensioni – Soffia Cartuccia", url: urlAssoluto(percorso),
+    mainEntity: { "@type": "ItemList", itemListElement: recensioni.map((a, i) => ({
+      "@type": "ListItem", position: i + 1, name: a.titolo, url: urlAssoluto(a.url)
+    })) }
+  };
+  const corpo = `<header class="intestazione-elenco">
+    <nav class="briciole" aria-label="Percorso"><a href="/">Home</a><span aria-hidden="true">/</span><span>Recensioni</span></nav>
+    <span class="eyebrow">SOFFIA CARTUCCIA / DALLA REDAZIONE</span>
+    <h1>Recensioni</h1><p>${esc(descrizione)}</p>
+  </header>
+  <section aria-labelledby="t-recensioni">
+    <div class="blocco-heading"><div><span class="eyebrow">LE NOSTRE PROVE</span><h2 id="t-recensioni" class="titolo-sezione">Ultime recensioni</h2><p>${recensioni.length} ${recensioni.length === 1 ? "recensione pubblicata" : "recensioni pubblicate"}</p></div></div>
+    <div class="redazione-griglia">${recensioni.map(a => `<article class="redazione-card" data-colore="${colore(a.categoria)}">
+      <a class="redazione-copertina copertina" data-arte="${varianteArte(a)}" href="${esc(a.url)}" tabindex="-1" aria-hidden="true"><span class="copertina-nome">${esc(nomeCat(l,a.categoria))}</span>${a.immagine ? img({src:a.immagine,riserva:a.immagineRiserva,alt:""}) : ""}</a>
+      <div class="redazione-corpo"><p class="redazione-formato">Recensione</p><p class="meta">${esc(nomeCat(l,a.categoria))} · <time datetime="${a.data.toISOString()}">${data(l,a.data,"breve")}</time></p><h3><a href="${esc(a.url)}">${esc(a.titolo)}</a></h3><p>${esc(a.sommario)}</p></div>
+    </article>`).join("")}</div>
+  </section>
+  <p class="classifica-nota">Le recensioni sono distinte dalle notizie e dalle prime impressioni. Leggi ogni articolo per conoscere il contesto della prova e le informazioni sulle fonti o sulle copie fornite.</p>
+  <script type="application/ld+json">${JSON.stringify(dati).replace(/</g, "\\u003c")}</script>`;
+  return pagina({ l, titolo: "Recensioni", descrizione, percorso, corpo, alternative: { [l]: percorso } });
+}
+
 function paginaElenco({ l, titolo, descrizione, percorso, lista, categoria, alternative, introduzione = "" }) {
   const corpo = `
 <header class="intestazione-elenco"${categoria ? ` data-colore="${colore(categoria)}"` : ""}>
@@ -1153,6 +1187,7 @@ const idDaUrlItaliano = new Map(perLingua[PRINCIPALE].filter((a) => !a.bozza).ma
 const linkTradottiPerLingua = tuttePerLingua((l) => new Map(perLingua[l].filter((a) => !a.bozza).map((a) => [a.id, a.url])));
 PAGINE_FISSE = leggiPagine();
 MENU_SPECIALE_GTA6 = raccogliSpecialeGta6(perLingua[PRINCIPALE].filter((a) => !a.bozza)).totale > 0;
+MENU_RECENSIONI = selezionaRecensioni(perLingua[PRINCIPALE]).length > 0;
 ANCORE_HOME = tuttePerLingua((l) => ancoreHome(pianoHome(perLingua[l], { oggi: OGGI }), { newsletter: l === PRINCIPALE }));
 
 fs.rmSync(DIST, { recursive: true, force: true });
@@ -1219,6 +1254,12 @@ if (hubGta6.totale) {
   scriviPagina(P.specialeGta6(), paginaSpecialeGta6(perLingua[PRINCIPALE]));
   gruppiSitemap.push({ versioni: [{ lingua: PRINCIPALE, url: P.specialeGta6() }],
     lastmod: hubGta6.ultimoAggiornamento.toISOString().slice(0, 10) });
+}
+if (MENU_RECENSIONI) {
+  const recensioni = selezionaRecensioni(perLingua[PRINCIPALE]);
+  scriviPagina(P.recensioni(), paginaRecensioni(recensioni));
+  gruppiSitemap.push({ versioni: [{ lingua: PRINCIPALE, url: P.recensioni() }],
+    lastmod: new Date(Math.max(...recensioni.map(a => (a.aggiornato || a.data).getTime()))).toISOString().slice(0, 10) });
 }
 gruppiSitemap.push({ versioni: CODICI.map((l) => ({ lingua: l, url: P.quiz(l) })) });
 gruppiSitemap.push({ versioni: CODICI.map((l) => ({ lingua: l, url: P.uscite(l) })) });
