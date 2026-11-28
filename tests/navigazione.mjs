@@ -1,0 +1,134 @@
+// Navigation Update: menu laterale, collegamenti reali, accessibilità, responsive e nuova homepage.
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { LINGUE, T } from "../lingue.mjs";
+import config from "../sito.config.mjs";
+import { TESTI_NAV, FORMATI_ORIGINALI, hrefInterno, gruppiNavigazione, renderNavigazione, selezionaOriginali, ID_MENU } from "../strumenti/navigazione.mjs";
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
+const DIST = path.join(ROOT, "dist");
+const CODICI = Object.keys(LINGUE);
+const leggi = (rel) => fs.readFileSync(path.join(DIST, rel), "utf8");
+const pre = (l) => (l === "it" ? "" : `${l}/`);
+const menuDi = (html) => html.slice(html.indexOf(`<aside class="menu-laterale"`), html.indexOf("</aside>", html.indexOf(`<aside class="menu-laterale"`)));
+const vociDi = (html) => [...menuDi(html).matchAll(/<a class="menu-voce" href="([^"]+)"/g)].map((m) => m[1]);
+
+// Pagine campione per lingua: home, archivio, una categoria, quiz, sondaggio, indie, primo articolo.
+function campioni(l) {
+  const indice = JSON.parse(leggi(`indice-${l}.json`));
+  return ["index.html", `${pre(l)}quiz/index.html`, `${pre(l)}indie/index.html`, indice[0].url.slice(1) + "index.html"]
+    .map((p) => p.replace(/^index\.html$/, l === "it" ? "index.html" : `${l}/index.html`));
+}
+
+test("etichette nuove presenti e non vuote in tutte e nove le lingue", () => {
+  const chiavi = (o, p = "") => Object.entries(o).flatMap(([k, v]) => (typeof v === "object" ? chiavi(v, `${p}${k}.`) : [`${p}${k}`]));
+  const riferimento = chiavi(TESTI_NAV.it).sort();
+  for (const l of CODICI) {
+    assert.ok(TESTI_NAV[l], `${l}: testi mancanti`);
+    assert.deepEqual(chiavi(TESTI_NAV[l]).sort(), riferimento, `${l}: chiavi diverse dall'italiano`);
+    for (const k of riferimento) assert.ok(k.split(".").reduce((o, x) => o[x], TESTI_NAV[l]).trim(), `${l}: ${k} vuoto`);
+    for (const f of FORMATI_ORIGINALI) assert.ok(TESTI_NAV[l].formati[f], `${l}: formato ${f}`);
+    if (l !== "it") assert.notEqual(TESTI_NAV[l].apri, TESTI_NAV.it.apri, `${l}: etichetta non tradotta`);
+  }
+});
+
+test("solo percorsi interni: niente protocolli, host esterni, backslash o voci vuote", () => {
+  for (const ok of ["/", "/quiz/", "/en/indie/", "/#checkpoint"]) assert.ok(hrefInterno(ok), ok);
+  for (const no of ["", "//evil.test/", "/\\evil", "https://x.it/", "javascript:alert(1)", "quiz/", "/a b/", undefined]) assert.equal(hrefInterno(no), false, String(no));
+  const g = gruppiNavigazione([{ id: "a", titolo: "A", voci: [null, { etichetta: "X", href: "https://x.it/" }, { etichetta: "Y", href: "/y/" }] }, { id: "b", titolo: "B", voci: [null] }]);
+  assert.deepEqual(g.map((x) => [x.id, x.voci.map((v) => v.href)]), [["a", ["/y/"]]]);
+  const html = renderNavigazione({ l: "it", percorso: "/y/", gruppi: g });
+  assert.match(html, /aria-current="page"/);
+  assert.doesNotMatch(renderNavigazione({ l: "it", percorso: "/", gruppi: [{ id: "c", titolo: "C", voci: [{ etichetta: "Ancora", href: "/#x" }] }] }), /aria-current/);
+});
+
+test("contenuti originali: un articolo per formato, pubblicato e non già mostrato", () => {
+  const a = (id, tag, bozza = false) => ({ id, tag, bozza });
+  const lista = [a("r-bozza", ["recensione"], true), a("r1", ["recensione"]), a("r2", ["recensione"]), a("i1", ["Intervista"]), a("x", ["indie"])];
+  assert.deepEqual(selezionaOriginali(lista, new Set()).map((x) => [x.formato, x.a.id]), [["recensione", "r1"], ["intervista", "i1"]]);
+  assert.deepEqual(selezionaOriginali(lista, new Set(["r1", "i1"])).map((x) => x.a.id), ["r2"]);
+});
+
+test("ogni pagina ha un solo menu con i quattro gruppi e collegamenti esistenti nella stessa lingua", () => {
+  for (const l of CODICI) {
+    const home = leggi(l === "it" ? "index.html" : `${l}/index.html`);
+    for (const pagina of campioni(l)) {
+      const html = leggi(pagina);
+      assert.equal((html.match(/<aside class="menu-laterale"/g) || []).length, 1, `${l} ${pagina}: menu`);
+      const titoli = [...menuDi(html).matchAll(/class="menu-gruppo-titolo" id="menu-gruppo-([a-z]+)">([^<]+)</g)];
+      assert.deepEqual(titoli.map((m) => m[1]), ["esplora", "categorie", "rubriche", "community"], `${l} ${pagina}: gruppi`);
+      assert.deepEqual(titoli.map((m) => m[2]), Object.values(TESTI_NAV[l].gruppi), `${l}: titoli dei gruppi non localizzati`);
+      const voci = vociDi(html);
+      assert.equal(new Set(voci).size, voci.length, `${l} ${pagina}: voci duplicate`);
+      for (const href of voci) {
+        assert.ok(hrefInterno(href), `${l}: ${href}`);
+        const [percorso, ancora] = href.split("#");
+        if (l !== "it") assert.ok(percorso.startsWith(`/${l}/`) || percorso === "/speciale-gta-6/" || percorso === "/sfondi/", `${l}: link fuori lingua ${href}`);
+        assert.ok(fs.existsSync(path.join(DIST, percorso, "index.html")), `${l}: pagina inesistente ${href}`);
+        if (ancora) assert.ok(home.includes(`id="${ancora}"`), `${l}: ancora inesistente ${href}`);
+      }
+      // Voci italiane soltanto dove la pagina esiste solo in italiano.
+      if (l !== "it") assert.ok(!voci.includes("/speciale-gta-6/") && !voci.includes("/sfondi/") && !voci.some((h) => h.includes("#t-newsletter")), `${l}: voce di sola lingua italiana`);
+    }
+  }
+});
+
+test("categorie nel menu con i colori di sito.config e voce corrente marcata", () => {
+  for (const l of CODICI) {
+    for (const [k, c] of Object.entries(config.categorie)) {
+      const html = leggi(`${pre(l)}${T[l].seg.categoria}/${k}/index.html`);
+      const menu = menuDi(html);
+      assert.match(menu, new RegExp(`class="menu-voce" href="[^"]+/${k}/" data-colore="${c.colore}" aria-current="page"`), `${l} ${k}: voce corrente/colore`);
+      assert.equal((menu.match(/aria-current="page"/g) || []).length, 1, `${l} ${k}: una sola voce corrente`);
+    }
+  }
+});
+
+test("accessibilità: pulsante con ARIA, chiusura, ripiego senza JavaScript e salto al contenuto", () => {
+  for (const l of CODICI) {
+    const html = leggi(l === "it" ? "index.html" : `${l}/index.html`);
+    const k = TESTI_NAV[l];
+    assert.match(html, new RegExp(`<button type="button" class="menu-tasto" data-menu-tasto aria-controls="${ID_MENU}" aria-expanded="false" aria-label="${k.apri}" hidden>`), `${l}: pulsante`);
+    assert.match(html, new RegExp(`<a class="menu-tasto" href="#${ID_MENU}" data-menu-ancora>`), `${l}: ancora senza JS`);
+    assert.match(menuDi(html), /<a class="menu-chiudi" href="#menu-chiuso" data-menu-chiudi-ancora>/, `${l}: chiusura senza JS`);
+    assert.match(menuDi(html), /<button type="button" class="menu-chiudi" data-menu-chiudi hidden>/, `${l}: chiusura con JS`);
+    assert.match(menuDi(html), new RegExp(`<nav class="menu-nav" aria-label="${k.nav}">`), `${l}: etichetta nav`);
+    for (const a of ["apri", "chiudi", "comprimi", "espandi"]) assert.ok(menuDi(html).includes(`data-${a}="${k[a]}"`), `${l}: testo ${a}`);
+    assert.ok(html.indexOf('class="salta" href="#contenuto"') < html.indexOf("menu-laterale"), `${l}: il salto al contenuto deve precedere il menu`);
+    assert.match(html, /<script src="\/navigazione\.js" defer><\/script>/);
+    assert.match(html, /<link rel="stylesheet" href="\/navigazione\.css">/);
+  }
+  const js = fs.readFileSync(path.join(ROOT, "public", "navigazione.js"), "utf8");
+  for (const atteso of ['"Escape"', '"Tab"', "inert", "aria-expanded", "tasto.focus()", "matchMedia"]) assert.ok(js.includes(atteso), `navigazione.js: ${atteso}`);
+  assert.doesNotMatch(js, /localStorage|sessionStorage|document\.cookie|fetch\(/, "il menu non salva dati né fa richieste");
+});
+
+test("responsive e movimento ridotto nel CSS, con la sola palette di stile.css", () => {
+  const css = fs.readFileSync(path.join(ROOT, "src", "navigazione.css"), "utf8");
+  assert.match(css, /@media \(min-width: 1100px\)/);
+  assert.match(css, /@media \(max-width: 1099\.98px\)/);
+  assert.match(css, /\.menu-laterale:target/, "apertura senza JS");
+  assert.match(css, /html\[data-menu="compatto"\]/, "modalità compressa");
+  assert.match(css, /prefers-reduced-motion: reduce/);
+  assert.doesNotMatch(css.replace(/rgba\(0, 0, 0, \.45\)/, ""), /#[0-9a-f]{3,8}\b|rgb\(/i, "colori fuori palette");
+  const stile = fs.readFileSync(path.join(ROOT, "src", "stile.css"), "utf8");
+  for (const v of ["--notte: #15122b", "--viola: #8b6cff", "--rosso: #ff3b4e", "--giallo: #ffc21a", "--verde: #22d07a", "--blu: #3d8bff", '"Anybody"', '"Atkinson Hyperlegible"']) assert.ok(stile.includes(v), `identità grafica: ${v}`);
+});
+
+test("homepage: carosello, ultime sei, Hype, redazione, community con Checkpoint; secondarie spostate", () => {
+  for (const l of CODICI) {
+    const html = leggi(l === "it" ? "index.html" : `${l}/index.html`);
+    const main = html.slice(html.indexOf('<main id="contenuto">'), html.indexOf("</main>"));
+    const ordine = ["data-carosello ", 'id="t-classifica"', 'id="t-ultime"', 'id="t-digest"', 'id="t-redazione"', 'id="t-community"', 'id="checkpoint"'].map((m) => main.indexOf(m));
+    assert.ok(ordine.every((p, i) => p > 0 && (i === 0 || p > ordine[i - 1])), `${l}: ordine dei blocchi ${ordine}`);
+    const ultime = main.slice(main.indexOf('id="t-ultime"'), main.indexOf('id="t-digest"'));
+    assert.equal((ultime.match(/<article class="scheda"/g) || []).length, 6, `${l}: ultime sei notizie`);
+    assert.equal((main.match(/<section /g) || []).length, l === "it" ? 5 : 4, `${l}: numero di sezioni`);
+    for (const rimosso of ["uscite-box", "data-sondaggio ", "mondi-griglia", 'id="t-retro"', 'id="t-archivio"', 'src="/uscite.js"', 'src="/sondaggio.js"']) assert.ok(!html.includes(rimosso), `${l}: ${rimosso} ancora in home`);
+    assert.match(main, /data-checkpoint-toggle/);
+    const articoli = [...main.slice(main.indexOf('id="t-ultime"')).matchAll(/<h[234][^>]*><a href="([^"]+)"/g)].map((m) => m[1]).filter((u) => !u.endsWith("speciale-gta-6/"));
+    assert.equal(new Set(articoli).size, articoli.length, `${l}: articoli ripetuti fra le sezioni`);
+  }
+});

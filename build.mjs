@@ -26,6 +26,7 @@ import { META_RUBRICHE } from "./strumenti/meta-rubriche.mjs";
 import { localizzaLinkArticoli } from "./strumenti/localizza-link-articoli.mjs";
 import { selezionaCarosello, urlImmagineSicuro, TESTI_CAROSELLO, FALLBACK_CAROSELLO, ROTAZIONE_MS } from "./strumenti/carosello-home.mjs";
 import { R, USCITE, SONDAGGI, NEWSLETTER } from "./rubriche.mjs";
+import { TESTI_NAV, renderNavigazione, tastoMenu, selezionaOriginali } from "./strumenti/navigazione.mjs";
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const CONTENUTI = path.join(ROOT, "content", "articoli");
@@ -321,6 +322,37 @@ const TITOLI_HOME_SEO = Object.freeze({
   ru: "Soffia Cartuccia | Игровые новости и ретро",
 });
 
+// Navigation Update: voci del menu laterale. Solo percorsi generati da questo build o ancore di sezioni della homepage;
+// le voci disponibili in una sola lingua (Speciale GTA 6, Sfondi pixel, Newsletter) compaiono solo dove esistono.
+let MENU_SPECIALE_GTA6 = false;
+function gruppiMenu(l) {
+  const t = T[l];
+  const u = U[l];
+  const k = TESTI_NAV[l] || TESTI_NAV[PRINCIPALE];
+  const sfondi = PAGINE_FISSE.find((p) => p.lingua === l && p.id === "sfondi");
+  return [
+    { id: "esplora", titolo: k.gruppi.esplora, voci: [
+      { id: "home", etichetta: t.home, href: P.home(l), simbolo: "⌂" },
+      { id: "ultime", etichetta: t.ultimeNotizie, href: `${P.home(l)}#t-ultime`, simbolo: "▤" },
+      { id: "archivio", etichetta: t.archivio, href: P.archivio(l), simbolo: "▰" },
+    ] },
+    { id: "categorie", titolo: k.gruppi.categorie, voci: Object.keys(config.categorie).map((c) => ({ id: c, etichetta: nomeCat(l, c), href: P.categoria(l, c), colore: colore(c) })) },
+    { id: "rubriche", titolo: k.gruppi.rubriche, voci: [
+      { id: "indie", etichetta: u.indieTitle, href: P.indie(l), simbolo: "◈" },
+      l === PRINCIPALE && MENU_SPECIALE_GTA6 ? { id: "gta6", etichetta: "Speciale GTA 6", href: P.specialeGta6(), simbolo: "◆" } : null,
+      { id: "digest", etichetta: u.digest, href: `${P.home(l)}#t-digest`, simbolo: "◷" },
+      { id: "uscite", etichetta: R[l].uscite.nome, href: P.uscite(l), simbolo: "▦" },
+    ] },
+    { id: "community", titolo: k.gruppi.community, voci: [
+      { id: "quiz", etichetta: QUIZ[l].nome, href: P.quiz(l), simbolo: "✦" },
+      { id: "sondaggio", etichetta: R[l].poll.nome, href: P.sondaggio(l), simbolo: "◫" },
+      { id: "checkpoint", etichetta: u.checkpoint, href: `${P.home(l)}#checkpoint`, simbolo: "⚑" },
+      sfondi ? { id: "sfondi", etichetta: sfondi.menu, href: sfondi.url, simbolo: "▧" } : null,
+      l === PRINCIPALE ? { id: "newsletter", etichetta: "Newsletter", href: `${P.home(l)}#t-newsletter`, simbolo: "✉" } : null,
+    ] },
+  ];
+}
+
 function pagina({ l, titolo, titoloSeo = "", descrizione, percorso, corpo, tipo = "website", ticker = [], articolo = null, alternative = {}, robots = "index, follow, max-image-preview:large, max-snippet:-1", errore = false }) {
   // Pagine di errore (404): fuori da Google, senza canonical, hreflang né og:url
   if (errore) robots = "noindex, follow";
@@ -337,9 +369,7 @@ function pagina({ l, titolo, titoloSeo = "", descrizione, percorso, corpo, tipo 
     .map((x) => `\n<link rel="alternate" hreflang="${LINGUE[x].hreflang}" href="${urlAssoluto(alternative[x])}">`).join("")
     + (alternative[PRINCIPALE] ? `\n<link rel="alternate" hreflang="x-default" href="${urlAssoluto(alternative[PRINCIPALE])}">` : "");
   const ogAlt = CODICI.filter((x) => x !== l && alternative[x]).map((x) => `\n<meta property="og:locale:alternate" content="${LINGUE[x].og}">`).join("");
-  const nav = Object.keys(config.categorie)
-    .map((k) => `<a href="${P.categoria(l, k)}" data-colore="${colore(k)}"${percorso === P.categoria(l, k) ? ' aria-current="page"' : ""}>${pallino(k)}${esc(nomeCat(l, k))}</a>`)
-    .join("");
+  const menu = renderNavigazione({ l, percorso, gruppi: gruppiMenu(l) });
   const vociTicker = ticker.map((a) => `<a href="${a.url}">${pallino(a.categoria)}${esc(a.titolo)}</a>`).join("");
   const nastro = ticker.length
     ? `<div class="ticker" aria-label="${esc(t.ultimeNotizie)}"><span class="ticker-etichetta">${esc(t.live)}</span><div class="ticker-finestra"><div class="ticker-nastro">${vociTicker}<span class="ticker-copia" aria-hidden="true">${vociTicker.replace(/<a /g, '<a tabindex="-1" ')}</span></div></div></div>`
@@ -373,26 +403,30 @@ ${FONT_PRECARICA}<link rel="stylesheet" href="/font.css">
 <link rel="stylesheet" href="/stile.css">
 <link rel="stylesheet" href="/novita.css">
 <link rel="stylesheet" href="/quiz.css">
-<link rel="stylesheet" href="/rubriche.css">${config.googleVerifica ? `\n<meta name="google-site-verification" content="${esc(config.googleVerifica)}">` : ""}
+<link rel="stylesheet" href="/rubriche.css">
+<link rel="stylesheet" href="/navigazione.css">${config.googleVerifica ? `\n<meta name="google-site-verification" content="${esc(config.googleVerifica)}">` : ""}
 </head>
 <body>
 ${CON_BOZZE ? `<div class="banner-anteprima">${esc(t.banner)}</div>` : ""}
 <a class="salta" href="#contenuto">${esc(t.vaiContenuto)}</a>
 <header class="testata">
   <div class="testata-riga">
+    ${tastoMenu(l)}
     <a class="marchio" href="${P.home(l)}" aria-label="${esc(config.nome)}, ${esc(t.home)}"><span>Soffia</span><span>Cartuccia</span><i class="cursore" aria-hidden="true"></i></a>
     <div class="testata-destra">
-      <nav class="categorie" aria-label="${esc(t.navCategorie)}">${nav}</nav>
-      <a class="quiz-nav" href="${P.quiz(l)}">✦ ${esc(QUIZ[l].nome)}</a>
       <button type="button" class="bottone-ricerca" data-ricerca-apri hidden aria-haspopup="dialog">${esc(u.search)} ⌕</button>
       ${selettoreLingua(l, alternative)}
     </div>
   </div>
   ${nastro}
 </header>
+<div class="impianto" data-impianto>
+${menu}
 <main id="contenuto">
 ${corpo}
 </main>
+</div>
+<div class="menu-velo" data-menu-velo hidden></div>
 <footer class="piede">
   <p class="piede-marchio">Soffia Cartuccia</p>
   <p>${esc(t.motto)}. ${esc(t.fontiPiede)}</p>
@@ -407,6 +441,7 @@ ${corpo}
  <p class="ricerca-stato" data-ricerca-stato role="status" aria-live="polite">${esc(u.searchType)}</p><ul class="ricerca-risultati" data-ricerca-risultati></ul>
 </dialog>
 <script src="/esperienza.js" defer></script>
+<script src="/navigazione.js" defer></script>
 ${percorso === "/sfondi/" ? '<script src="/sfondi-contatore.js" defer></script>' : ""}
 <script>document.addEventListener("click",function(e){document.querySelectorAll("details.lingue[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});</script>
 </body>
@@ -514,22 +549,33 @@ function home(l, articoli) {
   const tendenza = inTendenza(articoli);
   const ultime = resto.slice(0, 6);
   const mostrati = new Set([...inCarosello, ...ultime.map(a=>a.id)]);
-  // La scoperta indie è un articolo autentico già pubblicato, scelto tra
-  // i contenuti marcati editorialmente con il tag 'indie'.
-  const scopertaIndie = resto.find(a => a.tag.includes("indie") && !mostrati.has(a.id));
-  if (scopertaIndie) mostrati.add(scopertaIndie.id);
+  // «In 60 secondi»: tre notizie successive alle ultime sei, senza ripetizioni.
   const digest = resto.filter(a=>!mostrati.has(a.id)).slice(0,3);
   for (const a of digest) mostrati.add(a.id);
-  const retro = resto.filter(a=>a.categoria === "retro" && !mostrati.has(a.id)).slice(0,3);
-  for (const a of retro) mostrati.add(a.id);
-  const archivio = resto.filter(a=>!mostrati.has(a.id)).slice(0,config.articoliPerPagina);
-  const mondi = Object.keys(config.categorie).map((k)=>`<a class="mondo-link" data-colore="${colore(k)}" href="${P.categoria(l,k)}"><strong>${esc(nomeCat(l,k))}</strong><span>${esc(T[l].categorie[k]?.descrizione || config.categorie[k].descrizione)}</span></a>`).join("");
-  const richiamoGta6 = l === PRINCIPALE && articoli.some(a => !a.bozza && a.tag.includes("gta-6"))
-    ? `<aside class="speciale-gta6-home" aria-label="Percorso GTA 6">
-      <span><small>SPECIALE / GRAND THEFT AUTO VI</small><strong>GTA 6: guide e aggiornamenti in un unico posto</strong></span>
-      <a href="${P.specialeGta6()}">Esplora lo speciale →</a>
-    </aside>`
-    : "";
+  // Navigation Update: la homepage mostra cinque blocchi; le sezioni secondarie (calendario uscite, sondaggio,
+  // Retro Corner, categorie, archivio) restano nelle loro pagine, raggiungibili dal menu laterale e dalla Community.
+  const k = TESTI_NAV[l] || TESTI_NAV[PRINCIPALE];
+  // La scoperta indie è un articolo autentico già pubblicato, scelto tra i contenuti marcati con il tag 'indie'.
+  const scopertaIndie = resto.find(a => a.tag.includes("indie") && !mostrati.has(a.id));
+  if (scopertaIndie) mostrati.add(scopertaIndie.id);
+  const originali = selezionaOriginali(resto, mostrati);
+  for (const { a } of originali) mostrati.add(a.id);
+  const copertinaCard = (a) => `<a class="redazione-copertina copertina" data-colore="${colore(a.categoria)}" data-arte="${varianteArte(a)}" href="${a.url}" tabindex="-1" aria-hidden="true"><span class="copertina-nome">${esc(nomeCat(l, a.categoria))}</span>${a.immagine ? img({ src: a.immagine, riserva: a.immagineRiserva, alt: "" }) : ""}</a>`;
+  const cardArticolo = ({ etichetta, a, idTitolo = "", hub = null }) => `<article class="redazione-card" data-colore="${colore(a.categoria)}">${copertinaCard(a)}<div class="redazione-corpo"><p class="redazione-formato">${esc(etichetta)}</p><h3${idTitolo ? ` id="${idTitolo}"` : ""}><a href="${a.url}">${esc(a.titolo)}</a></h3>${a.sommario ? `<p>${esc(a.sommario)}</p>` : ""}${hub ? `<a class="intro-link" href="${hub[0]}">${esc(hub[1])} ↗</a>` : ""}</div></article>`;
+  const cardRedazione = [
+    scopertaIndie ? cardArticolo({ etichetta: u.indieTitle, a: scopertaIndie, idTitolo: "t-indie", hub: [P.indie(l), u.indieTitle] }) : "",
+    ...originali.map(({ formato, a }) => cardArticolo({ etichetta: k.formati[formato], a })),
+    l === PRINCIPALE && articoli.some(a => !a.bozza && a.tag.includes("gta-6"))
+      ? `<article class="redazione-card redazione-speciale"><div class="redazione-corpo"><p class="redazione-formato">Speciale / Grand Theft Auto VI</p><h3><a href="${P.specialeGta6()}">GTA 6: guide e aggiornamenti in un unico posto</a></h3><p>Uscita, guide e notizie verificate su GTA 6, con le fonti di ogni articolo.</p><a class="intro-link" href="${P.specialeGta6()}">Esplora lo speciale ↗</a></div></article>`
+      : "",
+  ].filter(Boolean);
+  const sfondi = PAGINE_FISSE.find((p) => p.lingua === l && p.id === "sfondi");
+  const cardCommunity = [
+    `<a class="community-card quiz-richiamo" href="${P.quiz(l)}"><span class="menu-simbolo" aria-hidden="true">✦</span><strong>${esc(QUIZ[l].nome)}</strong><span>${esc(QUIZ[l].intro)}</span></a>`,
+    `<a class="community-card" href="${P.sondaggio(l)}"><span class="menu-simbolo" aria-hidden="true">◫</span><strong>${esc(R[l].poll.nome)}</strong><span>${esc(R[l].poll.intro)}</span></a>`,
+    `<a class="community-card" href="${P.uscite(l)}"><span class="menu-simbolo" aria-hidden="true">▦</span><strong>${esc(R[l].uscite.nome)}</strong><span>${esc(R[l].uscite.intro)}</span></a>`,
+    sfondi ? `<a class="community-card" href="${sfondi.url}"><span class="menu-simbolo" aria-hidden="true">▧</span><strong>${esc(sfondi.menu)}</strong><span>${esc(sfondi.descrizione)}</span></a>` : "",
+  ].filter(Boolean);
   const corpo = `
 <div class="intro-ritmo"><div><span class="eyebrow">${esc(config.nome)}</span><p>${esc(t.motto)}</p></div><a class="intro-link" href="${P.archivio(l)}">${esc(u.viewArchive)} ↗</a></div>
 <section class="eroe eroe-carosello">
@@ -540,18 +586,13 @@ function home(l, articoli) {
     <ol>${tendenza.map((a) => `<li data-colore="${colore(a.categoria)}"><a href="${a.url}">${esc(a.titolo)}</a><span class="punti">${a.viralita || "–"}</span></li>`).join("")}</ol>
   </aside>
 </section>
-${ultime.length ? `<section class="flusso homepage-ultime" aria-labelledby="t-ultime"><div class="blocco-heading"><div><span class="eyebrow">01 / ${esc(config.nome)}</span><h2 id="t-ultime" class="titolo-sezione">${esc(t.ultime)}</h2></div><a class="intro-link" href="${P.archivio(l)}">${esc(u.viewAll)} ↗</a></div><div class="griglia">${ultime.map(scheda).join("")}</div></section>` : ""}
-${richiamoGta6}
-${digest.length ? `<section class="blocco-novita" aria-labelledby="t-digest"><div class="blocco-heading"><div><span class="eyebrow">02 / ${esc(u.digest)}</span><h2 id="t-digest" class="titolo-sezione">${esc(u.digest)}</h2><p>${esc(u.digestLead)}</p></div></div><div class="digest-griglia">${digest.map((a,i)=>`<article class="digest-voce"><span class="digest-numero" aria-hidden="true">0${i+1}</span><h3><a href="${a.url}">${esc(a.titolo)}</a></h3><p>${esc(a.sommario)}</p></article>`).join("")}</div></section>` : ""}
-${scopertaIndie ? `<section class="blocco-novita indie-focus" aria-labelledby="t-indie"><div class="blocco-heading"><div><span class="eyebrow">03 / Indie</span><h2 id="t-indie" class="titolo-sezione">${esc(u.indieTitle)}</h2><p>${esc(u.indieLead)}</p></div><a class="intro-link" href="${P.indie(l)}">${esc(u.viewAll)} ↗</a></div><article class="indie-focus-card" data-colore="${colore(scopertaIndie.categoria)}"><a class="indie-focus-cover" href="${scopertaIndie.url}" aria-label="${esc(scopertaIndie.titolo)}">${scopertaIndie.immagine ? img({src:scopertaIndie.immagine,riserva:scopertaIndie.immagineRiserva,alt:scopertaIndie.altImmagine}) : `<span class="indie-focus-fallback">${esc(u.indieTitle)}</span>`}</a><div class="indie-focus-copy"><p class="meta">${etichettaCat(l,scopertaIndie.categoria)}<time datetime="${scopertaIndie.data.toISOString()}">${data(l,scopertaIndie.data,"breve")}</time></p><h3><a href="${scopertaIndie.url}">${esc(scopertaIndie.titolo)}</a></h3><p>${esc(scopertaIndie.sommario)}</p><a class="intro-link" href="${scopertaIndie.url}">${esc(t.leggi)} ↗</a></div></article></section>` : ""}
-${retro.length ? `<section class="blocco-novita" aria-labelledby="t-retro"><div class="blocco-heading"><div><span class="eyebrow">04 / Retro</span><h2 id="t-retro" class="titolo-sezione">${esc(u.retro)}</h2><p>${esc(u.retroLead)}</p></div><a class="intro-link" href="${P.categoria(l,"retro")}">${esc(u.viewAll)} ↗</a></div><div class="griglia">${retro.map(scheda).join("")}</div></section>` : ""}
-<section class="blocco-novita checkpoint" id="checkpoint" data-checkpoint data-prima="${esc(u.checkpointFirst)}" data-nuovi="${esc(u.checkpointFresh)}" data-aggiornato="${esc(u.checkpointNoNew)}" data-vuoto="${esc(u.checkpointNoNew)}" data-nessun-salvato="${esc(u.savedEmpty)}" data-errore="${esc(u.searchError)}" data-attiva="${esc(u.checkpointOn)}" data-disattiva="${esc(u.checkpointOff)}" data-spento="${esc(u.checkpointOffText)}" aria-labelledby="t-checkpoint"><div class="blocco-heading"><div><span class="eyebrow">04 / Checkpoint</span><h2 id="t-checkpoint" class="titolo-sezione">${esc(u.checkpoint)}</h2><p>${esc(u.checkpointLead)}</p></div><button type="button" class="bottone-salva" data-checkpoint-toggle aria-pressed="false">${esc(u.checkpointOn)}</button></div><div class="checkpoint-layout"><div class="checkpoint-gruppo"><h3>${esc(u.checkpointFresh)}</h3><p class="checkpoint-stato" data-checkpoint-stato aria-live="polite"></p><ul class="checkpoint-lista" data-checkpoint-news></ul></div><div class="checkpoint-gruppo"><h3>${esc(u.checkpointSaved)}</h3><ul class="checkpoint-lista" data-checkpoint-salvati></ul></div></div></section>
-<section class="blocco-novita" aria-labelledby="t-mondi"><div class="blocco-heading"><div><span class="eyebrow">06 / ${esc(u.world)}</span><h2 id="t-mondi" class="titolo-sezione">${esc(u.world)}</h2><p>${esc(u.worldLead)}</p></div></div><div class="mondi-griglia">${mondi}</div></section>
-<section class="blocco-novita quiz-richiamo" aria-labelledby="t-quiz"><div><span class="eyebrow">07 / Daily Quest</span><h2 id="t-quiz" class="titolo-sezione">${esc(QUIZ[l].nome)}</h2><p>${esc(QUIZ[l].intro)}</p></div><a class="tasto-start" href="${P.quiz(l)}">${esc(QUIZ[l].data)}</a></section>
-${bloccoUscite(l, articoli)}
-${bloccoSondaggio(l)}
+${ultime.length ? `<section class="flusso homepage-ultime" aria-labelledby="t-ultime"><div class="blocco-heading"><div><span class="eyebrow">01 / ${esc(t.ultimeNotizie)}</span><h2 id="t-ultime" class="titolo-sezione">${esc(t.ultime)}</h2></div><a class="intro-link" href="${P.archivio(l)}">${esc(u.viewAll)} ↗</a></div><div class="griglia">${ultime.map(scheda).join("")}</div>${digest.length ? `<div class="home-digest" aria-labelledby="t-digest"><h3 id="t-digest" class="home-digest-titolo"><span class="menu-simbolo" aria-hidden="true">◷</span>${esc(u.digest)}</h3><p class="home-digest-lead">${esc(u.digestLead)}</p><div class="digest-griglia">${digest.map((a,i)=>`<article class="digest-voce"><span class="digest-numero" aria-hidden="true">0${i+1}</span><h4><a href="${a.url}">${esc(a.titolo)}</a></h4><p>${esc(a.sommario)}</p></article>`).join("")}</div></div>` : ""}</section>` : ""}
+${cardRedazione.length ? `<section class="blocco-novita home-redazione" aria-labelledby="t-redazione"><div class="blocco-heading"><div><span class="eyebrow">02 / ${esc(k.redazione)}</span><h2 id="t-redazione" class="titolo-sezione">${esc(k.redazione)}</h2><p>${esc(k.redazioneLead)}</p></div></div><div class="redazione-griglia">${cardRedazione.join("")}</div></section>` : ""}
+<section class="blocco-novita home-community" aria-labelledby="t-community"><div class="blocco-heading"><div><span class="eyebrow">03 / ${esc(k.gruppi.community)}</span><h2 id="t-community" class="titolo-sezione">${esc(k.community)}</h2><p>${esc(k.communityLead)}</p></div></div>
+<div class="community-griglia">${cardCommunity.join("")}</div>
+<div class="checkpoint" id="checkpoint" data-checkpoint data-prima="${esc(u.checkpointFirst)}" data-nuovi="${esc(u.checkpointFresh)}" data-aggiornato="${esc(u.checkpointNoNew)}" data-vuoto="${esc(u.checkpointNoNew)}" data-nessun-salvato="${esc(u.savedEmpty)}" data-errore="${esc(u.searchError)}" data-attiva="${esc(u.checkpointOn)}" data-disattiva="${esc(u.checkpointOff)}" data-spento="${esc(u.checkpointOffText)}" role="region" aria-labelledby="t-checkpoint"><div class="blocco-heading"><div><span class="eyebrow">Checkpoint</span><h3 id="t-checkpoint" class="checkpoint-titolo">${esc(u.checkpoint)}</h3><p>${esc(u.checkpointLead)}</p></div><button type="button" class="bottone-salva" data-checkpoint-toggle aria-pressed="false">${esc(u.checkpointOn)}</button></div><div class="checkpoint-layout"><div class="checkpoint-gruppo"><h4>${esc(u.checkpointFresh)}</h4><p class="checkpoint-stato" data-checkpoint-stato aria-live="polite"></p><ul class="checkpoint-lista" data-checkpoint-news></ul></div><div class="checkpoint-gruppo"><h4>${esc(u.checkpointSaved)}</h4><ul class="checkpoint-lista" data-checkpoint-salvati></ul></div></div></div>
+</section>
 ${boxNewsletter(l)}
-${archivio.length ? `<section class="flusso homepage-archivio" aria-labelledby="t-archivio"><div class="blocco-heading"><div><h2 id="t-archivio" class="titolo-sezione">${esc(t.archivio)}</h2></div><a class="intro-link" href="${P.archivio(l)}">${esc(u.viewAll)} ↗</a></div><div class="griglia">${archivio.map(scheda).join("")}</div></section>` : ""}
 <script src="/carosello.js" defer></script>`;
   return pagina({ l, percorso: P.home(l), corpo, ticker: articoli.slice(0, 8), alternative, descrizione: DESCRIZIONI_HOME[l] });
 }
@@ -722,16 +763,6 @@ function contoGrande(l, u, lista) {
   return `<div class="conto" data-conto="${u.data}" data-uscito="${esc(t.uscito)}"><p class="conto-etichetta">${esc(t.conto)}</p><p class="conto-gioco">${nome}</p><div class="conto-celle" aria-hidden="true">${celle}</div><p class="conto-quando"><time datetime="${u.data}">${esc(maiuscola(fmtData(l, { dateStyle: "full" }).format(dataUTC(u.data))))}</time> · ${esc(u.piattaforme.join(", "))}</p><p class="conto-stato" data-conto-stato></p></div>`;
 }
 
-function bloccoUscite(l, lista) {
-  const t = R[l].uscite;
-  const pros = prossimeUscite().filter((u) => u.data);
-  if (!pros.length) return "";
-  const top = pros.find((u) => u.evidenza) || pros[0];
-  return `<section class="blocco-novita uscite-box" aria-labelledby="t-uscite"><div class="blocco-heading"><div><span class="eyebrow">02 / ${esc(t.conto)}</span><h2 id="t-uscite" class="titolo-sezione">${esc(t.prossime)}</h2><p>${esc(t.intro)}</p></div><a class="intro-link" href="${P.uscite(l)}">${esc(t.tutto)} ↗</a></div>
-<div class="uscite-griglia">${contoGrande(l, top, lista)}<ol class="uscite-lista uscite-compatte" data-uscite-max="5">${pros.filter((u) => u !== top).slice(0, 8).map((u) => voceUscita(l, u, lista, false)).join("")}</ol></div></section>
-<script src="/uscite.js" defer></script>`;
-}
-
 function paginaUscite(l, lista) {
   const t = R[l].uscite;
   const pros = prossimeUscite();
@@ -766,11 +797,6 @@ function datiSondaggi(l) {
 function formSondaggio(l, s) {
   const [domanda, opzioni] = s.testi[l];
   return `<form class="sondaggio" data-sondaggio data-id="${s.id}"><fieldset><legend class="sondaggio-domanda">${esc(domanda)}</legend><div class="sondaggio-opzioni">${opzioni.map((o, i) => `<label class="sondaggio-opzione"><input type="radio" name="scelta" value="${i}" required><span>${esc(o)}</span></label>`).join("")}</div></fieldset><button class="tasto-start" type="submit">${esc(R[l].poll.vota)}</button><p class="sondaggio-stato" data-stato role="status" aria-live="polite"></p></form>`;
-}
-function bloccoSondaggio(l) {
-  const p = R[l].poll;
-  return `<section class="blocco-novita sondaggio-box" aria-labelledby="t-sondaggio"><div class="blocco-heading"><div><span class="eyebrow">07 / Poll</span><h2 id="t-sondaggio" class="titolo-sezione">${esc(p.nome)}</h2><p>${esc(p.intro)}</p></div><a class="intro-link" href="${P.sondaggio(l)}">${esc(p.passati)} ↗</a></div>${formSondaggio(l, sondaggioCorrente())}</section>
-${datiSondaggi(l)}`;
 }
 // Archivio storico leggibile senza JavaScript: domande e opzioni realmente
 // già pubblicate. I conteggi non sono inventati; la funzione client li carica.
@@ -1127,6 +1153,7 @@ const versioniDi = (id) => CODICI.map((l) => perLingua[l].find((a) => a.id === i
 const idDaUrlItaliano = new Map(perLingua[PRINCIPALE].filter((a) => !a.bozza).map((a) => [a.url, a.id]));
 const linkTradottiPerLingua = tuttePerLingua((l) => new Map(perLingua[l].filter((a) => !a.bozza).map((a) => [a.id, a.url])));
 PAGINE_FISSE = leggiPagine();
+MENU_SPECIALE_GTA6 = raccogliSpecialeGta6(perLingua[PRINCIPALE].filter((a) => !a.bozza)).totale > 0;
 
 fs.rmSync(DIST, { recursive: true, force: true });
 copiaCartella(PUBBLICO, DIST);
@@ -1135,6 +1162,7 @@ fs.copyFileSync(path.join(ROOT, "src", "novita.css"), path.join(DIST, "novita.cs
 fs.copyFileSync(path.join(ROOT, "src", "quiz.css"), path.join(DIST, "quiz.css"));
 fs.copyFileSync(path.join(ROOT, "src", "rubriche.css"), path.join(DIST, "rubriche.css"));
 fs.copyFileSync(path.join(ROOT, "src", "video.js"), path.join(DIST, "video.js"));
+fs.copyFileSync(path.join(ROOT, "src", "navigazione.css"), path.join(DIST, "navigazione.css"));
 const FONT = preparaFont();
 fs.writeFileSync(path.join(DIST, "font.css"), FONT.css);
 var FONT_PRECARICA = FONT.precarica.map((f) => `<link rel="preload" href="/font/${f}" as="font" type="font/woff2" crossorigin>\n`).join("");
