@@ -5,7 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { LINGUE, T } from "../lingue.mjs";
 import config from "../sito.config.mjs";
-import { TESTI_NAV, FORMATI_ORIGINALI, ICONE_MENU, hrefInterno, gruppiNavigazione, renderNavigazione, selezionaOriginali, pianoHome, ancoreHome, filtraAncore, ID_MENU, ID_APRI } from "../strumenti/navigazione.mjs";
+import { TESTI_NAV, FORMATI_ORIGINALI, ICONE_MENU, hrefInterno, gruppiNavigazione, renderNavigazione, selezionaOriginali, pianoHome, ancoreHome, filtraAncore, ID_MENU, ID_APRI, selezionaRecensioni } from "../strumenti/navigazione.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const DIST = path.join(ROOT, "dist");
@@ -205,4 +205,31 @@ test("selettore lingue: livello sopra gli articoli e lista scrollabile sui displ
   assert.match(css, /\.testata:has\(\.lingue\[open\]\)\s*\{\s*z-index:\s*25/);
   assert.match(css, /\.lingue ul\s*\{[^}]*overflow-y:\s*auto/);
   assert.match(css, /@media \(max-width: 620px\)\s*\{[\s\S]*?\.testata\s*\{\s*position:\s*relative/);
+});
+
+test("hub recensioni: solo tag esatto e pubblicati", () => {
+  const a = { id: "r", tag: ["recensione"], bozza: false };
+  assert.deepEqual(selezionaRecensioni([a, {id:"b",tag:["recensione"],bozza:true},{id:"p",tag:["prime-impressioni"]},{id:"n",tag:["recensioni"]}]), [a]);
+});
+test("hub recensioni: menu italiano, canonical, elenco autentico e sitemap", () => {
+  const indice = JSON.parse(leggi("indice-it.json"));
+  const recensioni = selezionaRecensioni(indice);
+  if (!recensioni.length) {
+    assert.ok(!fs.existsSync(path.join(DIST,"recensioni/index.html")));
+    assert.ok(!vociDi(leggi("index.html")).includes("/recensioni/"));
+    return;
+  }
+  const html = leggi("recensioni/index.html");
+  const main = html.slice(html.indexOf('<main id="contenuto">'),html.indexOf("</main>"));
+  assert.match(html, /rel="canonical" href="https:\/\/soffiacartuccia\.it\/recensioni\//);
+  assert.match(html, /href="\/recensioni\/" aria-current="page"/);
+  assert.ok(vociDi(leggi("index.html")).includes("/recensioni/"));
+  assert.ok(leggi("sitemap.xml").includes("https://soffiacartuccia.it/recensioni/"));
+  assert.equal((main.match(/class="redazione-card"/g)||[]).length, recensioni.length);
+  for (const a of recensioni) {
+    assert.ok(main.includes('href="'+a.url+'"'));
+    assert.ok(leggi(a.url.slice(1)+"index.html").includes('href="/recensioni/"'));
+  }
+  for (const l of CODICI.filter(l=>l!=="it")) assert.ok(!vociDi(leggi(l+"/index.html")).includes("/recensioni/"));
+  assert.ok(!vociDi(html).some(h=>h.includes("premi-start")));
 });
