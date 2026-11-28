@@ -2,7 +2,7 @@
 // Modulo puro e testabile: nessun accesso a file, rete o orologio. Gli URL arrivano già calcolati da build.mjs,
 // così il menu può contenere soltanto percorsi che il build genera davvero (o ancore di sezioni della homepage).
 //
-// Rubriche senza pagina dedicata (Recensioni, Premi Start): NON compaiono nel menu, per non inventare collegamenti.
+// Premi Start resta sospesa e non compare nel menu. Recensioni ha un hub italiano condizionale.
 // Le recensioni, le prime impressioni e le interviste già pubblicate entrano nella homepage («Dalla redazione»)
 // tramite i tag editoriali esistenti. Proposta per un hub futuro in COLLABORAZIONE.md (Navigation Update).
 
@@ -23,6 +23,7 @@ export const ICONE_MENU = Object.freeze({
   pc: "M3 4h18v12H3zM8 20h8M12 16v4",
   retro: "M6 3h12v11l-2 2v5H8v-5l-2-2zM9 6h6v5H9zM10 18v3M14 18v3",
   industria: "M3 21h18M5 21V8l5 3V8l5 3V4h4v17M8 15h2M13 15h2",
+  recensioni: "M5 3h14v18H5zM8 7h8M8 11h8M8 15h4M14 18l2 2 4-4",
   indie: "M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z",
   gta6: "M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z",
   digest: "M12 9v4l3 2M9 2h6M12 5a8 8 0 1 0 0 16 8 8 0 0 0 0-16",
@@ -175,4 +176,9 @@ export function filtraAncore(gruppi, home, ancore) {
     if (!v || !v.href.startsWith(`${home}#`)) return true;
     return ancore.has(v.href.slice(home.length + 1));
   }) }));
+}
+
+// Le prime impressioni non sono recensioni: selezione per tag esatto, niente bozze.
+export function selezionaRecensioni(lista) {
+  return lista.filter(a => !a.bozza && (a.tag || []).some(t => String(t).trim().toLowerCase() === "recensione"));
 }
