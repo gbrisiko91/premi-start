@@ -5,7 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { LINGUE, T } from "../lingue.mjs";
 import config from "../sito.config.mjs";
-import { TESTI_NAV, FORMATI_ORIGINALI, hrefInterno, gruppiNavigazione, renderNavigazione, selezionaOriginali, ID_MENU } from "../strumenti/navigazione.mjs";
+import { TESTI_NAV, FORMATI_ORIGINALI, ICONE_MENU, hrefInterno, gruppiNavigazione, renderNavigazione, selezionaOriginali, pianoHome, ancoreHome, filtraAncore, ID_MENU, ID_APRI } from "../strumenti/navigazione.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const DIST = path.join(ROOT, "dist");
@@ -91,8 +91,8 @@ test("accessibilità: pulsante con ARIA, chiusura, ripiego senza JavaScript e sa
     const html = leggi(l === "it" ? "index.html" : `${l}/index.html`);
     const k = TESTI_NAV[l];
     assert.match(html, new RegExp(`<button type="button" class="menu-tasto" data-menu-tasto aria-controls="${ID_MENU}" aria-expanded="false" aria-label="${k.apri}" hidden>`), `${l}: pulsante`);
-    assert.match(html, new RegExp(`<a class="menu-tasto" href="#${ID_MENU}" data-menu-ancora>`), `${l}: ancora senza JS`);
-    assert.match(menuDi(html), /<a class="menu-chiudi" href="#menu-chiuso" data-menu-chiudi-ancora>/, `${l}: chiusura senza JS`);
+    assert.match(html, new RegExp(`<a class="menu-tasto" id="${ID_APRI}" href="#${ID_MENU}" data-menu-ancora>`), `${l}: ancora senza JS`);
+    assert.match(menuDi(html), new RegExp(`<a class="menu-chiudi" href="#${ID_APRI}" data-menu-chiudi-ancora>`), `${l}: chiusura senza JS verso il pulsante della testata`);
     assert.match(menuDi(html), /<button type="button" class="menu-chiudi" data-menu-chiudi hidden>/, `${l}: chiusura con JS`);
     assert.match(menuDi(html), new RegExp(`<nav class="menu-nav" aria-label="${k.nav}">`), `${l}: etichetta nav`);
     for (const a of ["apri", "chiudi", "comprimi", "espandi"]) assert.ok(menuDi(html).includes(`data-${a}="${k[a]}"`), `${l}: testo ${a}`);
@@ -101,7 +101,7 @@ test("accessibilità: pulsante con ARIA, chiusura, ripiego senza JavaScript e sa
     assert.match(html, /<link rel="stylesheet" href="\/navigazione\.css">/);
   }
   const js = fs.readFileSync(path.join(ROOT, "public", "navigazione.js"), "utf8");
-  for (const atteso of ['"Escape"', '"Tab"', "inert", "aria-expanded", "tasto.focus()", "matchMedia"]) assert.ok(js.includes(atteso), `navigazione.js: ${atteso}`);
+  for (const atteso of ['"Escape"', '"Tab"', "inert", "aria-expanded", "tasto.focus()", "matchMedia", '"role", "dialog"', '"aria-modal", "true"', "bloccaPagina()", "sbloccaPagina()", "vaiAllaSezione(", "fuocoNelMenu", "fuocoPerso"]) assert.ok(js.includes(atteso), `navigazione.js: ${atteso}`);
   assert.doesNotMatch(js, /localStorage|sessionStorage|document\.cookie|fetch\(/, "il menu non salva dati né fa richieste");
 });
 
@@ -131,4 +131,69 @@ test("homepage: carosello, ultime sei, Hype, redazione, community con Checkpoint
     const articoli = [...main.slice(main.indexOf('id="t-ultime"')).matchAll(/<h[234][^>]*><a href="([^"]+)"/g)].map((m) => m[1]).filter((u) => !u.endsWith("speciale-gta-6/"));
     assert.equal(new Set(articoli).size, articoli.length, `${l}: articoli ripetuti fra le sezioni`);
   }
+});
+
+// ---------- regressioni della revisione ChatGPT (28/11) ----------
+const fx = (n, giorno = "2026-11-28") => Array.from({ length: n }, (_, i) => ({ id: `a${i}`, url: `/articoli/a${i}/`, titolo: `A${i}`, data: new Date(`${giorno}T00:00:00Z`), bozza: false, tag: [] }));
+const vecchi = (n) => fx(n, "2026-10-01");
+
+test("ancore della homepage: lingue con nessun, uno o pochi articoli", () => {
+  const oggi = "2026-11-28";
+  const casi = [
+    [[], []],
+    [fx(2).map((a) => ({ ...a, bozza: true })), []],
+    [fx(1), ["checkpoint"]],                                  // solo carosello: niente Ultime né In 60 secondi
+    [vecchi(5), ["checkpoint"]],                              // ripiego del carosello con 5 articoli: nessun resto
+    [vecchi(7), ["checkpoint", "t-ultime"]],                  // 5 nel carosello + 2 ultime, niente digest
+    [vecchi(12), ["checkpoint", "t-ultime", "t-digest"]],
+  ];
+  for (const [articoli, attese] of casi) {
+    assert.deepEqual([...ancoreHome(pianoHome(articoli, { oggi }))].sort(), [...attese].sort(), `${articoli.length} articoli`);
+  }
+  assert.ok(ancoreHome(pianoHome(vecchi(12), { oggi }), { newsletter: true }).has("t-newsletter"));
+  assert.equal(ancoreHome(pianoHome([], { oggi }), { newsletter: true }).size, 0, "homepage vuota: nessuna ancora, nemmeno la newsletter");
+});
+
+test("il menu toglie le voci verso ancore non generate e lascia le altre", () => {
+  const gruppi = [{ id: "e", titolo: "E", voci: [
+    { etichetta: "Home", href: "/en/" }, { etichetta: "Ultime", href: "/en/#t-ultime" }, { etichetta: "60", href: "/en/#t-digest" },
+    { etichetta: "Checkpoint", href: "/en/#checkpoint" }, { etichetta: "Quiz", href: "/en/quiz/" },
+  ] }];
+  const voci = (ancore) => filtraAncore(gruppi, "/en/", new Set(ancore))[0].voci.map((v) => v.href);
+  assert.deepEqual(voci([]), ["/en/", "/en/quiz/"]);
+  assert.deepEqual(voci(["checkpoint", "t-ultime"]), ["/en/", "/en/#t-ultime", "/en/#checkpoint", "/en/quiz/"]);
+  // Nelle pagine generate ogni ancora del menu esiste nella homepage della stessa lingua (anche fuori dalla homepage).
+  for (const l of CODICI) {
+    const home = leggi(l === "it" ? "index.html" : `${l}/index.html`);
+    const art = leggi(campioni(l)[3]);
+    for (const href of vociDi(art).filter((h) => h.includes("#"))) assert.ok(home.includes(`id="${href.split("#")[1]}"`), `${l}: ${href}`);
+  }
+});
+
+test("chiusura senza JavaScript: l'ancora punta al pulsante della testata, presente una sola volta in ogni pagina", () => {
+  for (const l of CODICI) for (const pagina of campioni(l)) {
+    const html = leggi(pagina);
+    assert.equal((html.match(new RegExp(`id="${ID_APRI}"`, "g")) || []).length, 1, `${l} ${pagina}`);
+    assert.ok(!html.includes("#menu-chiuso"), `${l} ${pagina}: ancora inesistente`);
+  }
+  const css = fs.readFileSync(path.join(ROOT, "src", "navigazione.css"), "utf8");
+  assert.match(css, /\.menu-laterale:target \{|\.menu-laterale\.aperto, \.menu-laterale:target/);
+});
+
+test("icone SVG: una per voce, sprite con i soli simboli usati, categorie nei colori di sito.config", () => {
+  for (const l of CODICI) for (const pagina of campioni(l)) {
+    const menu = menuDi(leggi(pagina));
+    const usi = [...menu.matchAll(/<a class="menu-voce"[^>]*>(?:(?!<\/a>).)*?<use href="#mi-([a-z0-9]+)">/g)].map((m) => m[1]);
+    const simboli = [...menu.matchAll(/<symbol id="mi-([a-z0-9]+)" viewBox="0 0 24 24"><path d="[^"]+"\/><\/symbol>/g)].map((m) => m[1]);
+    assert.equal(usi.length, vociDi(leggi(pagina)).length, `${l}: un'icona per voce`);
+    assert.deepEqual([...new Set(usi)].sort(), [...simboli].sort(), `${l}: sprite coerente`);
+    for (const n of usi) assert.ok(ICONE_MENU[n], n);
+    assert.ok(!menu.includes(" title="), `${l}: niente title duplicati (il suggerimento è del JS)`);
+    for (const [k, c] of Object.entries(config.categorie)) assert.match(menu, new RegExp(`data-colore="${c.colore}"[^>]*><svg class="menu-icona"[^>]*><use href="#mi-${k}">`), `${l}: icona ${k}`);
+  }
+  const css = fs.readFileSync(path.join(ROOT, "src", "navigazione.css"), "utf8");
+  assert.match(css, /\.menu-icona \{[^}]*color: var\(--c\)/, "icone colorate con la variabile di categoria");
+  const js = fs.readFileSync(path.join(ROOT, "public", "navigazione.js"), "utf8");
+  assert.match(js, /"focusin"[\s\S]*:focus-visible[\s\S]*mostraSuggerimento/, "suggerimento anche da tastiera");
+  assert.match(js, /e\.key === "Escape" && !suggerimento\.hidden/, "suggerimento chiudibile con Escape");
 });

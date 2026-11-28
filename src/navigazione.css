@@ -24,7 +24,16 @@
 }
 .menu-voce:hover { background: var(--pannello-2); }
 .menu-voce[aria-current="page"] { background: color-mix(in srgb, var(--c) 22%, var(--pannello)); box-shadow: inset 3px 0 var(--c); }
-.menu-voce .pallino { margin: 0 .3rem; }
+.menu-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.menu-icona { width: 1.35rem; height: 1.35rem; flex: none; color: var(--c); fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.menu-voce[data-colore] .menu-icona { filter: drop-shadow(0 0 5px color-mix(in srgb, var(--c) 55%, transparent)); }
+.menu-suggerimento {
+  position: fixed; z-index: 40; transform: translateY(-50%); pointer-events: none; white-space: nowrap;
+  padding: .4rem .7rem; border-radius: 8px; background: var(--testo); color: var(--notte); font: 800 .85rem/1.2 var(--display);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--notte) 60%, transparent);
+}
+.menu-suggerimento[hidden] { display: none; }
+#t-ultime, #t-digest, #checkpoint, #t-newsletter { scroll-margin-top: 1.5rem; }
 .menu-simbolo { display: inline-block; width: 1.4rem; flex: none; text-align: center; color: var(--c); font-weight: 900; }
 .menu-testa { display: none; }
 .menu-titolo { margin: 0; font: italic 900 1.3rem/1 var(--display); font-stretch: 140%; color: var(--giallo); }
@@ -49,7 +58,8 @@
   html[data-menu="compatto"] .impianto { grid-template-columns: 4.25rem minmax(0, 1fr); }
   html[data-menu="compatto"] .menu-laterale { padding: .45rem; }
   html[data-menu="compatto"] .menu-voce { justify-content: center; padding: .5rem; }
-  html[data-menu="compatto"] .menu-voce .pallino { margin: 0; }
+  html[data-menu="compatto"] .menu-icona { width: 1.55rem; height: 1.55rem; }
+  #t-ultime, #t-digest, #checkpoint, #t-newsletter { scroll-margin-top: 9.5rem; }
   /* Etichette nascoste alla vista ma lette dai lettori di schermo (e mostrate dal title). */
   html[data-menu="compatto"] .menu-etichetta, html[data-menu="compatto"] .menu-gruppo-titolo {
     position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; margin: -1px; padding: 0; border: 0;

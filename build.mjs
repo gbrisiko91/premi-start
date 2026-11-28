@@ -26,7 +26,7 @@ import { META_RUBRICHE } from "./strumenti/meta-rubriche.mjs";
 import { localizzaLinkArticoli } from "./strumenti/localizza-link-articoli.mjs";
 import { selezionaCarosello, urlImmagineSicuro, TESTI_CAROSELLO, FALLBACK_CAROSELLO, ROTAZIONE_MS } from "./strumenti/carosello-home.mjs";
 import { R, USCITE, SONDAGGI, NEWSLETTER } from "./rubriche.mjs";
-import { TESTI_NAV, renderNavigazione, tastoMenu, selezionaOriginali } from "./strumenti/navigazione.mjs";
+import { TESTI_NAV, renderNavigazione, tastoMenu, selezionaOriginali, pianoHome, ancoreHome, filtraAncore } from "./strumenti/navigazione.mjs";
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const CONTENUTI = path.join(ROOT, "content", "articoli");
@@ -325,30 +325,35 @@ const TITOLI_HOME_SEO = Object.freeze({
 // Navigation Update: voci del menu laterale. Solo percorsi generati da questo build o ancore di sezioni della homepage;
 // le voci disponibili in una sola lingua (Speciale GTA 6, Sfondi pixel, Newsletter) compaiono solo dove esistono.
 let MENU_SPECIALE_GTA6 = false;
+// Ancore generate dalla homepage di ogni lingua (calcolate con lo stesso piano usato da home()).
+let ANCORE_HOME = {};
 function gruppiMenu(l) {
+  return filtraAncore(vociMenu(l), P.home(l), ANCORE_HOME[l] || new Set());
+}
+function vociMenu(l) {
   const t = T[l];
   const u = U[l];
   const k = TESTI_NAV[l] || TESTI_NAV[PRINCIPALE];
   const sfondi = PAGINE_FISSE.find((p) => p.lingua === l && p.id === "sfondi");
   return [
     { id: "esplora", titolo: k.gruppi.esplora, voci: [
-      { id: "home", etichetta: t.home, href: P.home(l), simbolo: "⌂" },
-      { id: "ultime", etichetta: t.ultimeNotizie, href: `${P.home(l)}#t-ultime`, simbolo: "▤" },
-      { id: "archivio", etichetta: t.archivio, href: P.archivio(l), simbolo: "▰" },
+      { id: "home", etichetta: t.home, href: P.home(l), icona: "home" },
+      { id: "ultime", etichetta: t.ultimeNotizie, href: `${P.home(l)}#t-ultime`, icona: "ultime" },
+      { id: "archivio", etichetta: t.archivio, href: P.archivio(l), icona: "archivio" },
     ] },
-    { id: "categorie", titolo: k.gruppi.categorie, voci: Object.keys(config.categorie).map((c) => ({ id: c, etichetta: nomeCat(l, c), href: P.categoria(l, c), colore: colore(c) })) },
+    { id: "categorie", titolo: k.gruppi.categorie, voci: Object.keys(config.categorie).map((c) => ({ id: c, etichetta: nomeCat(l, c), href: P.categoria(l, c), colore: colore(c), icona: c })) },
     { id: "rubriche", titolo: k.gruppi.rubriche, voci: [
-      { id: "indie", etichetta: u.indieTitle, href: P.indie(l), simbolo: "◈" },
-      l === PRINCIPALE && MENU_SPECIALE_GTA6 ? { id: "gta6", etichetta: "Speciale GTA 6", href: P.specialeGta6(), simbolo: "◆" } : null,
-      { id: "digest", etichetta: u.digest, href: `${P.home(l)}#t-digest`, simbolo: "◷" },
-      { id: "uscite", etichetta: R[l].uscite.nome, href: P.uscite(l), simbolo: "▦" },
+      { id: "indie", etichetta: u.indieTitle, href: P.indie(l), icona: "indie" },
+      l === PRINCIPALE && MENU_SPECIALE_GTA6 ? { id: "gta6", etichetta: "Speciale GTA 6", href: P.specialeGta6(), icona: "gta6" } : null,
+      { id: "digest", etichetta: u.digest, href: `${P.home(l)}#t-digest`, icona: "digest" },
+      { id: "uscite", etichetta: R[l].uscite.nome, href: P.uscite(l), icona: "uscite" },
     ] },
     { id: "community", titolo: k.gruppi.community, voci: [
-      { id: "quiz", etichetta: QUIZ[l].nome, href: P.quiz(l), simbolo: "✦" },
-      { id: "sondaggio", etichetta: R[l].poll.nome, href: P.sondaggio(l), simbolo: "◫" },
-      { id: "checkpoint", etichetta: u.checkpoint, href: `${P.home(l)}#checkpoint`, simbolo: "⚑" },
-      sfondi ? { id: "sfondi", etichetta: sfondi.menu, href: sfondi.url, simbolo: "▧" } : null,
-      l === PRINCIPALE ? { id: "newsletter", etichetta: "Newsletter", href: `${P.home(l)}#t-newsletter`, simbolo: "✉" } : null,
+      { id: "quiz", etichetta: QUIZ[l].nome, href: P.quiz(l), icona: "quiz" },
+      { id: "sondaggio", etichetta: R[l].poll.nome, href: P.sondaggio(l), icona: "sondaggio" },
+      { id: "checkpoint", etichetta: u.checkpoint, href: `${P.home(l)}#checkpoint`, icona: "checkpoint" },
+      sfondi ? { id: "sfondi", etichetta: sfondi.menu, href: sfondi.url, icona: "sfondi" } : null,
+      l === PRINCIPALE ? { id: "newsletter", etichetta: "Newsletter", href: `${P.home(l)}#t-newsletter`, icona: "newsletter" } : null,
     ] },
   ];
 }
@@ -426,7 +431,7 @@ ${menu}
 ${corpo}
 </main>
 </div>
-<div class="menu-velo" data-menu-velo hidden></div>
+<div class="menu-velo" data-menu-velo aria-hidden="true" hidden></div>
 <footer class="piede">
   <p class="piede-marchio">Soffia Cartuccia</p>
   <p>${esc(t.motto)}. ${esc(t.fontiPiede)}</p>
@@ -531,9 +536,10 @@ function home(l, articoli) {
   const t = T[l];
   const u = U[l];
   const alternative = tuttePerLingua(P.home);
-  const carosello = articoli.length ? selezionaCarosello(articoli, { oggi: OGGI }) : { voci: [] };
+  const piano = pianoHome(articoli, { oggi: OGGI });
+  const { carosello, resto, ultime, digest, mostrati } = piano;
   // Nessun carosello vuoto e nessuna bozza in apertura: senza articoli pubblicati resta la schermata iniziale.
-  if (!carosello.voci.length) {
+  if (piano.vuota) {
     return pagina({
       l, percorso: P.home(l), alternative, descrizione: DESCRIZIONI_HOME[l],
       corpo: `<section class="schermata-titolo">
@@ -544,14 +550,7 @@ function home(l, articoli) {
 </section>`,
     });
   }
-  const inCarosello = new Set(carosello.voci.map((x) => x.a.id));
-  const resto = articoli.filter((a) => !inCarosello.has(a.id));
   const tendenza = inTendenza(articoli);
-  const ultime = resto.slice(0, 6);
-  const mostrati = new Set([...inCarosello, ...ultime.map(a=>a.id)]);
-  // «In 60 secondi»: tre notizie successive alle ultime sei, senza ripetizioni.
-  const digest = resto.filter(a=>!mostrati.has(a.id)).slice(0,3);
-  for (const a of digest) mostrati.add(a.id);
   // Navigation Update: la homepage mostra cinque blocchi; le sezioni secondarie (calendario uscite, sondaggio,
   // Retro Corner, categorie, archivio) restano nelle loro pagine, raggiungibili dal menu laterale e dalla Community.
   const k = TESTI_NAV[l] || TESTI_NAV[PRINCIPALE];
@@ -1154,6 +1153,7 @@ const idDaUrlItaliano = new Map(perLingua[PRINCIPALE].filter((a) => !a.bozza).ma
 const linkTradottiPerLingua = tuttePerLingua((l) => new Map(perLingua[l].filter((a) => !a.bozza).map((a) => [a.id, a.url])));
 PAGINE_FISSE = leggiPagine();
 MENU_SPECIALE_GTA6 = raccogliSpecialeGta6(perLingua[PRINCIPALE].filter((a) => !a.bozza)).totale > 0;
+ANCORE_HOME = tuttePerLingua((l) => ancoreHome(pianoHome(perLingua[l], { oggi: OGGI }), { newsletter: l === PRINCIPALE }));
 
 fs.rmSync(DIST, { recursive: true, force: true });
 copiaCartella(PUBBLICO, DIST);
