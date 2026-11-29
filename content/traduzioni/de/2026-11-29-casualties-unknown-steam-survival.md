@@ -3,6 +3,8 @@ titolo: "Casualties: Unknown, das Höhlen-Survivalspiel mit 98 % positiven Bewer
 titolo_seo: "Casualties: Unknown: Indie-Survival mit 98 % auf Steam"
 sommario: "Casualties: Unknown ist ein 2D-Indie-Survivalspiel in einer Höhle: Auf Steam hat es 98 % positive Bewertungen und 125.000 Exemplare in der ersten Woche."
 slug: "casualties-unknown-steam-hoehlen-survival"
+alt_immagine: "Spielszene aus Casualties: Unknown von der offiziellen Steam-Seite"
+crediti_immagine: "Bild: Orsoniks / Oro Interactive via Steam"
 ---
 
 **Casualties: Unknown** ist ein 2D-Survivalspiel, das in einer Höhle spielt, und eine der Indie-Überraschungen des Novembers auf Steam. Es ist am 9. November für PC erschienen und hat zum Zeitpunkt dieses Artikels 98 % positive Bewertungen bei über 5.700 englischsprachigen Rezensionen, mit der Einstufung „Äußerst positiv“. Entwickelt wird es von **Orsoniks**, der laut der Pressemitteilung zum Launch allein arbeitet, veröffentlicht von **Oro Interactive**.

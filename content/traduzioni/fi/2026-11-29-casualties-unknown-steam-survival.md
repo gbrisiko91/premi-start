@@ -3,6 +3,8 @@ titolo: "Casualties: Unknown, luolaselviytymispeli, jolla on 98 % myönteisiä a
 titolo_seo: "Casualties: Unknown, indie-selviytymispeli 98 % Steamissa"
 sommario: "Casualties: Unknown on luolaan sijoittuva 2D-indie-selviytymispeli: Steamissa 98 % myönteisiä arvioita ja 125 000 kopiota ensimmäisellä viikolla."
 slug: "casualties-unknown-steam-selviytymispeli"
+alt_immagine: "Kuvakaappaus Casualties: Unknown -pelistä virallisella Steam-sivulla"
+crediti_immagine: "Kuva: Orsoniks / Oro Interactive Steamin kautta"
 ---
 
 **Casualties: Unknown** on luolaan sijoittuva 2D-selviytymispeli ja yksi marraskuun indie-yllätyksistä Steamissa. Se julkaistiin PC:lle 9. marraskuuta, ja tätä kirjoitettaessa sillä on 98 % myönteisiä arvioita yli 5 700 englanninkielisestä arviosta ja luokitus ”Erittäin myönteinen”. Sitä kehittää **Orsoniks**, joka julkaisun lehdistötiedotteen mukaan työskentelee yksin, ja julkaisee **Oro Interactive**.

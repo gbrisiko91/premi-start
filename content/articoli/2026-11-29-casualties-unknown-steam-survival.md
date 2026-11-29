@@ -8,6 +8,10 @@ categoria: pc
 tag: [casualties-unknown, indie, steam, survival]
 viralita: 60
 bozza: false
+immagine: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4576490/6cffec4a8a9a855bd37c6a3f1ccb15bfc7e369ae/ss_6cffec4a8a9a855bd37c6a3f1ccb15bfc7e369ae.1920x1080.jpg?t=1794232782"
+immagine_riserva: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4576490/907888dce73f50c48410b5ab92971a0d95776b29/header.jpg?t=1794232782"
+alt_immagine: "Schermata di gioco di Casualties: Unknown dalla pagina Steam ufficiale"
+crediti_immagine: "Immagine: Orsoniks / Oro Interactive via Steam"
 verifica:
   stato: verificata
   natura: ufficiale

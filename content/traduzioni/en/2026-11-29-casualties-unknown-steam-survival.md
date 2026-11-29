@@ -3,6 +3,8 @@ titolo: "Casualties: Unknown, the cave survival game with 98% positive reviews o
 titolo_seo: "Casualties: Unknown, the indie survival game at 98% on Steam"
 sommario: "Casualties: Unknown is a 2D indie survival game set in a cave: on Steam it has 98% positive reviews and sold 125,000 copies in its first week."
 slug: "casualties-unknown-steam-survival-reviews"
+alt_immagine: "Gameplay screenshot of Casualties: Unknown from its official Steam page"
+crediti_immagine: "Image: Orsoniks / Oro Interactive via Steam"
 ---
 
 **Casualties: Unknown** is a 2D survival game set in a cave, and it is one of November's indie surprises on Steam. It came out on PC on 9 November and, at the time of writing, it has 98% positive reviews out of more than 5,700 English-language reviews, with an "Overwhelmingly Positive" rating. It is developed by **Orsoniks**, who according to the launch press release works alone, and published by **Oro Interactive**.

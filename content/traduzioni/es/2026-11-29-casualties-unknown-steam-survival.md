@@ -3,6 +3,8 @@ titolo: "Casualties: Unknown, el survival en una cueva con un 98 % de valoracion
 titolo_seo: "Casualties: Unknown, el survival indie al 98 % en Steam"
 sommario: "Casualties: Unknown es un survival indie en 2D ambientado en una cueva: tiene un 98 % de reseñas positivas en Steam y 125.000 copias en su primera semana."
 slug: "casualties-unknown-survival-steam"
+alt_immagine: "Captura de Casualties: Unknown de su página oficial de Steam"
+crediti_immagine: "Imagen: Orsoniks / Oro Interactive vía Steam"
 ---
 
 **Casualties: Unknown** es un survival en 2D ambientado en una cueva, y una de las sorpresas indie de noviembre en Steam. Salió en PC el 9 de noviembre y, en el momento de escribir esto, tiene un 98 % de reseñas positivas sobre más de 5.700 reseñas en inglés, con la valoración "Extremadamente positivas". Lo desarrolla **Orsoniks**, que según el comunicado de prensa del lanzamiento trabaja en solitario, y lo publica **Oro Interactive**.

@@ -3,6 +3,8 @@ titolo: "Casualties: Unknown、Steamで98%が好評の洞窟サバイバル"
 titolo_seo: "Casualties: Unknown、Steamで98%好評のインディーサバイバル"
 sommario: "Casualties: Unknownは洞窟が舞台の2Dインディーサバイバル。Steamでは98%が好評で、発売初週に12万5,000本を販売した。"
 slug: "casualties-unknown-steam-cave-survival-98-percent"
+alt_immagine: "Steam公式ページに掲載されたCasualties: Unknownのゲーム画面"
+crediti_immagine: "画像：Orsoniks / Oro Interactive（Steam）"
 ---
 
 **Casualties: Unknown**は洞窟を舞台にした2Dのサバイバルゲームで、11月のSteamにおけるインディーのサプライズ作品のひとつだ。11月9日にPCで発売され、執筆時点では5,700件を超える英語レビューのうち98%が好評で、評価は「圧倒的に好評」となっている。開発は、発売時のプレスリリースによれば一人で制作している**Orsoniks**、パブリッシャーは**Oro Interactive**だ。
