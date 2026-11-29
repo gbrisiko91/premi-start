@@ -18,6 +18,10 @@ Il modo più semplice per raggiungerci è scrivere a **[{{EMAIL}}](mailto:{{EMAI
 - **Sviluppatori ed editori**: comunicati stampa, press kit e codici per le prove sono benvenuti, soprattutto dagli studi italiani e indipendenti. Ricevere un comunicato non significa che ne parleremo, e non accettiamo articoli a pagamento.
 - **Collaborazioni**: se vuoi scrivere per noi o proporre un progetto, raccontaci chi sei e cosa hai in mente.
 
+## Scoperte Indie
+
+Se sviluppi videogiochi, consulta la [pagina dedicata agli sviluppatori]({{LINK:sviluppatori}}) per sapere come presentarci il tuo progetto.
+
 ## Privacy e dati
 
 Per domande sui tuoi dati personali, consulta l'[informativa privacy]({{LINK:privacy}}) oppure scrivici all'indirizzo sopra.

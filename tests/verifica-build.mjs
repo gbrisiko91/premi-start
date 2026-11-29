@@ -237,3 +237,16 @@ const stileTornaSu = fs.readFileSync("dist/stile.css", "utf8");
 assert.ok(stileTornaSu.includes(".torna-su[hidden]"), "Il pulsante non deve apparire prima dello scroll");
 
 console.log("OK: tutte le lingue, indici, articoli e asset verificati.");
+
+// Scoperte Indie: pagine IT/EN, accesso dall'hub e contatti, indicizzazione.
+for (const [prefix, slug, contact] of [["", "sviluppatori", "contatti"], ["en/", "developers", "contact"]]) {
+  const url = `/${prefix}${slug}/`;
+  const html = fs.readFileSync(`dist${url}index.html`, "utf8");
+  assert.ok(html.includes("mailto:redazione@soffiacartuccia.it?subject="), `CTA email assente: ${url}`);
+  assert.ok(html.includes(`https://soffiacartuccia.it${url}`), `Canonical assente: ${url}`);
+  assert.ok(fs.readFileSync("dist/sitemap.xml", "utf8").includes(`https://soffiacartuccia.it${url}`), `Sitemap: ${url}`);
+  assert.ok(fs.readFileSync(`dist/${prefix}${contact}/index.html`, "utf8").includes(`href="${url}"`), `Link contatti: ${url}`);
+  const lingua = prefix ? "en" : "it";
+  const hub = fs.readFileSync(`dist/${prefix}${R[lingua].seg.indie}/index.html`, "utf8");
+  assert.ok(hub.includes(`href="${url}"`), `Link hub indie: ${url}`);
+}
