@@ -6,7 +6,7 @@
 // Le recensioni, le prime impressioni e le interviste già pubblicate entrano nella homepage («Dalla redazione»)
 // tramite i tag editoriali esistenti. Proposta per un hub futuro in COLLABORAZIONE.md (Navigation Update).
 
-import { selezionaCarosello } from "./carosello-home.mjs";
+import { selezionaCarosello, giornoRoma } from "./carosello-home.mjs";
 
 export const ID_MENU = "menu-sito";
 // Ancora del pulsante della testata: senza JavaScript il collegamento «Chiudi» del pannello punta qui,
@@ -142,6 +142,15 @@ export function selezionaOriginali(articoli, esclusi = new Set()) {
     if (a) scelti.push({ formato, a });
   }
   return scelti;
+}
+
+// Richiamo stabile all'ultima recensione: resta visibile anche quando la prova è nel carosello.
+// L'elenco arriva già nell'ordine del sito. Una bozza o una data futura non può diventare un richiamo pubblico.
+export function selezionaRecensioneHome(articoli, { oggi }) {
+  return selezionaRecensioni(articoli).find((a) => {
+    const giorno = giornoRoma(a.data);
+    return giorno && giorno <= oggi;
+  }) || null;
 }
 
 // Piano della homepage, condiviso fra home() e il menu: decide quali sezioni (e quindi quali ancore) esistono.

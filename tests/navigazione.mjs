@@ -5,7 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { LINGUE, T } from "../lingue.mjs";
 import config from "../sito.config.mjs";
-import { TESTI_NAV, FORMATI_ORIGINALI, ICONE_MENU, hrefInterno, gruppiNavigazione, renderNavigazione, selezionaOriginali, pianoHome, ancoreHome, filtraAncore, ID_MENU, ID_APRI, selezionaRecensioni } from "../strumenti/navigazione.mjs";
+import { TESTI_NAV, FORMATI_ORIGINALI, ICONE_MENU, hrefInterno, gruppiNavigazione, renderNavigazione, selezionaOriginali, pianoHome, ancoreHome, filtraAncore, ID_MENU, ID_APRI, selezionaRecensioni, selezionaRecensioneHome } from "../strumenti/navigazione.mjs";
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const DIST = path.join(ROOT, "dist");
@@ -49,6 +49,40 @@ test("contenuti originali: un articolo per formato, pubblicato e non già mostra
   const lista = [a("r-bozza", ["recensione"], true), a("r1", ["recensione"]), a("r2", ["recensione"]), a("i1", ["Intervista"]), a("x", ["indie"])];
   assert.deepEqual(selezionaOriginali(lista, new Set()).map((x) => [x.formato, x.a.id]), [["recensione", "r1"], ["intervista", "i1"]]);
   assert.deepEqual(selezionaOriginali(lista, new Set(["r1", "i1"])).map((x) => x.a.id), ["r2"]);
+});
+
+test("richiamo recensione: esclude bozze, date future e invalide, senza limite di freschezza", () => {
+  const a = (id, data, extra = {}) => ({ id, data, tag: ["recensione"], ...extra });
+  const vecchia = a("pubblicata", "2026-10-01");
+  const lista = [a("bozza", "2026-11-29", { bozza: true }), a("futura", "2026-11-30"), a("senza-data", "non-valida"), a("impressioni", "2026-11-29", { tag: ["prime-impressioni"] }), vecchia];
+  assert.equal(selezionaRecensioneHome(lista, { oggi: "2026-11-29" }), vecchia);
+  assert.equal(selezionaRecensioneHome(lista.slice(0, -1), { oggi: "2026-11-29" }), null);
+  assert.equal(selezionaRecensioneHome([], { oggi: "2026-11-29" }), null);
+  const oggi = a("oggi", "2026-11-29");
+  assert.equal(selezionaRecensioneHome([oggi, vecchia], { oggi: "2026-11-29" }), oggi);
+});
+
+test("homepage: recensione stabile prima di Hype solo in italiano e link Hype verso l'archivio locale", () => {
+  for (const l of CODICI) {
+    const html = leggi(`${pre(l)}index.html`);
+    const indice = JSON.parse(leggi(`indice-${l}.json`));
+    const oggi = html.match(/data-oggi="([^"]+)"/)?.[1];
+    assert.ok(oggi, `${l}: giorno della build presente nel carosello`);
+    const prova = selezionaRecensioneHome(indice, { oggi });
+    const richiamo = html.match(/<aside class="home-prova"[\s\S]*?<\/aside>/)?.[0] || "";
+    if (l === "it" && prova) {
+      assert.ok(richiamo.includes(`href="${prova.url}"`));
+      assert.ok(richiamo.includes('href="/recensioni/"'));
+      assert.ok(html.indexOf('id="t-prova-home"') < html.indexOf('id="t-classifica"'));
+      const resto = html.slice(html.indexOf('id="t-redazione"'));
+      assert.ok(!resto.includes(`href="${prova.url}"`), "la recensione non deve ripetersi nelle schede della redazione");
+    } else {
+      assert.equal(richiamo, "", `${l}: niente richiamo senza recensione italiana pubblicata`);
+    }
+    const nota = html.match(/<p class="classifica-nota">[\s\S]*?<\/p>/)?.[0];
+    assert.ok(nota?.includes(`href="/${pre(l)}${T[l].seg.archivio}/"`), `${l}: Tutte le notizie porta all'archivio`);
+    assert.doesNotMatch(nota, /come-lavoriamo|how-we-work/);
+  }
 });
 
 test("ogni pagina ha un solo menu con i quattro gruppi e collegamenti esistenti nella stessa lingua", () => {
