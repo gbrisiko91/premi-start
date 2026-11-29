@@ -246,7 +246,6 @@ for (const [prefix, slug, contact] of [["", "sviluppatori", "contatti"], ["en/",
   assert.ok(html.includes(`https://soffiacartuccia.it${url}`), `Canonical assente: ${url}`);
   assert.ok(fs.readFileSync("dist/sitemap.xml", "utf8").includes(`https://soffiacartuccia.it${url}`), `Sitemap: ${url}`);
   assert.ok(fs.readFileSync(`dist/${prefix}${contact}/index.html`, "utf8").includes(`href="${url}"`), `Link contatti: ${url}`);
-  const lingua = prefix ? "en" : "it";
-  const hub = fs.readFileSync(`dist/${prefix}${R[lingua].seg.indie}/index.html`, "utf8");
+  const hub = fs.readFileSync(`dist/${prefix}indie/index.html`, "utf8");
   assert.ok(hub.includes(`href="${url}"`), `Link hub indie: ${url}`);
 }
