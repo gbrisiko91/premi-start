@@ -49,7 +49,7 @@ L'uscita è prevista nel 2027 su PC Windows tramite Steam: la pagina Steam indic
 
 Lo studio descrive un mondo diviso in tre regni, Calum, Dorneval e Vargheim, che vivono una pace fragile. Secondo lo sviluppatore la demo dura circa due o tre ore e si concentra sull'atto iniziale, con il villaggio di Grünthal e i suoi dintorni.
 
-Sulla pagina Steam Runecraft Studios dichiara di aver usato l'IA generativa come supporto per alcuni elementi: parte degli ambienti e degli sfondi, le immagini dello store e alcuni passaggi atmosferici della colonna sonora. Secondo lo studio, personaggi, sprite, animazioni e tileset sono realizzati a mano da artisti e musicisti freelance, e tutto il materiale assistito dall'IA viene rielaborato e selezionato a mano.
+La pagina Steam contiene anche una dichiarazione sull'uso dell'IA generativa. Lo sviluppatore spiega di lavorare al gioco da solo, insieme ad artisti e musicisti freelance che realizzano a mano personaggi, sprite, animazioni e tileset. L'IA generativa, sempre secondo la dichiarazione, fa da supporto per una parte della grafica degli ambienti, per gli sfondi, per le immagini dello store e per alcuni passaggi atmosferici in parti della colonna sonora; questo materiale viene rielaborato e selezionato a mano prima della pubblicazione.
 
 ## Il primo impatto: una presentazione molto curata
 
@@ -79,7 +79,7 @@ Quando arriva un tutorial, il gioco chiede se volete vederlo o saltarlo, una pos
 
 ![Tutorial On the Road di NOSTRA con i pulsanti Show Tutorial e Skip](/img/articoli/nostra/nostra-tutorial.webp "Screenshot: Soffia Cartuccia da NOSTRA (Runecraft Studios)")
 
-Nel menu iniziale compare anche l'opzione Hardcore, segnalata come sperimentale e richiesta dalla community: si ha una sola vita e, se Gareth cade, il salvataggio viene cancellato. Le fonti ufficiali, la pagina Steam e il factsheet, indicano però che modalità Difficile e Hardcore si sbloccano dopo la prima partita. Resta quindi da chiarire con lo studio se nella demo sia già selezionabile dal primo avvio.
+Nel menu iniziale è visibile anche l'opzione Hardcore, indicata come sperimentale: una sola vita e, se Gareth cade, il salvataggio viene cancellato. Non abbiamo verificato se nella demo si possa già attivare.
 
 ## Gareth, i dialoghi e le prime missioni a Grünthal
 
@@ -154,7 +154,7 @@ Le grafiche di presentazione e soprattutto la colonna sonora sono gli elementi c
 
 ## Dove scaricare la demo gratuita di NOSTRA
 
-La demo Alpha di NOSTRA è gratuita e si scarica dalla [pagina Steam della demo](https://store.steampowered.com/app/5309710/NOSTRA_Demo/). Dalla [pagina Steam del gioco](https://store.steampowered.com/app/4743190/NOSTRA/) potete aggiungerlo alla lista dei desideri. Lo studio chiede di non mostrare il finale della demo, e infatti nei nostri video e nelle immagini non c'è.
+La demo Alpha di NOSTRA è gratuita e si scarica dalla [pagina Steam della demo](https://store.steampowered.com/app/5309710/NOSTRA_Demo/). Dalla [pagina Steam del gioco](https://store.steampowered.com/app/4743190/NOSTRA/) potete aggiungerlo alla lista dei desideri. Lo studio chiede alla stampa di non mostrare il finale della demo.
 
 Se cercate altre scoperte di questo tipo, le trovate nella nostra rubrica [Scoperte Indie](/indie/). Tra le prove recenti c'è anche la nostra [recensione di Swept Under](/articoli/swept-under-recensione/).
 

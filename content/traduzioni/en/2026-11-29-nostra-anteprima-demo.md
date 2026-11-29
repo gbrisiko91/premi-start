@@ -10,7 +10,7 @@ crediti_immagine: "Image: Runecraft Studios, official press kit (used with permi
 
 Save slots and a pixel art village to explore on foot: anyone who grew up with classic RPGs will recognise the approach of **NOSTRA** straight away. I played the free alpha demo available on Steam, on PC, and this is what I found.
 
-This is a preview, not a review. The NOSTRA demo is still in alpha (the build I played is DEV.0.30.2 NW 0.82.0) and a lot can change before release, so there is no score.
+The NOSTRA demo is still in alpha (the build I played is DEV.0.30.2 NW 0.82.0) and a lot can change before release, so these are first impressions with no score.
 
 ![NOSTRA title menu with the logo, the Hardcore option and the alpha demo version number](/img/articoli/nostra/nostra-menu-iniziale.webp "Screenshot: Soffia Cartuccia from NOSTRA (Runecraft Studios)")
 
@@ -22,7 +22,7 @@ Release is planned for 2027 on Windows PC via Steam: the Steam page only gives t
 
 The studio describes a world split into three kingdoms, Calum, Dorneval and Vargheim, living in a fragile peace. According to the developer, the demo lasts about two to three hours and focuses on the opening act, with the village of Grünthal and its surroundings.
 
-On the Steam page, Runecraft Studios states that generative AI was used to support some elements: part of the environment art and backgrounds, the store art and some atmospheric passes of the soundtrack. According to the studio, characters, sprites, animations and tilesets are hand-made by freelance artists and musicians, and all AI-assisted material is reworked and curated by hand.
+The Steam page also carries a statement on the use of generative AI. The developer says they make the game alone, working with freelance artists and musicians who create the characters, sprites, animations and tilesets by hand. According to the same statement, generative AI supports some of the environment art, the backgrounds, the store art and some atmospheric passes on parts of the soundtrack; this material is reworked and curated by hand before release.
 
 ## First impressions: a carefully crafted presentation
 
@@ -44,7 +44,7 @@ The birdsong, on the other hand, seemed slightly too loud compared with everythi
 
 ## Save slots and optional tutorials
 
-NOSTRA uses the classic save slot system, which I personally prefer. You pick a slot and pick up from there, the old-fashioned way.
+NOSTRA uses the classic save slot system, which I personally prefer. You choose a slot and carry on from there, the old-fashioned way.
 
 ![NOSTRA Save Game screen with empty save slots](/img/articoli/nostra/nostra-salvataggi.webp "Screenshot: Soffia Cartuccia from NOSTRA (Runecraft Studios)")
 
@@ -52,7 +52,7 @@ When a tutorial comes up, the game asks whether you want to see it or skip it, a
 
 ![NOSTRA On the Road tutorial with the Show Tutorial and Skip buttons](/img/articoli/nostra/nostra-tutorial.webp "Screenshot: Soffia Cartuccia from NOSTRA (Runecraft Studios)")
 
-The title menu also shows a Hardcore option, labelled as experimental and requested by the community: you get one life and, if Gareth falls, the save is deleted. The official sources, the Steam page and the fact sheet, say that Hard Mode and Hardcore unlock after the first run. Whether the option can already be selected in the demo from the very first launch is something still to clarify with the studio.
+The title menu also shows a Hardcore option, labelled as experimental: one life, and if Gareth falls, the save is deleted. We have not checked whether it can already be switched on in the demo.
 
 ## Gareth, dialogue and the first quests in Grünthal
 
@@ -111,7 +111,7 @@ And this is an official image of a fight in the woods, taken from the press kit:
 
 ## Keyboard, controller and stamina
 
-Gareth moves with WASD or the arrow keys. I also tried an Xbox controller and a compatible pad: in both cases movement was precise and the sensitivity was excellent. That opinion is about getting around, not about combat.
+Gareth moves with WASD or the arrow keys. I also tried an Xbox controller and a compatible pad: in both cases movement was precise and the sensitivity was excellent. That opinion covers movement only.
 
 When you sprint, stamina drains fairly quickly. It also recovers just as fast, and to me that balance is acceptable. Fittingly, the On the Road tutorial tells you to mind your breath when you dash.
 
@@ -127,7 +127,7 @@ The presentation artwork and, above all, the soundtrack are what I liked most. I
 
 ## Where to download the free NOSTRA demo
 
-The NOSTRA alpha demo is free and can be downloaded from the [Steam demo page](https://store.steampowered.com/app/5309710/NOSTRA_Demo/). On the [game's Steam page](https://store.steampowered.com/app/4743190/NOSTRA/) you can add it to your wishlist. The studio asks press not to show the ending of the demo, and it does not appear in our videos or images.
+The NOSTRA alpha demo is free and can be downloaded from the [Steam demo page](https://store.steampowered.com/app/5309710/NOSTRA_Demo/). On the [game's Steam page](https://store.steampowered.com/app/4743190/NOSTRA/) you can add it to your wishlist. The studio asks press not to show the ending of the demo.
 
 You can find more discoveries like this one in our [Indie discoveries](/en/indie/) section. Among our recent hands-on pieces there is also our [Swept Under review](/articoli/swept-under-recensione/).
 
