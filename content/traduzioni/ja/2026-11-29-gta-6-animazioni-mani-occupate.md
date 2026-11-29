@@ -3,6 +3,8 @@ titolo: "GTA 6、Rockstarはすべての物を3通りでアニメーション化
 titolo_seo: "GTA 6 アニメーション：すべての物を3通りで制作"
 sommario: "GTA 6では物とのインタラクションごとに、空いている手に応じて3種類のアニメーションがある。RockstarのMike Jonesが数カ月の作業を語った。"
 slug: "gta-6-animations-hands-full-three-versions"
+alt_immagine: "Grand Theft Auto VIの公式ポスター"
+crediti_immagine: "画像：Rockstar Games、GTA VI公式サイト"
 ---
 
 **GTA 6**では、物とのインタラクションがすべて3つのバージョンでアニメーション化されている。両手が空いている場合、右手だけが空いている場合、左手だけが空いている場合だ。GamesRadar+が**Rockstar Games**のアニメーションディレクターとして紹介している**Mike Jones**が、11月25日のBlueskyへの投稿と、28日に公開された同メディアのインタビューで説明した。

@@ -3,6 +3,8 @@ titolo: "GTA 6: Rockstar animated every object three times, the work behind full
 titolo_seo: "GTA 6 animations: every object animated three times"
 sommario: "In GTA 6 every object interaction has three different animations depending on which hands are free. Rockstar's Mike Jones explains: months of work."
 slug: "gta-6-animations-hands-full-three-versions"
+alt_immagine: "Official poster for Grand Theft Auto VI"
+crediti_immagine: "Image: Rockstar Games, official GTA VI website"
 ---
 
 In **GTA 6** every interaction with an object was animated in three versions: with both hands free, with only the right hand free and with only the left. This was explained by **Mike Jones**, whom GamesRadar+ describes as animation director at **Rockstar Games**, in a Bluesky post on 25 November and in an interview with the outlet published on the 28th.

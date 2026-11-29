@@ -3,6 +3,8 @@ titolo: "Casualties: Unknown — пещерный survival с 98% положит
 titolo_seo: "Casualties: Unknown — инди-survival с 98% в Steam"
 sommario: "Casualties: Unknown — двухмерный инди-survival в пещере: 98% положительных отзывов в Steam и 125 000 проданных копий уже за первую неделю продаж."
 slug: "casualties-unknown-steam-survival"
+alt_immagine: "Скриншот Casualties: Unknown с официальной страницы в Steam"
+crediti_immagine: "Изображение: Orsoniks / Oro Interactive, Steam"
 ---
 
 **Casualties: Unknown** — двухмерный survival, действие которого происходит в пещере, и одна из ноябрьских инди-неожиданностей в Steam. Игра вышла на ПК 9 ноября и на момент написания имеет 98% положительных отзывов из более чем 5 700 англоязычных, с оценкой «Крайне положительные». Её разрабатывает **Orsoniks**, который, согласно пресс-релизу к запуску, работает в одиночку, а издаёт **Oro Interactive**.

@@ -3,6 +3,8 @@ titolo: "Casualties: Unknown, överlevnadsspelet i en grotta med 98 % positiva o
 titolo_seo: "Casualties: Unknown, indie-survival med 98 % på Steam"
 sommario: "Casualties: Unknown är ett indie-survival i 2D i en grotta: på Steam har det 98 % positiva recensioner och sålde 125 000 exemplar den första veckan."
 slug: "casualties-unknown-steam-survival-grotta"
+alt_immagine: "Skärmbild från Casualties: Unknown från den officiella Steam-sidan"
+crediti_immagine: "Bild: Orsoniks / Oro Interactive via Steam"
 ---
 
 **Casualties: Unknown** är ett överlevnadsspel i 2D som utspelar sig i en grotta, och det är en av novembers indieöverraskningar på Steam. Det släpptes till PC den 9 november och har i skrivande stund 98 % positiva recensioner av över 5 700 recensioner på engelska, med omdömet "Extremt positiva". Det utvecklas av **Orsoniks**, som enligt pressmeddelandet vid lanseringen arbetar ensam, och ges ut av **Oro Interactive**.
