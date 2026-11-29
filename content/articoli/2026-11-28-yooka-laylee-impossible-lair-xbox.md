@@ -9,8 +9,7 @@ tag: [yooka-laylee, playtonic, xbox, ps5, nintendo-switch-2]
 viralita: 66
 bozza: false
 immagine: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/846870/header.jpg?t=1777472370"
-immagine_riserva: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/846870/capsule_616x353.jpg"
-alt_immagine: "Immagine promozionale ufficiale di Yooka-Laylee and the Impossible Lair dalla pagina Steam"
+alt_immagine: "Immagine promozionale di Yooka-Laylee and the Impossible Lair, il gioco base della Definitive Edition"
 crediti_immagine: "Immagine: Playtonic Games via Steam"
 verifica:
   stato: verificata

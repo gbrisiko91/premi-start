@@ -3,7 +3,7 @@ titolo: "Yooka-Laylee Impossible Lair Definitive Edition не выйдет на 
 titolo_seo: "Yooka-Laylee Impossible Lair Definitive Edition без Xbox"
 sommario: "Definitive Edition игры Yooka-Laylee and the Impossible Lair выйдет 15 декабря на PS5, Switch 2 и ПК, но не на Xbox: для Playtonic это слишком дорого."
 slug: "yooka-laylee-impossible-lair-definitive-edition-xbox"
-alt_immagine: "Официальное промо-изображение Yooka-Laylee and the Impossible Lair"
+alt_immagine: "Промо-изображение Yooka-Laylee and the Impossible Lair — базовой игры Definitive Edition"
 crediti_immagine: "Изображение: Playtonic Games, Steam"
 ---
 

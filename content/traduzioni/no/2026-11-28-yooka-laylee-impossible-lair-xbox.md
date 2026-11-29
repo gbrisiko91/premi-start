@@ -3,7 +3,7 @@ titolo: "Yooka-Laylee Impossible Lair Definitive Edition hopper over Xbox: her e
 titolo_seo: "Yooka-Laylee Impossible Lair Definitive Edition uten Xbox"
 sommario: "Definitive Edition av Yooka-Laylee and the Impossible Lair kommer 15. desember på PS5, Switch 2 og PC, men ikke Xbox: det koster for mye for Playtonic."
 slug: "yooka-laylee-impossible-lair-definitive-edition-xbox"
-alt_immagine: "Offisielt reklamebilde for Yooka-Laylee and the Impossible Lair"
+alt_immagine: "Reklamebilde for Yooka-Laylee and the Impossible Lair, grunnspillet til Definitive Edition"
 crediti_immagine: "Bilde: Playtonic Games via Steam"
 ---
 

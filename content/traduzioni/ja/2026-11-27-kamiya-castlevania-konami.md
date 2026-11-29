@@ -3,8 +3,6 @@ titolo: "神谷英樹が Castlevania を作りたい：Bayonetta の生みの親
 titolo_seo: "神谷英樹が Castlevania 制作を希望：Konami に呼びかけ"
 sommario: "神谷英樹が Konami と新しい Castlevania を作りたいと YouTube チャンネルで語った。Bayonetta の生みの親だが、まずは Okami の続編が先だ。"
 slug: "hideki-kamiya-castlevania-konami"
-alt_immagine: "Castlevania Dominus Collectionの公式プロモーション画像"
-crediti_immagine: "画像：Konami（Steam）"
 ---
 
 Devil May Cry、Bayonetta、Okami の生みの親である **神谷英樹** が、**Castlevania** を手がけたいと考えている。これは自身の YouTube チャンネルでファンの質問に答えるシリーズ「Hideki Kamiya Replies」の第14回で語られたもので、動画は今週公開され、11月25日から26日にかけて海外メディアが取り上げた。

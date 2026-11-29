@@ -3,8 +3,6 @@ titolo: "Хидеки Камия хочет сделать Castlevania: отец
 titolo_seo: "Камия хочет сделать Castlevania: обращение к Konami"
 sommario: "Хидеки Камия хотел бы сделать новую Castlevania с Konami: отец Bayonetta сказал об этом на своём YouTube-канале, но сначала у него сиквел Okami."
 slug: "kamiya-castlevania-konami"
-alt_immagine: "Официальное промо-изображение Castlevania Dominus Collection"
-crediti_immagine: "Изображение: Konami, Steam"
 ---
 
 **Хидеки Камия**, создатель Devil May Cry, Bayonetta и Okami, хотел бы взяться за **Castlevania**. Об этом он сказал в четырнадцатом выпуске «Hideki Kamiya Replies», серии, в которой он отвечает фанатам на своём YouTube-канале. Выпуск вышел на этой неделе, и 25–26 ноября его подхватила международная пресса.

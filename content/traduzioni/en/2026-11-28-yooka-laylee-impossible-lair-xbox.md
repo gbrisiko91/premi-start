@@ -3,7 +3,7 @@ titolo: "Yooka-Laylee Impossible Lair Definitive Edition skips Xbox: here's why"
 titolo_seo: "Yooka-Laylee Impossible Lair Definitive Edition skips Xbox"
 sommario: "Yooka-Laylee and the Impossible Lair Definitive Edition launches 15 December on PS5, Switch 2 and PC, but not Xbox: Playtonic says it costs too much."
 slug: "yooka-laylee-impossible-lair-definitive-edition-xbox"
-alt_immagine: "Official promotional image of Yooka-Laylee and the Impossible Lair"
+alt_immagine: "Promotional image of Yooka-Laylee and the Impossible Lair, the base game of the Definitive Edition"
 crediti_immagine: "Image: Playtonic Games via Steam"
 ---
 

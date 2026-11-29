@@ -3,8 +3,6 @@ titolo: "Hideki Kamiya vil lage Castlevania: Bayonetta-skaperens oppfordring til
 titolo_seo: "Kamiya vil lage Castlevania: oppfordring til Konami"
 sommario: "Hideki Kamiya vil gjerne lage et nytt Castlevania med Konami: Bayonetta-skaperen sa det på YouTube-kanalen sin, men først kommer oppfølgeren til Okami."
 slug: "kamiya-castlevania-konami"
-alt_immagine: "Offisielt reklamebilde for Castlevania Dominus Collection"
-crediti_immagine: "Bilde: Konami via Steam"
 ---
 
 **Hideki Kamiya**, skaperen av Devil May Cry, Bayonetta og Okami, vil gjerne få fingrene i **Castlevania**. Det sa han i den fjortende episoden av «Hideki Kamiya Replies», serien der han svarer fansen på YouTube-kanalen sin. Episoden kom ut denne uken og ble fanget opp av internasjonal presse 25. og 26. november.
