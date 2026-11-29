@@ -18,7 +18,7 @@ The data controller is **{{TITOLARE}}**. For any privacy question you can write 
 
 - {{NOME_SITO}} **does not use cookies**, neither for profiling nor for statistics.
 - We do not use third-party traffic analytics or advertising. We only count aggregate clicks on the three wallpaper download buttons, without cookies or visitor identifiers.
-- We don't ask you to register and we don't collect your name, email or other personal data.
+- We don't ask you to register. We only collect your email address directly if you choose to subscribe to the newsletter or write to us, for example to pitch a game.
 - Our fonts are hosted on our own site: your visit is not shared with Google Fonts.
 
 ## Data collected while browsing
@@ -40,6 +40,18 @@ The stated legal basis for this processing is legitimate interest in preventing 
 When you take part in a poll, we store a **pseudonymous technical identifier** based on your IP address and the poll, together with your selected answer, to limit duplicate votes. Historical identifiers used an unkeyed hash; new ones use server-keyed HMAC. We do not regard these identifiers as fully anonymous. Poll records remain with Netlify for the poll's history; only aggregate results are published. Your browser also saves your choice in *localStorage* to show the results.
 
 The stated legal basis for this processing is legitimate interest in preventing duplicate votes and displaying reliable results (GDPR Art. 6(1)(f)); the controller should review the assessment.
+
+## Pitches and correspondence with developers
+
+If you email us to pitch a game (for example from the [For developers]({{LINK:sviluppatori}}) page) or about other editorial matters, we process the data contained in your message: your name and email address, your role and studio name if provided, the text of the message, and any links and materials you choose to share (press kit, trailer, images, details about review copies and embargoes).
+
+**Why we use it.** To evaluate your pitch, reply to you, arrange a possible review, preview or interview, and keep a record of permissions to use materials, agreed embargoes and the review copies we disclose in our articles. The legal basis is our legitimate interest in handling editorial correspondence and properly documenting sources and permissions (Art. 6(1)(f) GDPR); if we decide to work together, also the pre-contractual or contractual steps you request (Art. 6(1)(b)).
+
+**What we don't do.** Your pitch is sent with your own email service: the site does not use forms, databases or tracking tools to collect it. Writing to us does **not** subscribe you to the newsletter and we do not use your address for promotional messages. We do not share your data with third parties; messages are stored in the editorial mailbox, managed by our email service provider as a data processor. We do not publish private correspondence without your consent.
+
+**How long we keep it.** Pitches that are not followed up are deleted within 24 months of the last exchange. Correspondence linked to published content, including permissions and embargoes, is kept for as long as the content remains online and, after removal, for as long as needed to protect the rights of both parties.
+
+Please do not send passwords, game keys in your first message, unnecessary personal data, or other people's data without informing them. You can ask at any time to access or delete our correspondence by writing to **{{EMAIL}}**.
 
 ## Images and links to other sites
 

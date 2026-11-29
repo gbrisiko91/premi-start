@@ -249,3 +249,11 @@ for (const [prefix, slug, contact] of [["", "sviluppatori", "contatti"], ["en/",
   const hub = fs.readFileSync(`dist/${prefix}indie/index.html`, "utf8");
   assert.ok(hub.includes(`href="${url}"`), `Link hub indie: ${url}`);
 }
+
+// Informativa privacy IT/EN: corrispondenza editoriale con gli sviluppatori.
+for (const [prefix, testo, pagina] of [["", "Proposte e corrispondenza con gli sviluppatori", "/sviluppatori/"], ["en/", "Pitches and correspondence with developers", "/en/developers/"]]) {
+  const privacy = fs.readFileSync(`dist/${prefix}privacy/index.html`, "utf8");
+  assert.ok(privacy.includes(testo), `Sezione corrispondenza assente: /${prefix}privacy/`);
+  assert.ok(privacy.includes(`href="${pagina}"`), `Link alla pagina sviluppatori assente: /${prefix}privacy/`);
+  assert.ok(!privacy.includes("{{LINK:"), `Segnaposto LINK non risolto: /${prefix}privacy/`);
+}
