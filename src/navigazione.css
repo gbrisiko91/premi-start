@@ -96,6 +96,17 @@
 }
 
 /* ---------- homepage ---------- */
+.home-affianco { display: grid; gap: 1rem; min-width: 0; align-content: start; }
+.home-prova {
+  padding: 1.1rem 1.25rem .7rem; border: 1px solid var(--viola); border-radius: 18px;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--viola) 18%, var(--pannello)), var(--pannello));
+}
+.home-prova-etichetta { margin: 0 0 .65rem; color: var(--giallo); font: 800 .875rem/1.3 var(--display); }
+.home-prova h2 { margin: 0 0 .7rem; font: 800 1.1rem/1.25 var(--display); text-wrap: balance; overflow-wrap: anywhere; }
+.home-prova h2 a { text-decoration: none; }
+.home-prova h2 a:hover { color: var(--giallo); }
+.home-prova-meta { margin: 0; color: var(--tenue); font-size: .875rem; }
+.home-prova-tutte { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--giallo); font-weight: 700; text-underline-offset: .2em; }
 .home-digest { margin-top: 2.5rem; }
 .home-digest-titolo { display: flex; align-items: center; gap: .5rem; margin: 0 0 .25rem; font: italic 900 1.45rem/1.1 var(--display); font-stretch: 130%; }
 .home-digest-titolo .menu-simbolo { color: var(--viola); }

@@ -26,7 +26,7 @@ import { META_RUBRICHE } from "./strumenti/meta-rubriche.mjs";
 import { localizzaLinkArticoli } from "./strumenti/localizza-link-articoli.mjs";
 import { selezionaCarosello, urlImmagineSicuro, TESTI_CAROSELLO, FALLBACK_CAROSELLO, ROTAZIONE_MS } from "./strumenti/carosello-home.mjs";
 import { R, USCITE, SONDAGGI, NEWSLETTER } from "./rubriche.mjs";
-import { TESTI_NAV, renderNavigazione, tastoMenu, selezionaOriginali, pianoHome, ancoreHome, filtraAncore, selezionaRecensioni } from "./strumenti/navigazione.mjs";
+import { TESTI_NAV, renderNavigazione, tastoMenu, selezionaOriginali, pianoHome, ancoreHome, filtraAncore, selezionaRecensioni, selezionaRecensioneHome } from "./strumenti/navigazione.mjs";
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const CONTENUTI = path.join(ROOT, "content", "articoli");
@@ -557,6 +557,13 @@ function home(l, articoli) {
   // Navigation Update: la homepage mostra cinque blocchi; le sezioni secondarie (calendario uscite, sondaggio,
   // Retro Corner, categorie, archivio) restano nelle loro pagine, raggiungibili dal menu laterale e dalla Community.
   const k = TESTI_NAV[l] || TESTI_NAV[PRINCIPALE];
+  // La prima prova resta raggiungibile dall'apertura anche mentre le notizie ruotano.
+  // Il richiamo usa titolo e metadati già pubblicati, senza anticipare recensioni o creare hub esteri.
+  const recensioneHome = l === PRINCIPALE ? selezionaRecensioneHome(articoli, { oggi: OGGI }) : null;
+  if (recensioneHome) mostrati.add(recensioneHome.id);
+  const richiamoRecensione = recensioneHome
+    ? `<aside class="home-prova" aria-labelledby="t-prova-home"><p class="home-prova-etichetta">Provato da noi</p><h2 id="t-prova-home"><a href="${recensioneHome.url}">${esc(recensioneHome.titoloSeo || recensioneHome.titolo)}</a></h2><p class="home-prova-meta">Recensione · ${esc(nomeCat(l, recensioneHome.categoria))} · ${esc(data(l, recensioneHome.data, "breve"))}</p><a class="home-prova-tutte" href="${P.recensioni()}">Tutte le recensioni</a></aside>`
+    : "";
   // La scoperta indie è un articolo autentico già pubblicato, scelto tra i contenuti marcati con il tag 'indie'.
   const scopertaIndie = resto.find(a => a.tag.includes("indie") && !mostrati.has(a.id));
   if (scopertaIndie) mostrati.add(scopertaIndie.id);
@@ -582,11 +589,14 @@ function home(l, articoli) {
 <div class="intro-ritmo"><div><span class="eyebrow">${esc(config.nome)}</span><p>${esc(t.motto)}</p></div><a class="intro-link" href="${P.archivio(l)}">${esc(u.viewArchive)} ↗</a></div>
 <section class="eroe eroe-carosello">
   ${caroselloHome(l, carosello)}
+  <div class="home-affianco">
+  ${richiamoRecensione}
   <aside class="classifica" aria-labelledby="t-classifica">
     <h2 id="t-classifica">${esc(u.editorialHype)}</h2>
-    <p class="classifica-nota">${esc(u.editorialHypeHelp)} <a href="${urlPaginaFissa(l, "come-lavoriamo")}">${esc(u.viewAll)} ↗</a></p>
+    <p class="classifica-nota">${esc(u.editorialHypeHelp)} <a href="${P.archivio(l)}">${esc(u.viewAll)} ↗</a></p>
     <ol>${tendenza.map((a) => `<li data-colore="${colore(a.categoria)}"><a href="${a.url}">${esc(a.titolo)}</a><span class="punti">${a.viralita || "–"}</span></li>`).join("")}</ol>
   </aside>
+  </div>
 </section>
 ${ultime.length ? `<section class="flusso homepage-ultime" aria-labelledby="t-ultime"><div class="blocco-heading"><div><span class="eyebrow">01 / ${esc(t.ultimeNotizie)}</span><h2 id="t-ultime" class="titolo-sezione">${esc(t.ultime)}</h2></div><a class="intro-link" href="${P.archivio(l)}">${esc(u.viewAll)} ↗</a></div><div class="griglia">${ultime.map(scheda).join("")}</div>${digest.length ? `<div class="home-digest" aria-labelledby="t-digest"><h3 id="t-digest" class="home-digest-titolo"><span class="menu-simbolo" aria-hidden="true">◷</span>${esc(u.digest)}</h3><p class="home-digest-lead">${esc(u.digestLead)}</p><div class="digest-griglia">${digest.map((a,i)=>`<article class="digest-voce"><span class="digest-numero" aria-hidden="true">0${i+1}</span><h4><a href="${a.url}">${esc(a.titolo)}</a></h4><p>${esc(a.sommario)}</p></article>`).join("")}</div></div>` : ""}</section>` : ""}
 ${cardRedazione.length ? `<section class="blocco-novita home-redazione" aria-labelledby="t-redazione"><div class="blocco-heading"><div><span class="eyebrow">02 / ${esc(k.redazione)}</span><h2 id="t-redazione" class="titolo-sezione">${esc(k.redazione)}</h2><p>${esc(k.redazioneLead)}</p></div>${l === PRINCIPALE && MENU_RECENSIONI ? `<a class="intro-link" href="${P.recensioni()}">Tutte le recensioni ↗</a>` : ""}</div><div class="redazione-griglia">${cardRedazione.join("")}</div></section>` : ""}

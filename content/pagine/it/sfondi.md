@@ -4,11 +4,11 @@ menu: "Sfondi pixel"
 slug: "sfondi"
 ordine: 50
 descrizione: "Tre sfondi pixel gratuiti di Soffia Cartuccia per lo smartphone, in formato 1080×1920: la cartuccia, la mappa del Mondo 2 e Press Start."
-sopratitolo: "Missione 5K · Livello 2.500 sbloccato!"
-occhiello: "Grazie per i 2.500 follower! Come promesso, sono sbloccati tre sfondi in pixel art gratuiti per il telefono."
+sopratitolo: "Missione 5K · Livello 3.000 sbloccato!"
+occhiello: "Abbiamo raggiunto i 3.000 follower! I tre sfondi in pixel art sbloccati a quota 2.500 restano gratuiti per tutti."
 ---
 
-**2.500 FOLLOWER RAGGIUNTI! 🎮 Grazie a tutta la community di Soffia Cartuccia.** Avevamo promesso tre wallpaper gratuiti al traguardo: ora sono vostri, senza registrazione e senza costi.
+**3.000 FOLLOWER RAGGIUNTI! 🎮 Grazie a tutta la community di Soffia Cartuccia.** I tre wallpaper gratuiti, sbloccati al traguardo dei 2.500, restano vostri, senza registrazione e senza costi.
 
 ## Scegli il tuo sfondo
 
@@ -38,4 +38,4 @@ Gli sfondi sono gratuiti per uso personale. Se lo metti, mandaci uno screenshot 
 
 ## Il prossimo livello
 
-A **3.000 follower** si sblocca il **Mondiale delle console**: un torneo a eliminazione nelle Storie di Instagram, dove decidete voi chi vince. Seguici su [@soffiacartuccia](https://www.instagram.com/soffiacartuccia/) per non perderlo.
+Il traguardo dei **3.000 follower** è stato raggiunto! Per il **Mondiale delle console**, il torneo a eliminazione nelle Storie di Instagram dove decidete voi chi vince, segui gli aggiornamenti su [@soffiacartuccia](https://www.instagram.com/soffiacartuccia/). Il prossimo obiettivo della community è la **Missione 5K: 5.000 follower**.
