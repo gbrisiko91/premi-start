@@ -22,7 +22,9 @@ Release is planned for 2027 on Windows PC via Steam: the Steam page only gives t
 
 The studio describes a world split into three kingdoms, Calum, Dorneval and Vargheim, living in a fragile peace. According to the developer, the demo lasts about two to three hours and focuses on the opening act, with the village of Grünthal and its surroundings.
 
-The Steam page also carries a statement on the use of generative AI. The developer says they make the game alone, working with freelance artists and musicians who create the characters, sprites, animations and tilesets by hand. According to the same statement, generative AI supports some of the environment art, the backgrounds, the store art and some atmospheric passes on parts of the soundtrack; this material is reworked and curated by hand before release.
+The Steam page carries a statement on the use of generative AI, which Runecraft Studios expands on in a [page on its website about how NOSTRA is made](https://runecraftstudios.com/ai.html). The developer works alone with freelance artists and musicians: characters, sprites, animations and tilesets are drawn by hand, and according to the studio the story, dialogue, combat system and balancing are human work too.
+
+According to Steam, generative AI supports some of the environment art, the backgrounds and the store art. On its website the studio adds that some of the parallax objects in the background are generated and then selected, cropped and colour-matched, and that AI is also used for reference images that show ideas to the artists, for exploring variants and for code assistance. For the music, the developer plays and records piano, guitar, bass and other instruments, alongside external musicians such as composer Enzo De Rosa; the recordings then go through studio tools and AI, which refine and extend them (Steam mentions atmospheric passes on parts of the soundtrack). All AI-assisted material, the studio says, is reworked and curated by hand.
 
 ## First impressions: a carefully crafted presentation
 

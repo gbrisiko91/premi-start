@@ -27,6 +27,8 @@ fonti:
     url: "https://runecraftstudios.com/"
   - titolo: "Runecraft Studios, press kit di NOSTRA"
     url: "https://runecraftstudios.com/presse.html"
+  - titolo: "Runecraft Studios, come nasce NOSTRA e dove interviene l'IA"
+    url: "https://runecraftstudios.com/ai.html"
   - titolo: "Gameplay Soffia Cartuccia su PC, combattimento"
     url: "https://www.youtube.com/watch?v=6ThutHetUkg"
   - titolo: "Gameplay Soffia Cartuccia su PC, esplorazione del villaggio"
@@ -49,7 +51,9 @@ L'uscita è prevista nel 2027 su PC Windows tramite Steam: la pagina Steam indic
 
 Lo studio descrive un mondo diviso in tre regni, Calum, Dorneval e Vargheim, che vivono una pace fragile. Secondo lo sviluppatore la demo dura circa due o tre ore e si concentra sull'atto iniziale, con il villaggio di Grünthal e i suoi dintorni.
 
-La pagina Steam contiene anche una dichiarazione sull'uso dell'IA generativa. Lo sviluppatore spiega di lavorare al gioco da solo, insieme ad artisti e musicisti freelance che realizzano a mano personaggi, sprite, animazioni e tileset. L'IA generativa, sempre secondo la dichiarazione, fa da supporto per una parte della grafica degli ambienti, per gli sfondi, per le immagini dello store e per alcuni passaggi atmosferici in parti della colonna sonora; questo materiale viene rielaborato e selezionato a mano prima della pubblicazione.
+Sulla pagina Steam c'è una dichiarazione sull'uso dell'IA generativa, che Runecraft Studios approfondisce sul proprio sito nella [pagina dedicata a come nasce NOSTRA](https://runecraftstudios.com/ai.html). Lo sviluppatore lavora da solo con artisti e musicisti freelance: personaggi, sprite, animazioni e tileset sono disegnati a mano, e secondo lo studio restano lavoro umano anche storia, dialoghi, sistema di combattimento e bilanciamento.
+
+Secondo Steam, l'IA generativa fa da supporto per una parte della grafica degli ambienti, per gli sfondi e per le immagini dello store. Sul sito lo studio aggiunge che una parte degli oggetti di sfondo in parallasse viene generata e poi selezionata, ritagliata e adattata nei colori, e che l'IA serve anche per immagini di riferimento con cui spiegare le idee agli artisti, per provare varianti e come assistenza nel codice. Per la musica, lo sviluppatore suona e registra pianoforte, chitarra, basso e altri strumenti, insieme a musicisti esterni come il compositore Enzo De Rosa; le registrazioni passano poi per strumenti da studio e per l'IA, che le rifiniscono e le ampliano (Steam parla di passaggi atmosferici in parti della colonna sonora). Tutto il materiale assistito dall'IA, dice lo studio, viene rielaborato e selezionato a mano.
 
 ## Il primo impatto: una presentazione molto curata
 
