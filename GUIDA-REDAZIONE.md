@@ -1,6 +1,6 @@
 # Guida redazionale di Soffia Cartuccia
 
-Versione del 17/11/2026, allineata alle istruzioni di Gianmarco Buono e alla revisione di ChatGPT (gate editoriale, PR #29 e #37).
+Versione del 29/11/2026, allineata alle istruzioni di Gianmarco Buono e alla revisione di ChatGPT (gate editoriale, PR #29 e #37; regole sulle immagini approvate il 29/11/2026, controlli W1 e G11 della PR #102).
 
 Questa guida è letta ogni mattina dall'attività delle 06:34 (ricerca e preparazione articoli) e dalla sincronizzazione delle 07:20. La copia valida è quella nel Progetto claude.ai "Sito blog gaming"; la copia `GUIDA-REDAZIONE.md` nel repository GitHub va tenuta identica tramite PR.
 
@@ -105,29 +105,28 @@ Parti dalla **parola chiave principale**: la frase che un lettore italiano scriv
 
 **C. Approfondimento retro o evergreen**: una domanda utile nel tempo, documentazione storica e fonti primarie, incertezze dichiarate invece che colmate. `aggiornato: AAAA-MM-GG` solo per modifiche effettive.
 
-## 5. Immagini (richieste quando esiste una fonte ufficiale)
+## 5. Immagini (solo con autorizzazione verificabile)
 
-Ogni articolo deve avere un'**immagine reale con i crediti** ogni volta che ne esiste una ufficiale: è una richiesta esplicita di Gianmarco (22/11/2026), perché le copertine illustrate del sito vanno usate solo come ultima scelta. Prima di lasciare i campi vuoti, prova le fonti qui sotto nell'ordine indicato e annota nella scheda di stato quali hai provato.
+Gianmarco vuole immagini reali negli articoli, ma **solo se il permesso è verificabile** (decisione del 29/11/2026). Il credito, da solo, non è un'autorizzazione, e nemmeno la provenienza ufficiale di un'immagine (pagina dell'editore, store, Steam). Se non c'è un'immagine autorizzata, l'articolo esce comunque con la copertina di categoria: l'assenza di un'immagine **non blocca mai** una notizia verificata (avviso W1, non bloccante).
 
-**Ammesse, in ordine di preferenza**
-1. Immagine dell'annuncio sul canale ufficiale: post di PlayStation Blog, Xbox Wire, Nintendo, Rockstar Newswire, sito o press kit dell'editore o dello sviluppatore. Apri la pagina con WebFetch e prendi l'`og:image` o l'immagine principale.
-2. Asset ufficiali della pagina Steam del gioco, caricati dall'editore per la promozione: `https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/NUMERO/library_hero.jpg` come copertina e `.../NUMERO/header.jpg` come `immagine_riserva`. Controlla che il numero corrisponda al gioco giusto. **Attenzione**: per i giochi usciti di recente Steam usa indirizzi con un codice in mezzo (es. `.../apps/NUMERO/61dff3c7.../library_hero.jpg`) e l'indirizzo semplice non funziona: in quel caso copia l'indirizzo esatto dell'`og:image` o dell'header dalla pagina Steam (o da siti che lo riportano, come raijin.gg o steamdb). Metti sempre anche l'`immagine_riserva`. Crediti: "Immagine: Editore via Steam".
-3. Per hardware e accessori: immagine del sito ufficiale del produttore, solo se l'articolo parla di quel prodotto. Crediti: "Immagine: Produttore, sito ufficiale".
-4. Wikimedia Commons con licenza libera (pubblico dominio, CC0, CC BY, CC BY-SA), soprattutto per le console storiche negli articoli retro: le foto di Evan-Amos sono in pubblico dominio. Crediti con autore e licenza, es. "Immagine: Evan-Amos, Wikimedia Commons (pubblico dominio)". Indirizzi già usati e funzionanti:
-   - Nintendo DS: `https://upload.wikimedia.org/wikipedia/commons/4/42/Nintendo-DS-Fat-Blue.jpg`
-   - Nokia N-Gage: `https://upload.wikimedia.org/wikipedia/commons/1/11/Nokia-NGage-LL.jpg`
-   - Super Nintendo: `https://upload.wikimedia.org/wikipedia/commons/3/31/SNES-Mod1-Console-Set.jpg`
-   - PlayStation: `https://upload.wikimedia.org/wikipedia/commons/3/39/PSX-Console-wController.jpg`
-   - Nintendo 64: `https://upload.wikimedia.org/wikipedia/commons/1/11/N64-Console-Set.jpg`
-5. Materiale fornito direttamente dallo sviluppatore con consenso all'uso.
+**Come scegliere l'immagine**
+1. Leggi il registro tecnico delle autorizzazioni su `main`: `https://raw.githubusercontent.com/gbrisiko91/premi-start/main/strumenti/diritti-immagini.json`. Se il file non esiste o è vuoto, nessuna immagine è autorizzata: l'articolo esce senza.
+2. Puoi usare un'immagine solo se il suo URL esatto, e anche quello della riserva se la metti, compare negli `asset` di una voce con `stato: "attiva"`, non scaduta, con `ambiti` che comprendono `sito` e `anteprime` e con tutte e nove le `lingue`. In quel caso scrivi `autorizzazione_immagine: "<id della voce>"`. Il gate (G11) blocca la candidatura delle immagini non registrate.
+3. Se trovi una fonte che potrebbe essere autorizzata ma non è ancora nel registro, **non usarla**. Segnalala nel riepilogo come "proposta per il registro", con titolare, URL dell'immagine e tipo di permesso:
+   - press kit o media page con condizioni d'uso scritte per la stampa (con il link alle condizioni);
+   - Wikimedia Commons con licenza libera (pubblico dominio, CC0, CC BY, CC BY-SA), con autore, licenza e link alla pagina del file;
+   - materiale fornito dall'interessato con consenso scritto.
 
-Se il gioco non ha ancora immagini ufficiali (per esempio un titolo trapelato da una classificazione), non usare artwork di altri giochi della serie: lascia la copertina illustrata e scrivilo nella scheda.
+   Le voci nel registro tecnico le aggiunge solo una PR tecnica revisionata, dopo che la redazione ha verificato il permesso. Il documento del permesso resta nel registro privato del Progetto (`diritti/registro-autorizzazioni.md`).
+4. Rockstar Games / Take-Two: nessuna immagine finché non arriva un'autorizzazione scritta. La loro policy esclude la "digital publishing".
 
-**Mai**: immagini di altre testate, Google Immagini, Pinterest o social; foto di persone reali; immagini legate a tragedie o cronaca; leak; immagini generate con l'IA presentate come reali.
+**Mai**, anche se ufficiali e con i crediti, finché non sono nel registro: asset Steam, immagini delle pagine promozionali o degli store di editori e piattaforme, og:image di blog ufficiali. **Mai in nessun caso**: immagini di altre testate o di siti di fan, Google Immagini, Pinterest, social; foto di persone reali; immagini legate a tragedie o cronaca; leak; volantini o immagini non libere prese da Wikipedia; immagini generate con l'IA; artwork di un altro gioco della serie.
+
+**Social e Instagram**: il registro non copre automaticamente i social. Nei caroselli e nelle storie usa una foto reale solo se la voce del registro comprende l'ambito `social`. Altrimenti usa le grafiche senza foto.
 
 **Campi**
-- Con immagine: `immagine` (URL `https://`), facoltativa `immagine_riserva` (URL `https://`), `alt_immagine` (8-15 parole), `crediti_immagine` (proprietario e fonte, es. "Immagine: Editore, press kit ufficiale").
-- **Senza immagine**: ometti del tutto `immagine`, `immagine_riserva`, `alt_immagine` e `crediti_immagine`, oppure lasciali tutti vuoti. Non lasciare alt o crediti senza immagine (il gate lo segnala).
+- Con immagine autorizzata: `immagine` (URL `https://`), facoltativa `immagine_riserva` (URL `https://`, anch'essa nel registro), `alt_immagine` (8-15 parole), `crediti_immagine` (titolare e fonte, come richiesto dal permesso), `autorizzazione_immagine` (id della voce del registro).
+- **Senza immagine**: ometti del tutto i cinque campi. Non lasciare alt, crediti o autorizzazione senza immagine (il gate lo segnala). Nel riepilogo indica le fonti consultate e il motivo dell'assenza.
 
 ## 6. I tre stati e la scheda di verifica
 
