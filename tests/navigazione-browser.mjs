@@ -127,3 +127,68 @@ test("selettore lingue sopra il carosello: tutte le voci raggiungibili anche su 
     assert.deepEqual(risultato, { davanti: true, inVista: true }, JSON.stringify(viewport));
   }
 }));
+
+test("Adaptive Wide Layout: margini, colonne e leggibilità su monitor grandi", { skip: salta }, () => conBrowser(async (page, base) => {
+  for (const viewport of [
+    { width: 1600, height: 900 }, { width: 1920, height: 1080 },
+    { width: 2560, height: 1440 }, { width: 3440, height: 1440 },
+    { width: 3840, height: 2160 }
+  ]) {
+    await page.setViewportSize(viewport);
+    await page.goto(base + "/");
+    await page.locator(".eroe-carosello").waitFor();
+    const layout = await page.evaluate(() => {
+      const rect = s => document.querySelector(s).getBoundingClientRect();
+      const shell = rect(".impianto"), header = rect(".testata-riga");
+      const menu = rect(".menu-laterale"), main = rect("main");
+      const hero = rect(".carosello"), side = rect(".home-affianco");
+      const w = document.documentElement.clientWidth;
+      return {
+        w, shell: shell.width, header: header.width, leftAligned: Math.abs(shell.left - header.left) < 2,
+        menu: menu.width, main: main.width, hero: hero.width, side: side.width,
+        inOrder: menu.right <= main.left + 1 && hero.right <= side.left + 1 && side.right <= main.right + 1,
+        scroll: document.documentElement.scrollWidth,
+        rem: parseFloat(getComputedStyle(document.documentElement).fontSize)
+      };
+    });
+    assert.ok(Math.abs(layout.shell - Math.min(layout.w * .96, 160 * layout.rem)) < 2, JSON.stringify(layout));
+    assert.ok(Math.abs(layout.header - layout.shell) < 2 && layout.leftAligned, JSON.stringify(layout));
+    assert.ok(layout.inOrder && layout.hero > layout.side, JSON.stringify(layout));
+    assert.ok(layout.scroll <= layout.w + 1, JSON.stringify(layout));
+    if (viewport.width >= 1920) assert.ok(layout.main > 78 * layout.rem, JSON.stringify(layout));
+    await page.click("[data-menu-tasto]");
+    const compatto = await page.evaluate(() => ({
+      menu: document.querySelector(".menu-laterale").getBoundingClientRect().width,
+      main: document.querySelector("main").getBoundingClientRect().width,
+      stato: document.documentElement.dataset.menu
+    }));
+    assert.equal(compatto.stato, "compatto");
+    assert.ok(compatto.menu < layout.menu && compatto.main > layout.main);
+    await page.click("[data-menu-tasto]");
+  }
+  const href = await page.locator(".carosello-titolo a").first().getAttribute("href");
+  assert.ok(href);
+  await page.goto(new URL(href, base).href);
+  const articolo = await page.locator("article.articolo").evaluate(el => ({
+    width: el.getBoundingClientRect().width,
+    rem: parseFloat(getComputedStyle(document.documentElement).fontSize)
+  }));
+  assert.ok(articolo.width <= 46 * articolo.rem + 1, JSON.stringify(articolo));
+}));
+
+test("Adaptive Wide Layout: non si attiva su smartphone, tablet e desktop compatti", { skip: salta }, () => conBrowser(async (page, base) => {
+  for (const viewport of [{ width: 390, height: 844 }, { width: 1024, height: 768 }, { width: 1440, height: 900 }]) {
+    await page.setViewportSize(viewport);
+    await page.goto(base + "/");
+    const info = await page.evaluate(() => ({
+      max: getComputedStyle(document.querySelector(".impianto")).maxWidth,
+      main: getComputedStyle(document.querySelector("main")).maxWidth,
+      w: document.documentElement.clientWidth,
+      scroll: document.documentElement.scrollWidth,
+      rem: parseFloat(getComputedStyle(document.documentElement).fontSize)
+    }));
+    assert.equal(parseFloat(info.max), 96 * info.rem);
+    assert.equal(parseFloat(info.main), 78 * info.rem);
+    assert.ok(info.scroll <= info.w + 1, JSON.stringify(info));
+  }
+}));
