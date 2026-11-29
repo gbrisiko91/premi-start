@@ -173,7 +173,19 @@
   .impianto > main .griglia {
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
   }
-  /* I correlati seguono la misura di lettura, non la larghezza del monitor. */
-  .impianto > main .correlati { max-width: 78rem; margin-inline: auto; }
+  /* Articoli: la colonna di lettura (46rem) resta agganciata al menu invece di
+     galleggiare al centro di un main molto largo; i correlati seguono lo stesso filo. */
+  .impianto > main .articolo { margin-inline: clamp(0rem, 4vw, 8rem) auto; }
+  .impianto > main .correlati { max-width: 78rem; margin-inline: clamp(0rem, 4vw, 8rem) auto; }
   .impianto > main .correlati .griglia { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  /* «Le ultime» mostra sempre 6 notizie: solo 3 o 6 colonne, mai righe orfane o
+     colonne vuote. In modalità a 3 colonne la sezione (titolo compreso) si ferma a
+     87rem, così le card non superano 28rem. Si misura il main, che cambia con il menu. */
+  .impianto > main { container-type: inline-size; }
+  .impianto > main .homepage-ultime { max-width: 87rem; }
+  .impianto > main .homepage-ultime .griglia { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@container (min-width: 121.5rem) {
+  .impianto > main .homepage-ultime { max-width: none; }
+  .impianto > main .homepage-ultime .griglia { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 }
