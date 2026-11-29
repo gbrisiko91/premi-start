@@ -3,8 +3,6 @@ titolo: "GTA 6の予約が想定超え、Take-Twoは「前例のない水準」�
 titolo_seo: "GTA 6予約が記録的：Take-Twoの発言まとめ"
 sommario: "GTA 6の予約は想定を上回り、Take-Twoは「前例のない水準」と表現。80億ドルの売上見通しも維持した。GTA 5は2億3500万本に到達。"
 slug: "gta-6-pre-orders-take-two-earnings"
-alt_immagine: "Rockstar Gamesのサイトに掲載されたGrand Theft Auto VIの公式画像"
-crediti_immagine: "画像：Rockstar Games、Grand Theft Auto VI公式サイト"
 ---
 
 発売まで9日となった今、**GTA 6の予約**は**Take-Two Interactive**自身の予想をも上回るペースで推移している。11月9日、四半期決算を発表した**Strauss Zelnick** CEOがそう語った。**Grand Theft Auto VI**の予約は、本人の言葉を借りれば「前例のない水準」に達し続けているという。**Rockstar Games**の新作は11月19日に**PS5**と**Xbox Series X|S**で発売される。

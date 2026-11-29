@@ -8,10 +8,6 @@ categoria: console
 tag: [gta-6, rockstar-games, ps5, xbox-series-x]
 viralita: 80
 bozza: false
-immagine: "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg"
-immagine_riserva: "https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg"
-alt_immagine: "Immagine ufficiale di Grand Theft Auto VI dal sito di Rockstar Games"
-crediti_immagine: "Immagine: Rockstar Games, sito ufficiale di Grand Theft Auto VI"
 fonti:
   - titolo: "Kotaku – Some GTA 6 box copies reported to have download code issues with no disc to fall back on"
     url: "https://kotaku.com/some-gta-6-box-copies-reported-to-have-download-code-issues-2000756883"

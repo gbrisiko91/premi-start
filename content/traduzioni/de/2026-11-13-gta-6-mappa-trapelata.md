@@ -3,8 +3,6 @@ titolo: "GTA 6: Karte von Leonida eine Woche vor Release bei Selfridges geleakt"
 titolo_seo: "GTA 6 Karte geleakt: die Orte von Leonida"
 sommario: "Fotos eines Leonida-Posters aus der GTA-6-Sammlerbox kursieren nach einer Selfridges-Ausstellung. Rockstar bestätigt das Poster, nicht die Leak-Karte."
 slug: "gta-6-karte-geleakt-leonida"
-alt_immagine: "Offizielles Bild von GTA 6 von der PlayStation-Seite zum Spiel"
-crediti_immagine: "Bild: Rockstar Games / Sony Interactive Entertainment, offizielle PlayStation-Seite"
 ---
 
 Sechs Tage vor dem Launch ist die **Karte von GTA 6** im Netz gelandet. Am 12. November begannen in den sozialen Netzwerken Fotos der gedruckten Karte von **Leonida** zu kursieren, die der offiziellen Collector's Box beiliegt, aufgenommen in einer Selfridges-Filiale in Großbritannien. **Rockstar Games** hat sich nicht geäußert und die Karte nicht offiziell gezeigt, daher ist sie als Leak zu betrachten, wenn auch als sehr glaubwürdiger. Grand Theft Auto VI erscheint am 19. November für PS5 und Xbox Series X|S.

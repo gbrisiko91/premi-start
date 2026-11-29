@@ -3,8 +3,6 @@ titolo: "GTA 6: nästan 40 nya officiella skärmdumpar – det här visar Launch
 titolo_seo: "GTA 6 skärmdumpar: det här visar Launch Gallery"
 sommario: "GTA 6, nya skärmdumpar: Rockstar släpper Launch Gallery med nästan 40 officiella bilder på Jason, Lucia och Leonida, två veckor före lanseringen."
 slug: "gta-6-nya-skarmdumpar-launch-gallery"
-alt_immagine: "Officiell bild av Grand Theft Auto VI från Rockstars webbplats, med Jason och Lucia"
-crediti_immagine: "Bild: Rockstar Games, officiella webbplatsen för Grand Theft Auto VI"
 ---
 
 **Rockstar Games** har publicerat en ny samling **skärmdumpar från GTA 6**: den heter **Launch Gallery** och har sedan den 5 november funnits på den officiella webbplatsen för **Grand Theft Auto VI**. Bilderna är nästan 40 (olika medier räknar till mellan 35 och 39) och visar **Jason**, **Lucia**, flera bifigurer och många hörn av delstaten **Leonida**. Det är två veckor kvar till lanseringen den 19 november på **PS5** och **Xbox Series X|S**.

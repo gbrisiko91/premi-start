@@ -3,8 +3,6 @@ titolo: "GTA 6 physical copies without a code: the reports three days before lau
 titolo_seo: "GTA 6 physical copy missing code: what's going on"
 sommario: "Some GTA 6 physical copies for PS5 and Xbox reportedly have a download code already used or missing. Rockstar hasn't commented: here's what we know."
 slug: "gta-6-physical-copy-missing-code"
-alt_immagine: "Official Grand Theft Auto VI image from the Rockstar Games website"
-crediti_immagine: "Image: Rockstar Games, official Grand Theft Auto VI website"
 ---
 
 Some buyers of the **GTA 6 physical copy** say they opened the box and didn't find a valid code: in some cases the strip is blank, in others the code shows as already redeemed. The reports appeared on Reddit and X in the days after 12 November, when the boxes reached shops, and were picked up by Kotaku and Notebookcheck. **Rockstar Games** has not yet made any statement. So far we have found no reported cases in Italy.

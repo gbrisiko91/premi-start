@@ -3,8 +3,6 @@ titolo: "GTA 6, casi 40 nuevas capturas oficiales: lo que muestra la Launch Gall
 titolo_seo: "GTA 6 capturas: lo que muestra la Launch Gallery"
 sommario: "GTA 6, capturas inéditas: Rockstar publica la Launch Gallery con casi 40 imágenes oficiales de Jason, Lucia y Leonida a dos semanas del lanzamiento."
 slug: "gta-6-nuevas-capturas-launch-gallery"
-alt_immagine: "Imagen oficial de Grand Theft Auto VI de la web de Rockstar, con Jason y Lucia"
-crediti_immagine: "Imagen: Rockstar Games, web oficial de Grand Theft Auto VI"
 ---
 
 **Rockstar Games** ha publicado una nueva colección de **capturas de GTA 6**: se llama **Launch Gallery** y está disponible desde el 5 de noviembre en la web oficial de **Grand Theft Auto VI**. Son casi 40 imágenes (el recuento de los medios va de 35 a 39) y muestran a **Jason**, **Lucia**, varios personajes secundarios y muchos rincones del estado de **Leonida**. Faltan dos semanas para el lanzamiento del 19 de noviembre en **PS5** y **Xbox Series X|S**.

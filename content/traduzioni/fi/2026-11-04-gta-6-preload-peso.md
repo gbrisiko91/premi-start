@@ -3,8 +3,6 @@ titolo: "GTA 6:n esilataus alkaa 10. marraskuuta: kellonajat ja 212 Gt vapautett
 titolo_seo: "GTA 6 esilataus: päivä, kellonajat ja 212 Gt:n koko"
 sommario: "GTA 6:n esilataus alkaa 10. marraskuuta PS5:llä ja Xbox Series X|S:llä, yhdeksän päivää ennen julkaisua. Tässä kellonajat ja paljonko tilaa tarvitaan."
 slug: "gta-6-esilataus-koko"
-alt_immagine: "Virallinen kuva Grand Theft Auto VI:sta PS5:n ja Xboxin esilataustiedotteeseen"
-crediti_immagine: "Kuva: Rockstar Games, virallinen Rockstar Newswire"
 ---
 
 **GTA 6:n esilataus** alkaa **10. marraskuuta**, yhdeksän päivää ennen 19. marraskuuta tapahtuvaa julkaisua. Asian vahvisti **Rockstar Games** Newswire-sivustollaan: digitaalisen version **PS5:lle** tai **Xbox Series X|S:lle** ostaneet voivat ladata pelin etukäteen. Eniten keskustelua herättää koko: noin **212 Gt**.

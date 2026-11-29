@@ -3,8 +3,6 @@ titolo: "GTA 6:sta lähes 40 uutta virallista kuvakaappausta: tätä Launch Gall
 titolo_seo: "GTA 6 kuvakaappaukset: tätä Launch Gallery näyttää"
 sommario: "GTA 6:n uudet kuvakaappaukset: Rockstarin Launch Galleryssa on lähes 40 virallista kuvaa Jasonista, Luciasta ja Leonidasta kaksi viikkoa ennen julkaisua."
 slug: "gta-6-uudet-kuvakaappaukset"
-alt_immagine: "Grand Theft Auto VI:n virallinen kuva Rockstarin sivustolta, kuvassa Jason ja Lucia"
-crediti_immagine: "Kuva: Rockstar Games, Grand Theft Auto VI:n virallinen sivusto"
 ---
 
 **Rockstar Games** on julkaissut uuden kokoelman **GTA 6:n kuvakaappauksia**: sen nimi on **Launch Gallery**, ja se on ollut esillä 5. marraskuuta lähtien **Grand Theft Auto VI:n** virallisella sivustolla. Kuvia on lähes 40 (mediat laskevat niitä 35–39), ja niissä nähdään **Jason**, **Lucia**, useita sivuhahmoja ja monia kolkkia **Leonidan** osavaltiosta. Pelin julkaisuun **PS5:lle** ja **Xbox Series X|S:lle** 19. marraskuuta on kaksi viikkoa.

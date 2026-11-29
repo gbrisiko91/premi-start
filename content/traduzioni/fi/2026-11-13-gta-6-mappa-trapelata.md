@@ -3,8 +3,6 @@ titolo: "GTA 6:n Leonida-kartta vuoti Selfridgesiltä viikkoa ennen julkaisua"
 titolo_seo: "GTA 6 kartta vuoti: Leonidan paikat paljastuivat"
 sommario: "GTA 6:n Leonida-julisteesta levisi kuvia Selfridgesistä. Rockstar vahvistaa julisteen, mutta ei verkossa levinneen koko karttakuvan aitoutta."
 slug: "gta-6-kartta-vuoto-leonida"
-alt_immagine: "Virallinen GTA 6 -kuva pelin PlayStation-sivulta"
-crediti_immagine: "Kuva: Rockstar Games / Sony Interactive Entertainment, virallinen PlayStation-sivu"
 ---
 
 Kuusi päivää ennen julkaisua **GTA 6:n kartta** on päätynyt verkkoon. Sosiaalisessa mediassa alkoi 12. marraskuuta kiertää kuvia virallisen Collector's Boxin mukana tulevasta painetusta **Leonida**-kartasta, ja ne oli otettu Selfridgesin myymälässä Isossa-Britanniassa. **Rockstar Games** ei ole kommentoinut asiaa eikä ole esitellyt karttaa virallisesti, joten kyse on vuodosta, vaikkakin hyvin uskottavasta. Grand Theft Auto VI julkaistaan 19. marraskuuta PS5:lle ja Xbox Series X|S:lle.

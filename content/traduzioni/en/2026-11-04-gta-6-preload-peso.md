@@ -4,8 +4,6 @@ titolo_seo: "GTA 6 preload: November 10 timing and up to 212 GB"
 sommario: "GTA 6 preloading began November 10, before the November 19 launch. Rockstar confirmed the PS5 and Xbox timings and up to 212 GB of space, depending on device."
 aggiornato: 2026-11-22
 slug: "gta-6-preload-date-file-size"
-alt_immagine: "Official Grand Theft Auto VI image for the PS5 and Xbox preload announcement"
-crediti_immagine: "Image: Rockstar Games, official Rockstar Newswire"
 ---
 
 The **GTA 6 preload** began on **10 November 2026**, nine days before the game's **19 November 2026** release. **Rockstar Games** confirmed the preloading schedule for digital pre-orders on **PS5** and **Xbox Series X|S** in its Newswire. The stated space requirement was **up to 212 GB depending on the device**, not an identical final installation size on every console.

@@ -3,8 +3,6 @@ titolo: "GTA 6: Erste Retail-Version aufgetaucht – auf der Packung stehen 230 
 titolo_seo: "GTA 6 Retail-Version: Packung verlangt 230 GB"
 sommario: "GTA 6 Retail-Version: Fotos der PS5-Packung aus einem deutschen Laden zeigen 230 GB Speicherbedarf, einen Download-Code und ein Poster. Was wir wissen."
 slug: "gta-6-retail-version-packung-230-gb"
-alt_immagine: "Offizielles Bild von Grand Theft Auto VI mit Jason und Lucia, von der Rockstar-Website"
-crediti_immagine: "Bild: Rockstar Games, offizielle Website von Grand Theft Auto VI"
 ---
 
 Elf Tage vor dem Release ist die erste **Retail-Version von GTA 6** im Netz aufgetaucht. Die Fotos, die am 7. November von einem deutschen Nutzer auf Reddit veröffentlicht wurden, der Angaben zufolge bei einer Handelskette arbeitet, zeigen die **PS5**-Packung von **Grand Theft Auto VI**. Das Detail, das die Diskussionen entfacht hat, steht auf der Rückseite: Der benötigte Speicherplatz beträgt **230 GB**, 18 mehr als die bisher von **Rockstar Games** genannten 212.

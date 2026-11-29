@@ -3,8 +3,6 @@ titolo: "GTA 6: physische Exemplare ohne Code, die Berichte drei Tage vor dem Re
 titolo_seo: "GTA 6 Retail-Version ohne Code: was gerade passiert"
 sommario: "Einige physische Exemplare von GTA 6 für PS5 und Xbox haben angeblich einen bereits benutzten oder gar keinen Code. Rockstar schweigt: Das wissen wir."
 slug: "gta-6-retail-version-code-fehlt"
-alt_immagine: "Offizielles Bild von Grand Theft Auto VI von der Website von Rockstar Games"
-crediti_immagine: "Bild: Rockstar Games, offizielle Website von Grand Theft Auto VI"
 ---
 
 Einige Käufer der **physischen Version von GTA 6** berichten, dass sie die Box geöffnet und keinen gültigen Code vorgefunden haben: In manchen Fällen ist der Streifen leer, in anderen wurde der Code bereits eingelöst. Die Berichte tauchten auf Reddit und X in den Tagen nach dem 12. November auf, als die Verpackungen in die Läden kamen, und wurden von Kotaku und Notebookcheck aufgegriffen. **Rockstar Games** hat sich bisher nicht geäußert. Fälle aus Italien haben wir derzeit nicht gefunden.
