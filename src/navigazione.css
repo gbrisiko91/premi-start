@@ -146,3 +146,34 @@
 @media (max-width: 980px) { .redazione-griglia { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .redazione-griglia { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .menu-laterale, .redazione-card, .community-card { transition: none; } }
+
+/* ---------- Adaptive Wide Layout ----------
+   Amplia la superficie utile, non lo zoom. Su monitor 4K conserva un tetto
+   per evitare un carosello smisurato. Sotto 1600px resta il layout esistente. */
+@media (min-width: 1600px) {
+  .testata-riga, .impianto {
+    width: 96%;
+    max-width: 160rem;
+    padding-inline: clamp(1rem, 1.25vw, 2rem);
+  }
+  .impianto {
+    grid-template-columns: clamp(14.5rem, 14vw, 19rem) minmax(0, 1fr);
+    column-gap: clamp(1.5rem, 1.75vw, 2.75rem);
+  }
+  html[data-menu="compatto"] .impianto { grid-template-columns: 4.25rem minmax(0, 1fr); }
+  .impianto > main { max-width: none; min-width: 0; }
+  .eroe-carosello {
+    grid-template-columns: minmax(0, 1fr) clamp(21rem, 20vw, 32rem);
+    gap: clamp(1.5rem, 1.75vw, 2.75rem);
+  }
+  .eroe-carosello .carosello-slide { min-height: clamp(34rem, 29vw, 43rem); }
+  .eroe-carosello .carosello-testo { padding-inline: clamp(2rem, 2.4vw, 3.5rem); }
+  .eroe-carosello .carosello-titolo { overflow-wrap: anywhere; }
+  .home-affianco .classifica a { overflow-wrap: anywhere; }
+  .impianto > main .griglia {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  }
+  /* I correlati seguono la misura di lettura, non la larghezza del monitor. */
+  .impianto > main .correlati { max-width: 78rem; margin-inline: auto; }
+  .impianto > main .correlati .griglia { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
