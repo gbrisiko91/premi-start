@@ -3,6 +3,8 @@ titolo: "Hideki Kamiya haluaa tehdä Castlevanian: Bayonettan isä vetoaa Konami
 titolo_seo: "Kamiya haluaa tehdä Castlevanian: vetoomus Konamille"
 sommario: "Hideki Kamiya haluaisi tehdä uuden Castlevanian Konamin kanssa: Bayonettan isä kertoi sen YouTube-kanavallaan, mutta ensin on vuorossa Okamin jatko-osa."
 slug: "kamiya-castlevania-konami"
+alt_immagine: "Castlevania Dominus Collection: virallinen mainoskuva"
+crediti_immagine: "Kuva: Konami Steamin kautta"
 ---
 
 Devil May Cryn, Bayonettan ja Okamin luoja **Hideki Kamiya** haluaisi päästä käsiksi **Castlevaniaan**. Hän kertoi tästä "Hideki Kamiya Replies" -sarjan neljännessätoista jaksossa. Sarjassa hän vastaa fanien kysymyksiin YouTube-kanavallaan, ja jakso ilmestyi tällä viikolla. Kansainvälinen media nosti sen esiin 25. ja 26. marraskuuta.

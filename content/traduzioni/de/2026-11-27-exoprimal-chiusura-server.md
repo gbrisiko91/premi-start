@@ -3,6 +3,8 @@ titolo: "Aus für Exoprimal: Capcom schaltet 2027 die Server des Dino-Shooters a
 titolo_seo: "Exoprimal wird eingestellt: Server-Aus im September 2027"
 sommario: "Capcom stellt Exoprimal ein: Der Dino-Shooter verschwindet am 31. März 2027 aus den Stores, am 30. September 2027 werden die Server abgeschaltet."
 slug: "exoprimal-server-abschaltung-2027"
+alt_immagine: "Offizielles Werbebild von Exoprimal"
+crediti_immagine: "Bild: Capcom via Steam"
 ---
 
 **Capcom** hat am 25. November das Ende von **Exoprimal** angekündigt, dem Team-Shooter mit Dinosauriern, der im Juli 2023 erschienen ist. Das Spiel verschwindet am 31. März 2027 aus den digitalen Stores und funktioniert ab dem 30. September 2027 nicht mehr, wenn die Server abgeschaltet werden.

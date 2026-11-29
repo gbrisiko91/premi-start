@@ -3,6 +3,8 @@ titolo: "Yooka-Laylee Impossible Lair Definitive Edition no saldrá en Xbox: el 
 titolo_seo: "Yooka-Laylee Impossible Lair Definitive Edition sin Xbox"
 sommario: "La Definitive Edition de Yooka-Laylee and the Impossible Lair sale el 15 de diciembre en PS5, Switch 2 y PC, pero no en Xbox: a Playtonic le cuesta mucho."
 slug: "yooka-laylee-impossible-lair-definitive-edition-sin-xbox"
+alt_immagine: "Imagen promocional oficial de Yooka-Laylee and the Impossible Lair"
+crediti_immagine: "Imagen: Playtonic Games vía Steam"
 ---
 
 **Yooka-Laylee and the Impossible Lair: Definitive Edition** saldrá el 15 de diciembre en PS5, Nintendo Switch 2 y PC (Steam), pero no en Xbox. En un mensaje en X recogido el viernes 27 de noviembre por Pure Xbox, **Playtonic Games** explicó el motivo: hoy en día, llevar el juego a otras plataformas le cuesta demasiado al estudio británico.

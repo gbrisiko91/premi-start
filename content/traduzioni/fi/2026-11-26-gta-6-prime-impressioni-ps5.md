@@ -3,6 +3,8 @@ titolo: "GTA 6 PS5:llä: ensitunnelmat – upea ulkoasu, mutta raskas kartta"
 titolo_seo: "GTA 6 PS5: ensitunnelmat ja alustava arvosana"
 sommario: "Pelasimme GTA 6:ta PS5:llä lähes ensimmäisen luvun loppuun. Grafiikka häikäisee ja ajaminen sekä ammuskelu ovat parantuneet, mutta suuri kartta uuvuttaa. Alustavasti 8,5/10."
 slug: "gta-6-ps5-ensitunnelmat"
+alt_immagine: "Grand Theft Auto VI:n virallinen juliste"
+crediti_immagine: "Kuva: Rockstar Games, GTA VI:n virallinen sivusto"
 ---
 
 Tällä kertaa emme kertaa lehdistötiedotteita: **pelasimme GTA 6:ta itse PS5-konsolillamme** ja tallensimme pelikokemuksen. Emme osaa sanoa tarkkaa tuntimäärää, mutta olemme jo lähes ensimmäisen luvun lopussa. Se riittää ensivaikutelmiin, ei lopulliseen arvioon. Siksi arvosanakin on alustava.

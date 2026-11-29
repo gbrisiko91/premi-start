@@ -3,6 +3,8 @@ titolo: "GTA 6 på PS5: Førsteinntrykk – fantastisk grafikk, men slitsom å u
 titolo_seo: "GTA 6 PS5: Førsteinntrykk og foreløpig karakter"
 sommario: "Vi har spilt GTA 6 på PS5 nesten ut første kapittel: imponerende grafikk, bedre kjøring og skyting enn GTA V, men et kart som blir slitsomt. Foreløpig 8,5/10."
 slug: "gta-6-ps5-forsteinntrykk"
+alt_immagine: "Offisiell plakat for Grand Theft Auto VI"
+crediti_immagine: "Bilde: Rockstar Games, offisielt nettsted for GTA VI"
 ---
 
 Denne gangen oppsummerer vi ikke pressemeldinger: **Vi har spilt GTA 6 selv på vår egen PS5** og tatt opp spillingen. Vi vet ikke nøyaktig hvor mange timer vi har brukt, men vi nærmer oss slutten av det første kapittelet. Det er nok til å danne seg et førsteinntrykk, men ikke til å avsi en endelig dom. Derfor er karakteren foreløpig.

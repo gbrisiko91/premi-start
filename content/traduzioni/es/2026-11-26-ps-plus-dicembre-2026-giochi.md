@@ -3,6 +3,8 @@ titolo: "PS Plus diciembre 2026: Tony Hawk's Pro Skater 3+4, Dragon Ball y Amnes
 titolo_seo: "PS Plus diciembre 2026: los juegos gratis del mes"
 sommario: "PS Plus diciembre 2026: desde el 1 de diciembre, Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker, hasta el 4 de enero."
 slug: "ps-plus-diciembre-2026-juegos"
+alt_immagine: "Imagen promocional oficial de Tony Hawk's Pro Skater 3 + 4"
+crediti_immagine: "Imagen: Activision vía Steam"
 ---
 
 Sony ha anunciado los juegos mensuales de **PlayStation Plus** para diciembre de 2026: **Tony Hawk's Pro Skater 3+4**, **Dragon Ball Xenoverse 2** y Amnesia: The Bunker. El anuncio llegó ayer, 25 de noviembre, a las 17:30 hora italiana en el PlayStation Blog. Los tres títulos se podrán añadir a la biblioteca desde el martes 1 de diciembre hasta el lunes 4 de enero, con cualquier nivel de suscripción (Essential, Extra o Premium).

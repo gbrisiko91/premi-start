@@ -8,6 +8,10 @@ categoria: industria
 tag: [hideki-kamiya, castlevania, konami, clovers, okami]
 viralita: 66
 bozza: false
+immagine: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2369900/header.jpg?t=1745815495"
+immagine_riserva: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2369900/capsule_616x353.jpg"
+alt_immagine: "Immagine promozionale ufficiale di Castlevania Dominus Collection, raccolta Konami della serie"
+crediti_immagine: "Immagine: Konami via Steam"
 verifica:
   stato: verificata
   natura: dichiarazione

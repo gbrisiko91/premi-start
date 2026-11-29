@@ -8,6 +8,10 @@ categoria: console
 tag: [playstation-plus, tony-hawks-pro-skater, dragon-ball-xenoverse-2, amnesia-the-bunker, ps5]
 viralita: 80
 bozza: false
+immagine: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2545710/header.jpg?t=1771354447"
+immagine_riserva: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2545710/capsule_616x353.jpg"
+alt_immagine: "Immagine promozionale ufficiale di Tony Hawk's Pro Skater 3 + 4, gioco PS Plus di dicembre"
+crediti_immagine: "Immagine: Activision via Steam"
 verifica:
   stato: verificata
   natura: ufficiale

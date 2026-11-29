@@ -3,6 +3,8 @@ titolo: "GTA 6 и ревью-бомбинг на Metacritic: под удар п�
 titolo_seo: "GTA 6: ревью-бомбинг на Metacritic задел классику"
 sommario: "Ревью-бомбинг GTA 6: на Metacritic у игры 99 от критиков и 5,7 от игроков, а теперь нулевые оценки получают и классические SoulCalibur и Ocarina of Time."
 slug: "gta-6-review-bombing-metacritic-soulcalibur-ocarina"
+alt_immagine: "Официальный постер Grand Theft Auto VI"
+crediti_immagine: "Изображение: Rockstar Games, официальный сайт GTA VI"
 ---
 
 На **Metacritic** война оценок вокруг **GTA 6** перекинулась на классику. Уже несколько дней всеми любимые игры вроде **SoulCalibur** для Dreamcast и The Legend of Zelda: Ocarina of Time получают лавину нулей и однострочных отзывов, не имеющих к самим играм никакого отношения. Явление заметили в X 22–23 ноября, а рассказали о нём Time Extension, TheGamer и Notebookcheck.

@@ -3,6 +3,8 @@ titolo: "GTA 6, our first impressions on PS5: stunning to look at, tiring to exp
 titolo_seo: "GTA 6 PS5 first impressions: gameplay and provisional score"
 sommario: "We played GTA 6 on PS5 almost to the end of chapter one: stunning graphics, better driving and gunplay than GTA V, but a tiring map. Provisional score: 8.5/10."
 slug: "gta-6-ps5-first-impressions"
+alt_immagine: "Official poster for Grand Theft Auto VI"
+crediti_immagine: "Image: Rockstar Games, official GTA VI website"
 ---
 
 This time we're not summarising press releases: we've **played GTA 6** ourselves on our PS5 and recorded the experience. We can't say exactly how many hours we've spent with it, but we're almost at the end of the first chapter. That's enough for some initial impressions, not a final verdict. That's why the score below is provisional.

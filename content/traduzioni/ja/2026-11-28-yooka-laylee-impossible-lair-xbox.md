@@ -3,6 +3,8 @@ titolo: "Yooka-Laylee Impossible Lair Definitive EditionはXbox非対応、そ�
 titolo_seo: "Yooka-Laylee Impossible Lair Definitive EditionはXbox版なし"
 sommario: "Yooka-Laylee and the Impossible Lair DEは12月15日にPS5、Switch 2、PCで発売。Xbox版はなく理由はコスト高。"
 slug: "yooka-laylee-impossible-lair-definitive-edition-no-xbox"
+alt_immagine: "Yooka-Laylee and the Impossible Lairの公式プロモーション画像"
+crediti_immagine: "画像：Playtonic Games（Steam）"
 ---
 
 **Yooka-Laylee and the Impossible Lair: Definitive Edition**は12月15日にPS5、Nintendo Switch 2、PC（Steam）で発売されるが、Xbox版は出ない。Pure Xboxが11月27日（金）に取り上げたXへの投稿で、**Playtonic Games**がその理由を説明した。現在、ゲームを他のプラットフォームへ移植するのは、このイギリスのスタジオにとってコストがかかりすぎるという。
