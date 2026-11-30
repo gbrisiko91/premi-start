@@ -154,7 +154,7 @@ main { max-width: 78rem; margin: 0 auto; padding: 0 1rem 5rem; }
 /* ---------- articolo ---------- */
 .articolo { max-width: 46rem; margin: 0 auto; }
 .eroe-articolo { position: relative; padding: 3rem 0 2rem; margin-bottom: 2rem; border-bottom: 4px solid var(--c); isolation: isolate; }
-.eroe-articolo::before { content: ""; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: radial-gradient(40rem 22rem at 30% 0%, color-mix(in srgb, var(--c) 30%, transparent), transparent 70%); }
+.eroe-articolo::before { content: ""; pointer-events: none; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: radial-gradient(40rem 22rem at 30% 0%, color-mix(in srgb, var(--c) 30%, transparent), transparent 70%); }
 .eroe-articolo h1 { font-family: var(--display); font-weight: 900; font-stretch: 120%; font-style: italic; font-size: clamp(2.1rem, 5.4vw, 3.9rem); line-height: .98; letter-spacing: -.03em; margin: 0 0 1.1rem; }
 .occhiello { font-size: 1.3rem; line-height: 1.45; margin: 0 0 1.4rem; color: #dcd7f5; }
 .immagine { margin: 0 0 2rem; }
@@ -189,7 +189,7 @@ main { max-width: 78rem; margin: 0 auto; padding: 0 1rem 5rem; }
 
 /* ---------- elenchi ---------- */
 .intestazione-elenco { position: relative; padding: 3.5rem 0 2.5rem; isolation: isolate; }
-.intestazione-elenco::before { content: ""; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: radial-gradient(36rem 18rem at 20% 10%, color-mix(in srgb, var(--c) 35%, transparent), transparent 70%); }
+.intestazione-elenco::before { content: ""; pointer-events: none; position: absolute; z-index: -1; inset: 0 calc(50% - 50vw); background: radial-gradient(36rem 18rem at 20% 10%, color-mix(in srgb, var(--c) 35%, transparent), transparent 70%); }
 .intestazione-elenco h1 { font-family: var(--display); font-weight: 900; font-stretch: 150%; font-style: italic; font-size: clamp(3rem, 10vw, 7rem); line-height: .9; letter-spacing: -.04em; margin: 0 0 .75rem; color: var(--c); }
 .intestazione-elenco p { margin: 0; font-size: 1.2rem; max-width: 50ch; }
 .vuoto-elenco { padding: 2rem 0; color: var(--tenue); font-size: 1.15rem; }
