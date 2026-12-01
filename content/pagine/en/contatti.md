@@ -18,6 +18,10 @@ The easiest way to reach us is to write to **[{{EMAIL}}](mailto:{{EMAIL}})**. We
 - **Developers and publishers**: press releases, press kits and review codes are welcome, especially from Italian and independent studios. Receiving a press release doesn't mean we'll cover it, and we don't accept paid articles.
 - **Collaborations**: if you'd like to write for us or propose a project, tell us who you are and what you have in mind.
 
+## Scoperte Indie
+
+If you make games, visit our [developer pitch page]({{LINK:sviluppatori}}) to learn how to introduce your project.
+
 ## Privacy and data
 
 For questions about your personal data, see our [privacy policy]({{LINK:privacy}}) or write to the address above.

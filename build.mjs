@@ -1005,6 +1005,7 @@ function introduzioneIndie(l) {
     <nav aria-label="${esc(t.indieTitle)}">
       <a href="${P.archivio(l)}">${esc(U[l].viewArchive)} →</a>
       <a href="${urlPaginaFissa(l, "come-lavoriamo")}">${esc(U[l].verificationLink)} →</a>
+      ${["it", "en"].includes(l) ? `<a href="${urlPaginaFissa(l, "sviluppatori")}">${l === "it" ? "Sei uno sviluppatore? Presentaci il tuo gioco" : "Are you a developer? Pitch your game"} →</a>` : ""}
     </nav>
   </section>`;
 }
