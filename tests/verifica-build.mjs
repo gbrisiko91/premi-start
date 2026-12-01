@@ -260,12 +260,12 @@ for (const [prefix, testo, pagina] of [["", "Proposte e corrispondenza con gli s
 
 // Informativa privacy IT/EN allineata (01/12/2026): newsletter, YouTube, conservazione 12 mesi, nessun modulo per le proposte.
 for (const [prefix, voci] of [
-  ["", ["La newsletter", "Doppia conferma", "Video incorporati da YouTube", "entro 12 mesi", "Per le proposte editoriali non esiste un modulo sul sito"]],
-  ["en/", ["The newsletter", "Double opt-in", "Embedded YouTube videos", "within 12 months", "There is no form on the site for editorial pitches"]],
+  ["", ["La newsletter", "Come funziona", "Disiscrizione e cancellazione", "Aruba S.p.A.", "Video incorporati da YouTube", "entro 12 mesi", "Per le proposte editoriali non esiste un modulo sul sito"]],
+  ["en/", ["The newsletter", "How sign-up works", "Unsubscribing and deletion", "Aruba S.p.A.", "Embedded YouTube videos", "within 12 months", "There is no form on the site for editorial pitches"]],
 ]) {
   const privacy = fs.readFileSync(`dist/${prefix}privacy/index.html`, "utf8");
   for (const voce of voci) assert.ok(privacy.includes(voce), `Privacy /${prefix}privacy/: manca «${voce}»`);
-  for (const vecchio of ["24 mesi", "24 months", "il sito non usa moduli", "the site does not use forms", "advertising or a newsletter"]) {
+  for (const vecchio of ["24 mesi", "24 months", "il sito non usa moduli", "the site does not use forms", "advertising or a newsletter", "lo cancelliamo quando ti disiscrivi", "delete it when you unsubscribe", "fornitore del servizio email in", "our email service provider as"]) {
     assert.ok(!privacy.includes(vecchio), `Privacy /${prefix}privacy/: testo superato «${vecchio}»`);
   }
 }

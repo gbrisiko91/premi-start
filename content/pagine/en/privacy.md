@@ -45,9 +45,13 @@ The stated legal basis for this processing is legitimate interest in preventing 
 
 If you subscribe to **Il Soffio della settimana**, we process your email address to send you a weekly selection of our news, every Sunday, in Italian. The sign-up form is on the Italian pages of the site. The legal basis is your consent (Art. 6(1)(a) GDPR), which you give by ticking the box on the form and can withdraw at any time using the unsubscribe link in every email or by writing to **{{EMAIL}}**.
 
-**Double opt-in.** When you submit the form, a site function hosted on Netlify forwards only your email address to our newsletter provider, Brevo (Sendinblue SAS, based in France), without storing it in our own records. You then receive a confirmation email: your subscription becomes active only after you click the link. When you sign up, we ask the provider not to enable the open-tracking pixel.
+**How sign-up works.** When you submit the form, a site function hosted on Netlify forwards only your email address to our newsletter provider, Brevo (Sendinblue SAS, based in France), without storing it in our own records. With the main sign-up system you receive a confirmation email and your subscription becomes active only after you click the link (double opt-in); in this case we ask the provider not to enable the open-tracking pixel. If the main system is unavailable, the site forwards your sign-up to the provider's standard form, which works according to our account settings.
 
-The subscriber list is managed on our behalf by Brevo, acting as data processor. We keep your address for as long as you remain subscribed and delete it when you unsubscribe. We do not share it with anyone and do not use it for other purposes.
+The subscriber list is managed on our behalf by Brevo, acting as data processor. We do not share your address with anyone and do not use it for other purposes.
+
+**Unsubscribing and deletion.** These are two different things:
+- the unsubscribe link in every email **unsubscribes** you: you stop receiving the newsletter, but your address is not deleted automatically. The provider keeps it marked as unsubscribed, together with information about the unsubscription, to block further sending. We keep it in this form only to respect your choice and to be able to demonstrate it (Art. 6(1)(c) and (f) GDPR), not to write to you;
+- if you want your data to be **deleted**, write to **{{EMAIL}}**: we will remove the contact from the provider's account. After deletion no record of your unsubscription remains, so the address could only be added again through a new sign-up.
 
 ## Pitches and correspondence with developers
 
@@ -55,7 +59,7 @@ If you email us to pitch a game (for example from the [For developers]({{LINK:sv
 
 **Why we use it.** To evaluate your pitch, reply to you, arrange a possible review, preview or interview, and keep a record of permissions to use materials, agreed embargoes and the review copies we disclose in our articles. The legal basis is our legitimate interest in handling editorial correspondence and properly documenting sources and permissions (Art. 6(1)(f) GDPR); if we decide to work together, also the pre-contractual or contractual steps you request (Art. 6(1)(b)).
 
-**What we don't do.** There is no form on the site for editorial pitches: you write to us with your own email service, and we do not use databases or tracking tools to collect pitches. The site's only form is the newsletter sign-up form, described above, and it is not used to send pitches. Writing to us does **not** subscribe you to the newsletter and we do not use your address for promotional messages. We do not share your data with third parties; messages are stored in the editorial mailbox, managed by our email service provider as a data processor. We do not publish private correspondence without your consent.
+**What we don't do.** There is no form on the site for editorial pitches: you write to us with your own email service, and we do not use databases or tracking tools to collect pitches. The site's only form is the newsletter sign-up form, described above, and it is not used to send pitches. Writing to us does **not** subscribe you to the newsletter and we do not use your address for promotional messages. We do not share your data with third parties; messages are stored in the editorial mailbox, managed by our email provider, **Aruba S.p.A.**, as a data processor. We do not publish private correspondence without your consent.
 
 **How long we keep it.** Pitches that are not followed up are deleted within 12 months of the last exchange. Correspondence linked to published content, including permissions and embargoes, is kept for as long as the content remains online and, after removal, for as long as needed to protect the rights of both parties.
 
