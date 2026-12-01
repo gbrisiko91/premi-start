@@ -43,9 +43,11 @@ La base giuridica dichiarata per questo trattamento è il legittimo interesse a 
 
 ## La newsletter
 
-Se ti iscrivi al **Soffio della settimana**, trattiamo il tuo indirizzo email per inviarti una volta a settimana una selezione delle nostre notizie. La base giuridica è il tuo consenso (art. 6, par. 1, lett. a del GDPR), che dai spuntando la casella del modulo e che puoi ritirare in qualsiasi momento con il link di cancellazione presente in ogni email oppure scrivendo a **{{EMAIL}}**.
+Se ti iscrivi al **Soffio della settimana**, trattiamo il tuo indirizzo email per inviarti una volta a settimana, la domenica, una selezione delle nostre notizie in italiano. Il modulo di iscrizione si trova nelle pagine in italiano del sito. La base giuridica è il tuo consenso (art. 6, par. 1, lett. a del GDPR), che dai spuntando la casella del modulo e che puoi ritirare in qualsiasi momento con il link di cancellazione presente in ogni email oppure scrivendo a **{{EMAIL}}**.
 
-Il modulo di iscrizione e l'elenco degli iscritti sono gestiti per nostro conto da {{NL_FORNITORE}}. Conserviamo l'indirizzo finché resti iscritto e lo cancelliamo quando ti disiscrivi. Non lo cediamo a nessuno e non lo usiamo per altri scopi.
+**Doppia conferma.** Quando invii il modulo, una funzione del sito ospitata su Netlify inoltra soltanto il tuo indirizzo a {{NL_FORNITORE}}, senza salvarlo nei nostri archivi. Ricevi poi un'email di conferma: l'iscrizione diventa attiva solo dopo che hai cliccato il link. Al momento dell'iscrizione chiediamo al fornitore di non attivare il pixel di tracciamento delle aperture.
+
+L'elenco degli iscritti è gestito per nostro conto da {{NL_FORNITORE}}, in qualità di responsabile del trattamento. Conserviamo l'indirizzo finché resti iscritto e lo cancelliamo quando ti disiscrivi. Non lo cediamo a nessuno e non lo usiamo per altri scopi.
 
 ## Proposte e corrispondenza con gli sviluppatori
 
@@ -53,9 +55,9 @@ Se ci scrivi per presentare un videogioco (ad esempio dalla pagina [Per sviluppa
 
 **Perché li usiamo.** Per valutare la proposta, risponderti, organizzare un'eventuale recensione, anteprima o intervista e conservare traccia delle autorizzazioni all'uso dei materiali, degli embarghi concordati e delle copie ricevute che dichiariamo nei nostri articoli. La base giuridica è il legittimo interesse a gestire la corrispondenza editoriale e a documentare correttamente fonti e autorizzazioni (art. 6, par. 1, lett. f del GDPR); se decidiamo di collaborare, anche le misure precontrattuali o contrattuali richieste da te (art. 6, par. 1, lett. b).
 
-**Cosa non facciamo.** La proposta viene inviata con il tuo servizio di posta: il sito non usa moduli, database o strumenti di tracciamento per raccoglierla. Scriverci **non** ti iscrive alla newsletter e non usiamo il tuo indirizzo per comunicazioni promozionali. Non cediamo i tuoi dati a terzi; i messaggi sono conservati nella casella di posta della redazione, gestita dal fornitore del servizio email in qualità di responsabile del trattamento. Non pubblichiamo i contenuti della corrispondenza privata senza il tuo consenso.
+**Cosa non facciamo.** Per le proposte editoriali non esiste un modulo sul sito: ci scrivi con il tuo servizio di posta, e non usiamo database o strumenti di tracciamento per raccogliere le proposte. Il solo modulo del sito è quello di iscrizione alla newsletter, descritto sopra, e non serve per inviare proposte. Scriverci **non** ti iscrive alla newsletter e non usiamo il tuo indirizzo per comunicazioni promozionali. Non cediamo i tuoi dati a terzi; i messaggi sono conservati nella casella di posta della redazione, gestita dal fornitore del servizio email in qualità di responsabile del trattamento. Non pubblichiamo i contenuti della corrispondenza privata senza il tuo consenso.
 
-**Per quanto tempo.** Le proposte che non hanno avuto seguito vengono cancellate entro 24 mesi dall'ultimo scambio. La corrispondenza collegata a contenuti pubblicati, comprese autorizzazioni ed embarghi, è conservata finché il contenuto resta online e, dopo la rimozione, per il tempo necessario a tutelare i diritti di entrambe le parti.
+**Per quanto tempo.** Le proposte che non hanno avuto seguito vengono cancellate entro 12 mesi dall'ultimo scambio. La corrispondenza collegata a contenuti pubblicati, comprese autorizzazioni ed embarghi, è conservata finché il contenuto resta online e, dopo la rimozione, per il tempo necessario a tutelare i diritti di entrambe le parti.
 
 Ti chiediamo di non inviare password, chiavi di gioco nel primo messaggio, dati personali non necessari o dati di altre persone senza averle informate. Puoi chiedere in qualsiasi momento l'accesso o la cancellazione della corrispondenza scrivendo a **{{EMAIL}}**.
 
