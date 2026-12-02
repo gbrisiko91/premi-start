@@ -3,8 +3,6 @@ titolo: "Take-Two och AI-kloner: det här sa Zelnick om Anthropic och OpenAI"
 titolo_seo: "Take-Two och AI-kloner: Zelnick om Anthropic och OpenAI"
 sommario: "Strauss Zelnick, vd för Take-Two, kommenterar AI-skapade kloner av tv-spel och upphovsrätten: här är hans uttalanden om Anthropic och OpenAI."
 slug: "take-two-ai-kloner-spel-zelnick"
-alt_immagine: "Officiell affisch för Grand Theft Auto VI, Take-Twos flaggskeppsspel"
-crediti_immagine: "Bild: Rockstar Games, officiella webbplatsen för GTA VI"
 ---
 
 **Strauss Zelnick**, vd för **Take-Two Interactive**, pratade om kloner av tv-spel skapade med artificiell intelligens i en intervju med IGN, som GamesRadar+ rapporterade om den 14 november. På en fråga om Anthropics åtgärder och om möjliga initiativ från OpenAI hävdade han att varje företag bör skydda både sin egen och andras immateriella rättigheter. Han anklagade inte de två bolagen för att ha kopierat något specifikt spel.

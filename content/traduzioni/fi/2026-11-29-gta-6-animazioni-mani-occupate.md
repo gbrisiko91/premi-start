@@ -3,8 +3,6 @@ titolo: "GTA 6: Rockstar animoi jokaisen esineen kolmesti, työ täysien käsien
 titolo_seo: "GTA 6 animaatiot: jokainen esine animoitu kolmesti"
 sommario: "GTA 6:ssa jokaisella esinevuorovaikutuksella on kolme animaatiota sen mukaan, mitkä kädet ovat vapaina. Rockstarin Mike Jonesin mukaan työ vei kuukausia."
 slug: "gta-6-animaatiot-kadet-taynna"
-alt_immagine: "Grand Theft Auto VI:n virallinen juliste"
-crediti_immagine: "Kuva: Rockstar Games, GTA VI:n virallinen sivusto"
 ---
 
 **GTA 6:ssa** jokainen vuorovaikutus esineen kanssa on animoitu kolmena versiona: molemmat kädet vapaina, vain oikea vapaana ja vain vasen vapaana. Asiasta kertoi **Mike Jones**, jonka GamesRadar+ esittelee **Rockstar Gamesin** animaatiojohtajaksi, Bluesky-viestissä 25. marraskuuta ja julkaisulle antamassaan haastattelussa, joka ilmestyi 28. päivä.

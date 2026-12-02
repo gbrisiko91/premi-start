@@ -8,10 +8,6 @@ categoria: console
 tag: [gta-6, rockstar-games, ps5, xbox-series-x]
 viralita: 90
 bozza: false
-immagine: "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg"
-immagine_riserva: ""
-alt_immagine: "Immagine promozionale ufficiale di Grand Theft Auto VI"
-crediti_immagine: "Immagine: Rockstar Games"
 fonti:
   - titolo: "Rockstar Games – Grand Theft Auto VI"
     url: "https://www.rockstargames.com/VI"

@@ -3,8 +3,6 @@ titolo: "Карта Леониды из GTA 6 утекла из Selfridges за 
 titolo_seo: "Карта GTA 6 утекла: локации Леониды"
 sommario: "Фото карты Леониды из коллекционного набора GTA 6 появились в Selfridges. Rockstar подтвердила постер, но не подлинность полного изображения."
 slug: "gta-6-map-leak-leonida-selfridges"
-alt_immagine: "Официальное изображение GTA 6 со страницы игры на сайте PlayStation"
-crediti_immagine: "Изображение: Rockstar Games / Sony Interactive Entertainment, официальная страница PlayStation"
 ---
 
 За шесть дней до запуска **карта GTA 6** оказалась в сети. 12 ноября в соцсетях начали распространяться фотографии печатной карты **Леониды** из официального Collector's Box, снятые в магазине Selfridges в Великобритании. **Rockstar Games** никак это не прокомментировала и официально карту не показывала, так что это утечка, хотя и весьма правдоподобная. Grand Theft Auto VI выходит 19 ноября на PS5 и Xbox Series X|S.

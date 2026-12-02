@@ -3,8 +3,6 @@ titolo: "GTA 6: nesten 40 nye offisielle skjermbilder – dette viser Launch Gal
 titolo_seo: "GTA 6 skjermbilder: dette viser Launch Gallery"
 sommario: "Nye GTA 6-skjermbilder: Rockstar publiserer Launch Gallery med nesten 40 offisielle bilder av Jason, Lucia og Leonida, to uker før lanseringen."
 slug: "gta-6-nye-skjermbilder"
-alt_immagine: "Offisielt bilde av Grand Theft Auto VI fra Rockstars nettsted, med Jason og Lucia"
-crediti_immagine: "Bilde: Rockstar Games, offisielt nettsted for Grand Theft Auto VI"
 ---
 
 **Rockstar Games** har publisert en ny samling **skjermbilder fra GTA 6**: den heter **Launch Gallery** og har ligget ute siden 5. november på det offisielle nettstedet for **Grand Theft Auto VI**. Det er nesten 40 bilder (antallet varierer fra 35 til 39 hos de ulike mediene), og de viser **Jason**, **Lucia**, flere bifigurer og mange hjørner av delstaten **Leonida**. Det er to uker igjen til lanseringen 19. november på **PS5** og **Xbox Series X|S**.

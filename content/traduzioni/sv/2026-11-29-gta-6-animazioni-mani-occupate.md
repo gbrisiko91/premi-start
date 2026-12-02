@@ -3,8 +3,6 @@ titolo: "GTA 6: Rockstar animerade varje föremål tre gånger, arbetet med full
 titolo_seo: "GTA 6 animationer: varje föremål animerat tre gånger"
 sommario: "I GTA 6 har varje interaktion med föremål tre animationer beroende på vilka händer som är fria. Det berättar Mike Jones på Rockstar: månader av arbete."
 slug: "gta-6-animationer-fulla-hander"
-alt_immagine: "Officiell affisch för Grand Theft Auto VI"
-crediti_immagine: "Bild: Rockstar Games, officiell webbplats för GTA VI"
 ---
 
 I **GTA 6** har varje interaktion med ett föremål animerats i tre versioner: med båda händerna fria, med bara den högra fri och med bara den vänstra. Det förklarade **Mike Jones**, som GamesRadar+ presenterar som animationschef på **Rockstar Games**, i ett inlägg på Bluesky den 25 november och i en intervju med sajten som publicerades den 28.

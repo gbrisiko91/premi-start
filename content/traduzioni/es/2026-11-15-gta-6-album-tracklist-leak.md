@@ -3,8 +3,6 @@ titolo: "GTA 6: se filtra la lista de canciones del álbum, con Dua Lipa y Lana 
 titolo_seo: "GTA 6 The Album: lista de canciones filtrada, qué es oficial"
 sommario: "El supuesto vinilo de GTA 6 muestra 34 temas con Dua Lipa, Lana Del Rey y Jennie. Rockstar confirma el álbum, pero no la lista: esto es lo que sabemos."
 slug: "gta-6-album-lista-canciones-filtrada"
-alt_immagine: "Portada oficial de Grand Theft Auto VI The Album, de la página de música de Rockstar"
-crediti_immagine: "Imagen: Rockstar Games, web oficial de GTA VI"
 ---
 
 A cuatro días del lanzamiento de **Grand Theft Auto VI**, circula por internet una supuesta lista de canciones de **GTA VI: The Album**. Las imágenes de la contraportada de un vinilo, difundidas el 14 de noviembre por cuentas dedicadas a GTA y por webs como RockstarINTEL y Dexerto, recogen **34 canciones** y artistas como **Dua Lipa, Lana Del Rey y Jennie**. Se trata de una filtración: **Rockstar Games no ha confirmado el listado completo ni todos los nombres que aparecen**.

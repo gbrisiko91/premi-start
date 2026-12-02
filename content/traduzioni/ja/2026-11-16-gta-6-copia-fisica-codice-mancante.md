@@ -3,8 +3,6 @@ titolo: "GTA 6、コードのないパッケージ版：発売3日前に相次�
 titolo_seo: "GTA 6 パッケージ版にコードなし：何が起きているのか"
 sommario: "GTA 6のPS5版・Xbox版パッケージの一部で、ダウンロードコードが使用済みまたは未記載との報告。Rockstarはコメントしていない。現時点でわかっていることをまとめた。"
 slug: "gta-6-physical-copy-missing-code"
-alt_immagine: "Rockstar Games公式サイトに掲載されたGrand Theft Auto VIの公式画像"
-crediti_immagine: "画像：Rockstar Games、Grand Theft Auto VI公式サイト"
 ---
 
 **GTA 6のパッケージ版**を購入した一部のユーザーが、箱を開けたところ有効なコードが見つからなかったと訴えている。印字欄が空白のケースもあれば、コードがすでに使用済みとされるケースもある。報告はパッケージが店頭に並んだ11月12日以降、RedditやXに投稿され、KotakuやNotebookcheckが取り上げた。**Rockstar Games**はまだ声明を出していない。現時点で、イタリアでの報告例は確認できていない。

@@ -3,8 +3,6 @@ titolo: "Take-Two ja tekoälykloonit: mitä Zelnick sanoi Anthropicista ja OpenA
 titolo_seo: "Take-Two ja tekoälykloonit: Zelnick, Anthropic ja OpenAI"
 sommario: "Take-Twon toimitusjohtaja Strauss Zelnick otti kantaa tekoälyllä tehtyihin peliklooneihin ja tekijänoikeuksiin: näin hän puhui Anthropicista ja OpenAI:sta."
 slug: "take-two-tekoaly-peliklooni-zelnick"
-alt_immagine: "Grand Theft Auto VI:n virallinen juliste, Take-Twon lippulaivapeli"
-crediti_immagine: "Kuva: Rockstar Games, GTA VI:n virallinen sivusto"
 ---
 
 **Take-Two Interactiven** toimitusjohtaja **Strauss Zelnick** puhui tekoälyllä luoduista peliklooneista IGN:n haastattelussa, josta GamesRadar+ uutisoi 14. marraskuuta. Vastatessaan kysymykseen Anthropicin toimista ja OpenAI:n mahdollisista aloitteista hän totesi, että jokaisen yrityksen pitäisi suojella sekä omaa että muiden immateriaalioikeutta. Hän ei syyttänyt kumpaakaan yhtiötä minkään tietyn pelin kopioimisesta.

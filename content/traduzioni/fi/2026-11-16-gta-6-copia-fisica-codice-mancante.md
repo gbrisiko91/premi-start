@@ -3,8 +3,6 @@ titolo: "GTA 6:n fyysiset kopiot ilman koodia: ilmoituksia kolme päivää ennen
 titolo_seo: "GTA 6 fyysinen kopio ilman koodia: mitä tapahtuu"
 sommario: "Joidenkin GTA 6:n fyysisten PS5- ja Xbox-kopioiden latauskoodi on kerrottu käytetyksi tai puuttuvaksi. Rockstar ei ole kommentoinut. Tämä tiedetään nyt."
 slug: "gta-6-fyysinen-kopio-koodi-puuttuu"
-alt_immagine: "Grand Theft Auto VI:n virallinen kuva Rockstar Gamesin sivustolta"
-crediti_immagine: "Kuva: Rockstar Games, Grand Theft Auto VI:n virallinen sivusto"
 ---
 
 Osa **GTA 6:n fyysisen kopion** ostajista kertoo avanneensa pakkauksen ja huomanneensa, ettei siinä ole toimivaa koodia: joissakin tapauksissa koodikaistale on tyhjä, toisissa koodi on jo lunastettu. Ilmoituksia alkoi ilmestyä Redditiin ja X:ään 12. marraskuuta jälkeisinä päivinä, kun pakkaukset saapuivat kauppoihin, ja niistä ovat uutisoineet Kotaku ja Notebookcheck. **Rockstar Games** ei ole vielä antanut lausuntoa. Toistaiseksi emme ole löytäneet Italiasta ilmoitettuja tapauksia.

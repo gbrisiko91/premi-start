@@ -3,8 +3,6 @@ titolo: "Las reservas de GTA 6 superan las expectativas: Take-Two habla de nivel
 titolo_seo: "Reservas de GTA 6 récord: lo que ha dicho Take-Two"
 sommario: "Las reservas de GTA 6 superan lo previsto: Take-Two habla de cifras sin precedentes y prevé 8.000 millones de ingresos. GTA 5 llega a 235 millones."
 slug: "gta-6-reservas-record-take-two"
-alt_immagine: "Imagen oficial de Grand Theft Auto VI de la web de Rockstar Games"
-crediti_immagine: "Imagen: Rockstar Games, web oficial de Grand Theft Auto VI"
 ---
 
 A nueve días del lanzamiento, las **reservas de GTA 6** están yendo mejor de lo que la propia **Take-Two Interactive** esperaba. Lo dijo su CEO, **Strauss Zelnick**, el 9 de noviembre, al presentar los resultados del trimestre: las reservas de **Grand Theft Auto VI** siguen alcanzando, en sus propias palabras, "niveles sin precedentes". El juego de **Rockstar Games** llega el 19 de noviembre a **PS5** y **Xbox Series X|S**.

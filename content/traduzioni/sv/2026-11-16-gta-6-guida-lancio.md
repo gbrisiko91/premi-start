@@ -3,8 +3,6 @@ titolo: "GTA 6: lanseringsguide med datum, tider, preload och utrymme på PS5 oc
 titolo_seo: "GTA 6: releasedatum, tider, preload och utrymme"
 sommario: "GTA 6 släpps den 19 november 2026 till PS5 och Xbox Series X|S. Guide till italienska tider, preload, filstorlek och fysisk kopia, källor från Rockstar."
 slug: "gta-6-lanseringsguide-datum-tider"
-alt_immagine: "Officiell reklambild för Grand Theft Auto VI"
-crediti_immagine: "Bild: Rockstar Games"
 ---
 
 **GTA 6 släpps den 19 november 2026 till PS5 och Xbox Series X|S.** Här är den viktigaste informationen om lanseringen av **Grand Theft Auto VI**: italienska tider, förinläsning, filstorlek, fysiska kopior och PC-version. **Uppdaterad: 16 november 2026.**

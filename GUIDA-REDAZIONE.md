@@ -122,6 +122,8 @@ Gianmarco vuole immagini reali negli articoli, ma **solo se il permesso è verif
 
 **Mai**, anche se ufficiali e con i crediti, finché non sono nel registro: asset Steam, immagini delle pagine promozionali o degli store di editori e piattaforme, og:image di blog ufficiali. **Mai in nessun caso**: immagini di altre testate o di siti di fan, Google Immagini, Pinterest, social; foto di persone reali; immagini legate a tragedie o cronaca; leak; volantini o immagini non libere prese da Wikipedia; immagini generate con l'IA; artwork di un altro gioco della serie.
 
+**Immagini nel corpo degli articoli e delle traduzioni:** il registro tecnico di questa versione copre solo le copertine. Non inserire immagini Markdown, immagini HTML o poster video nei contenuti destinati al flusso automatico, anche quando il loro URL è nel registro. G11 richiede una revisione manuale dei diritti per questi casi; prima del merge manuale verificare permesso, ambito, licenza, attribuzione e condizioni. Un normale link a una fonte non è un'immagine incorporata.
+
 **Social e Instagram**: il registro non copre automaticamente i social. Nei caroselli e nelle storie usa una foto reale solo se la voce del registro comprende l'ambito `social`. Altrimenti usa le grafiche senza foto.
 
 **Campi**
