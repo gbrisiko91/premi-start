@@ -9,10 +9,6 @@ categoria: industria
 tag: [take-two, gta-6, intelligenza-artificiale, anthropic, openai]
 viralita: 70
 bozza: false
-immagine: "https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&imdensity=1&imwidth=3840"
-immagine_riserva: "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?yvw8ZozOI7a7Kz1war9qe"
-alt_immagine: "Poster ufficiale di Grand Theft Auto VI, il gioco di punta di Take-Two"
-crediti_immagine: "Immagine: Rockstar Games, sito ufficiale di GTA VI"
 fonti:
   - titolo: "GamesRadar+ – Take-Two CEO calls out Anthropic and OpenAI over AI game clones"
     url: "https://www.gamesradar.com/games/grand-theft-auto/ahead-of-gta-6-take-two-ceo-calls-out-anthropic-and-openai-over-ai-game-clones-as-its-ironic-to-stomp-on-someone-elses-ip/"

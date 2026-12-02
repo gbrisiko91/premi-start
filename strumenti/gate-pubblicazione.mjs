@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import matter from "gray-matter";
+import { marked } from "marked";
 import { registroImmagini, verificaAutorizzazioneImmagine } from "./diritti-immagini.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -25,6 +26,18 @@ function frontMatter(source) {
   try { return matter(source); }
   catch { return null; }
 }
+// Usa lo stesso parser Markdown della build, inclusi riferimenti e immagini annidate.
+// Il registro attuale autorizza solo le copertine: media visivi nel corpo richiedono revisione manuale.
+function verificaImmaginiNelCorpo(content) {
+  try {
+    const html = marked.parse(content, { async: false });
+    if (/<(?:img|picture|svg)\b|<video\b[^>]*\bposter\s*=/i.test(html))
+      return "Immagini o poster nel corpo: verifica manuale dei diritti obbligatoria";
+    return "";
+  } catch {
+    return "Markdown non analizzabile: verifica manuale dei diritti obbligatoria";
+  }
+}
 export function valutaCambiamenti(cambiamenti, { leggi, esiste, autorizzazioni = registroImmagini, oggi = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Rome" }).format(new Date()) }) {
   const problemi = [], avvisi = [], articoli = [], traduzioni = [], senzaImmagine = [];
   const aggiungi = (file, controllo, testo) => problemi.push(messaggio(file, controllo, testo));
@@ -40,6 +53,8 @@ export function valutaCambiamenti(cambiamenti, { leggi, esiste, autorizzazioni =
     const parsed = frontMatter(source);
     if (!parsed || !parsed.content.trim()) { aggiungi(file, "G0", "Front matter o corpo mancante/non valido"); continue; }
     const m = parsed.data;
+    const motivoCorpo = verificaImmaginiNelCorpo(parsed.content);
+    if (motivoCorpo) aggiungi(file, "G11", motivoCorpo);
     if (matchT) {
       traduzioni.push(file);
       const original = "content/articoli/" + matchT[2];

@@ -3,8 +3,6 @@ titolo: "GTA 6: första fysiska kopian dyker upp – kartongen kräver 230 GB, i
 titolo_seo: "GTA 6 fysisk kopia: kartongen kräver 230 GB"
 sommario: "GTA 6 fysisk kopia: bilder på PS5-förpackningen som nått en tysk butik visar 230 GB lagringskrav, nedladdningskod och en affisch. Det här vet vi."
 slug: "gta-6-fysisk-kopia-230-gb"
-alt_immagine: "Officiell bild från Grand Theft Auto VI med Jason och Lucia, från Rockstars webbplats"
-crediti_immagine: "Bild: Rockstar Games, officiell webbplats för Grand Theft Auto VI"
 ---
 
 Elva dagar före släppet har den första **fysiska kopian av GTA 6** dykt upp på nätet. Bilderna, som publicerades på Reddit den 7 november av en tysk användare som uppges arbeta i en butikskedja, visar **PS5**-förpackningen av **Grand Theft Auto VI**. Detaljen som satt fart på diskussionerna finns på baksidan: det krävda utrymmet är **230 GB**, 18 mer än de 212 som **Rockstar Games** hittills har angett.

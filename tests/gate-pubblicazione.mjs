@@ -141,3 +141,34 @@ test("G11: riferimento residuo senza immagine e date impossibili", () => {
   assert.ok(valutaCambiamenti([{stato:"A",file:art}],opts({[art]:testo})).problemi.some(p=>p.controllo==="G11"));
   assert.ok(valutaCambiamenti([{stato:"A",file:art}],opts({[art]:base},undefined,[{...permesso,scadenza:"2026-11-31"}])).problemi.some(p=>p.controllo==="G11"));
 });
+
+test("G11: immagini nel corpo di originali e traduzioni richiedono revisione manuale", () => {
+  const trad = "content/traduzioni/en/2026-11-17-test.md";
+  const tradBase = '---\ntitolo: "Test"\nslug: "test"\n---\nTesto normale.\n';
+  const immagini = [
+    "![Foto](https://example.com/estranea.png)",
+    "![Foto][foto]\n\n[foto]: https://example.com/estranea.png",
+    "![foto][]\n\n[foto]: https://example.com/estranea.png",
+    "![foto]\n\n[foto]: https://example.com/estranea.png",
+    "[![Foto](https://example.com/estranea.png)](https://example.com)",
+    "> ![Foto](https://example.com/estranea.png)",
+    '<IMG SRC="https://example.com/estranea.png">',
+    '<picture><source srcset="https://example.com/estranea.png"><img src="https://example.com/estranea.png"></picture>',
+    '<video\n poster="https://example.com/estranea.png" controls></video>',
+    "![Foto](https://example.com/immagine.png)"
+  ];
+  for (const corpo of immagini) {
+    for (const [file,source] of [[art,base],[trad,tradBase]]) {
+      const r=valutaCambiamenti([{stato:"A",file}],opts({[file]:source+"\n"+corpo}));
+      assert.equal(r.candidata,false,corpo);
+      assert.ok(r.problemi.some(p=>p.controllo==="G11" && p.file===file),corpo);
+    }
+  }
+});
+test("G11: link ordinari ed esempi di Markdown in codice non bloccano", () => {
+  const testo=base.replace(/^(?:immagine|alt_immagine|crediti_immagine|autorizzazione_immagine):.*\n/gm,"");
+  const corpo="\n[Link](https://example.com/foto.png)\n\n`![Esempio](foto.png)`\n\n```md\n![Esempio](foto.png)\n```\n";
+  const r=valutaCambiamenti([{stato:"A",file:art}],opts({[art]:testo+corpo},undefined,[]));
+  assert.equal(r.candidata,true,JSON.stringify(r.problemi));
+  assert.deepEqual(r.avvisi.map(x=>x.controllo),["W1"]);
+});

@@ -3,8 +3,6 @@ titolo: "GTA 6:n ensimmäinen fyysinen kopio paljastui: kotelon mukaan tilaa tar
 titolo_seo: "GTA 6 fyysinen kopio: kotelo vaatii 230 Gt"
 sommario: "GTA 6:n fyysinen kopio: saksalaiseen kauppaan saapuneen PS5-kotelon kuvissa näkyy 230 Gt:n tilavaatimus, latauskoodi ja juliste. Tämä tiedetään."
 slug: "gta-6-fyysinen-kopio-230-gt"
-alt_immagine: "Grand Theft Auto VI:n virallinen kuva, jossa Jason ja Lucia, Rockstarin sivustolta"
-crediti_immagine: "Kuva: Rockstar Games, Grand Theft Auto VI:n virallinen sivusto"
 ---
 
 Yksitoista päivää ennen julkaisua verkkoon on ilmestynyt ensimmäinen **GTA 6:n fyysinen kopio**. Redditiin 7. marraskuuta julkaistut kuvat, jotka on ottanut kauppaketjussa työskentelevä saksalainen käyttäjä, esittävät **Grand Theft Auto VI**:n **PS5**-kotelon. Keskustelun sytyttänyt yksityiskohta on takakannessa: vaadittu tila on **230 Gt**, eli 18 enemmän kuin **Rockstar Gamesin** tähän asti ilmoittamat 212.

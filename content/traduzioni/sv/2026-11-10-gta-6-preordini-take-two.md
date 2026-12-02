@@ -3,8 +3,6 @@ titolo: "GTA 6:s förbeställningar över förväntan: Take-Two talar om aldrig 
 titolo_seo: "GTA 6 förbeställningar rekord: vad Take-Two sa"
 sommario: "GTA 6:s förbeställningar slår förväntningarna: Take-Two kallar dem historiska och står fast vid 8 miljarder i intäkter. GTA 5 når 235 miljoner exemplar."
 slug: "gta-6-forbestallningar-take-two"
-alt_immagine: "Officiell bild av Grand Theft Auto VI från Rockstar Games webbplats"
-crediti_immagine: "Bild: Rockstar Games, Grand Theft Auto VI:s officiella webbplats"
 ---
 
 Nio dagar före lanseringen går **förbeställningarna av GTA 6** bättre än vad **Take-Two Interactive** själva hade räknat med. Det sa vd:n **Strauss Zelnick** den 9 november när han presenterade kvartalsrapporten: förhandsbokningarna av **Grand Theft Auto VI** fortsätter att nå, med hans egna ord, "aldrig tidigare skådade nivåer". Spelet från **Rockstar Games** släpps den 19 november till **PS5** och **Xbox Series X|S**.

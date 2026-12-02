@@ -3,8 +3,6 @@ titolo: "GTA 6: fysiske kopier uten kode – rapportene tre dager før lansering
 titolo_seo: "GTA 6 fysisk kopi uten kode: dette skjer"
 sommario: "Noen fysiske kopier av GTA 6 til PS5 og Xbox skal ha en nedlastingskode som er brukt eller mangler. Rockstar har ikke kommentert: dette vet vi så langt."
 slug: "gta-6-fysisk-kopi-mangler-kode"
-alt_immagine: "Offisielt bilde av Grand Theft Auto VI fra nettstedet til Rockstar Games"
-crediti_immagine: "Bilde: Rockstar Games, det offisielle nettstedet for Grand Theft Auto VI"
 ---
 
 Noen kjøpere av den **fysiske kopien av GTA 6** sier at de åpnet esken uten å finne en gyldig kode: i noen tilfeller er stripen tom, i andre er koden allerede innløst. Rapportene dukket opp på Reddit og X i dagene etter 12. november, da eskene kom i butikkene, og er plukket opp av Kotaku og Notebookcheck. **Rockstar Games** har ennå ikke uttalt seg. Foreløpig har vi ikke funnet rapporterte tilfeller i Italia.

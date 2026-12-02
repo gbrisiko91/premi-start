@@ -3,8 +3,6 @@ titolo: "GTA 6:s låtlista för albumet läcker ut: Dua Lipa och Lana Del Rey, m
 titolo_seo: "GTA 6 The Album: läckt låtlista, det här är bekräftat"
 sommario: "Den påstådda vinylen till GTA 6 visar 34 låtar med Dua Lipa, Lana Del Rey och Jennie. Rockstar bekräftar albumet, men inte låtlistan: det här vet vi."
 slug: "gta-6-album-latlista-lacka"
-alt_immagine: "Officiellt omslag till Grand Theft Auto VI The Album från Rockstars musiksida"
-crediti_immagine: "Bild: Rockstar Games, officiella webbplatsen för GTA VI"
 ---
 
 Fyra dagar före lanseringen av **Grand Theft Auto VI** cirkulerar en påstådd låtlista till **GTA VI: The Album** på nätet. Bilder på baksidan av en vinylskiva, som spreds den 14 november av GTA-konton och sajter som RockstarINTEL och Dexerto, listar **34 låtar** och artister som **Dua Lipa, Lana Del Rey och Jennie**. Det handlar om en läcka: **Rockstar Games har varken bekräftat hela låtlistan eller alla namn som nämns**.

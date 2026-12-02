@@ -3,8 +3,6 @@ titolo: "GTA-6-Vorbestellungen übertreffen Erwartungen: Take-Two spricht von be
 titolo_seo: "GTA 6 Vorbestellungen: Das sagt Take-Two zum Rekord"
 sommario: "GTA 6 Vorbestellungen über den Erwartungen: Take-Two nennt sie beispiellos und bestätigt 8 Milliarden Prognose. GTA 5 erreicht 235 Millionen Kopien."
 slug: "gta-6-vorbestellungen-take-two-rekord"
-alt_immagine: "Offizielles Bild von Grand Theft Auto VI von der Website von Rockstar Games"
-crediti_immagine: "Bild: Rockstar Games, offizielle Website von Grand Theft Auto VI"
 ---
 
 Neun Tage vor dem Release laufen die **Vorbestellungen von GTA 6** besser, als selbst **Take-Two Interactive** erwartet hatte. Das sagte CEO **Strauss Zelnick** am 9. November bei der Vorstellung der Quartalszahlen: Die Vorbestellungen für **Grand Theft Auto VI** erreichen, in seinen Worten, weiterhin ein „beispielloses Niveau“. Das Spiel von **Rockstar Games** erscheint am 19. November für **PS5** und **Xbox Series X|S**.

@@ -3,8 +3,6 @@ titolo: "GTA 6: første fysiske kopi dukker opp – esken krever 230 GB, ikke 21
 titolo_seo: "GTA 6 fysisk kopi: esken krever 230 GB"
 sommario: "GTA 6 fysisk kopi: bilder av PS5-esken som har kommet til en tysk butikk viser krav om 230 GB, nedlastingskode og en plakat. Dette er det vi vet."
 slug: "gta-6-fysisk-kopi-230-gb"
-alt_immagine: "Offisielt bilde fra Grand Theft Auto VI med Jason og Lucia, fra Rockstars nettsted"
-crediti_immagine: "Bilde: Rockstar Games, offisielt nettsted for Grand Theft Auto VI"
 ---
 
 Elleve dager før lansering har den første **fysiske kopien av GTA 6** dukket opp på nettet. Bildene, publisert på Reddit 7. november av en tysk bruker som skal jobbe i en butikkjede, viser **PS5**-esken til **Grand Theft Auto VI**. Detaljen som har satt i gang diskusjonene, står på baksiden: plassbehovet er **230 GB**, 18 mer enn de 212 som **Rockstar Games** har oppgitt så langt.

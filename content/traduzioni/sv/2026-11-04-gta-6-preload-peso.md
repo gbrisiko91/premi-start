@@ -3,8 +3,6 @@ titolo: "GTA 6 kan förladdas från 10 november: tider och 212 GB att frigöra"
 titolo_seo: "GTA 6 preload: datum, tider och filstorlek på 212 GB"
 sommario: "Förladdningen av GTA 6 startar 10 november på PS5 och Xbox Series X|S, nio dagar före releasen. Här är tiderna och hur mycket lagringsutrymme som krävs."
 slug: "gta-6-preload-filstorlek-212-gb"
-alt_immagine: "Officiell bild från Grand Theft Auto VI för tillkännagivandet av förladdningen på PS5 och Xbox"
-crediti_immagine: "Bild: Rockstar Games, officiella Rockstar Newswire"
 ---
 
 **Förladdningen av GTA 6** börjar den **10 november**, nio dagar före releasen den 19 november. Det har **Rockstar Games** bekräftat på sin Newswire: den som har köpt den digitala versionen till **PS5** eller **Xbox Series X|S** kan ladda ned spelet i förväg. Det som väcker mest diskussion är storleken: omkring **212 GB**.

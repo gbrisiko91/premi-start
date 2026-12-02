@@ -3,8 +3,6 @@ titolo: "GTA 6: first physical copy surfaces, and the box asks for 230 GB, not 2
 titolo_seo: "GTA 6 physical copy: the box asks for 230 GB"
 sommario: "GTA 6 physical copy: photos of the PS5 box that reached a German shop show 230 GB required, a download code and a poster. Here's what we know so far."
 slug: "gta-6-physical-copy-box-230-gb"
-alt_immagine: "Official Grand Theft Auto VI image featuring Jason and Lucia, from the Rockstar website"
-crediti_immagine: "Image: Rockstar Games, official Grand Theft Auto VI website"
 ---
 
 Eleven days before release, the first **physical copy of GTA 6** has appeared online. The photos, posted on Reddit on 7 November by a German user who reportedly works for a retail chain, show the **PS5** box of **Grand Theft Auto VI**. The detail that has sparked debate is on the back: the required space is **230 GB**, 18 more than the 212 stated so far by **Rockstar Games**.

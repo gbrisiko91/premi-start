@@ -267,3 +267,20 @@ test("hub recensioni: menu italiano, canonical, elenco autentico e sitemap", () 
   for (const l of CODICI.filter(l=>l!=="it")) assert.ok(!vociDi(leggi(l+"/index.html")).includes("/recensioni/"));
   assert.ok(!vociDi(html).some(h=>h.includes("premi-start")));
 });
+
+// Revisione Claude 29/11 (PR #108): copertura in CI delle correzioni wide (i test browser non girano in CI).
+test("Adaptive Wide Layout: articoli agganciati al menu e «Le ultime» in 3 o 6 colonne, solo da 1600px", () => {
+  const css = fs.readFileSync(path.join(ROOT, "src", "navigazione.css"), "utf8");
+  const inizio = css.indexOf("@media (min-width: 1600px)");
+  assert.ok(inizio > 0, "blocco wide presente");
+  const prima = css.slice(0, inizio), wide = css.slice(inizio);
+  assert.match(wide, /\.impianto > main \.articolo \{ margin-inline: clamp\(0rem, 4vw, 8rem\) auto; \}/);
+  assert.match(wide, /\.impianto > main \.correlati \{[^}]*margin-inline: clamp\(0rem, 4vw, 8rem\) auto/);
+  assert.match(wide, /\.impianto > main \{ container-type: inline-size; \}/);
+  assert.match(wide, /\.impianto > main \.homepage-ultime \{ max-width: 87rem; \}/);
+  assert.match(wide, /\.homepage-ultime \.griglia \{ grid-template-columns: repeat\(3, minmax\(0, 1fr\)\); \}/);
+  assert.match(wide, /@container \(min-width: 121\.5rem\) \{[\s\S]*?repeat\(6, minmax\(0, 1fr\)\)/);
+  // 87rem = 3 × 28rem + 2 × 1,5rem di gap; 121,5rem = 6 × 19rem + 5 × 1,5rem (soglia minima delle card).
+  for (const regola of ["container-type", "homepage-ultime { max-width", "main .articolo { margin-inline"]) assert.ok(!prima.includes(regola), `${regola} non deve agire sotto 1600px`);
+  assert.equal((css.match(/@container/g) || []).length, 1, "un solo container query, legato al main del layout wide");
+});

@@ -3,8 +3,6 @@ titolo: "GTA 6: kartan över Leonida läcker från Selfridges en vecka före lan
 titolo_seo: "GTA 6 karta läckt: platserna i Leonida"
 sommario: "Bilder av Leonida-affischen i GTA 6-samlarboxen spreds efter en visning på Selfridges. Rockstar bekräftar affischen, men inte den fullständiga kartbilden."
 slug: "gta-6-karta-lackt-leonida"
-alt_immagine: "Officiell bild från GTA 6 från PlayStations sida om spelet"
-crediti_immagine: "Bild: Rockstar Games / Sony Interactive Entertainment, officiell PlayStation-sida"
 ---
 
 Sex dagar före lanseringen har **kartan över GTA 6** hamnat på nätet. Den 12 november började bilder på den tryckta kartan över **Leonida**, som ingår i den officiella Collector's Box, att spridas på sociala medier. De var tagna i en Selfridges-butik i Storbritannien. **Rockstar Games** har inte kommenterat och har inte visat kartan officiellt, så den ska ses som en läcka, om än en mycket trovärdig sådan. Grand Theft Auto VI släpps den 19 november till PS5 och Xbox Series X|S.

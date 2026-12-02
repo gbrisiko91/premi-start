@@ -3,8 +3,6 @@ titolo: "GTA 6 -albumin kappalelista vuoti verkkoon: Dua Lipa ja Lana Del Rey, m
 titolo_seo: "GTA 6 The Album: kappalelista vuoti, mikä on vahvistettu"
 sommario: "GTA 6:n väitetyssä vinyylissä on 34 kappaletta, mukana Dua Lipa, Lana Del Rey ja Jennie. Rockstar vahvisti albumin, ei listaa: tässä mitä tiedämme."
 slug: "gta-6-albumi-kappalelista-vuoto"
-alt_immagine: "Grand Theft Auto VI The Albumin virallinen kansikuva Rockstarin musiikkisivulta"
-crediti_immagine: "Kuva: Rockstar Games, GTA VI:n virallinen sivusto"
 ---
 
 Neljä päivää ennen **Grand Theft Auto VI:n** julkaisua verkossa kiertää väitetty kappalelista albumista **GTA VI: The Album**. Kuvat vinyylilevyn takakannesta, joita GTA:han keskittyneet tilit sekä RockstarINTELin ja Dexerton kaltaiset sivustot levittivät 14. marraskuuta, listaavat **34 kappaletta** ja artisteja kuten **Dua Lipa, Lana Del Rey ja Jennie**. Kyse on huhusta: **Rockstar Games ei ole vahvistanut koko kappalejärjestystä eikä kaikkia mainittuja nimiä**.

@@ -9,10 +9,6 @@ categoria: console
 tag: [gta-6, rockstar-games, leonida, ps5, xbox-series-x]
 viralita: 89
 bozza: false
-immagine: "https://image.api.playstation.com/vulcan/ap/rnd/202606/1819/f73cd287d6bbf6a95aa5a93f5a294a2614288a00af4dcdba.png"
-immagine_riserva: "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/9f51f0ccdb65bd29c36a0907a738c2902a712f03e2fd6470.png"
-alt_immagine: "Immagine ufficiale di GTA 6 dalla pagina PlayStation dedicata al gioco"
-crediti_immagine: "Immagine: Rockstar Games / Sony Interactive Entertainment, pagina ufficiale PlayStation"
 fonti:
   - titolo: "Video Games Chronicle – Foto della mappa a Selfridges, 12 novembre 2026"
     url: "https://www.videogameschronicle.com/news/gta-6-map-seemingly-leaks-at-selfridges-merch-drop/"

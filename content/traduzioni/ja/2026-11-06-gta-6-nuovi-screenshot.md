@@ -3,8 +3,6 @@ titolo: "GTA 6、約40枚の新公式スクリーンショット公開：Launch 
 titolo_seo: "GTA 6 スクリーンショット：Launch Galleryで見えたもの"
 sommario: "GTA 6の未公開スクリーンショット：発売2週間前、RockstarがジェイソンとルシアやLeonidaを写した約40枚の公式画像を収めたLaunch Galleryを公開した。"
 slug: "gta-6-new-screenshots-launch-gallery"
-alt_immagine: "Rockstar公式サイトに掲載されたGrand Theft Auto VIの公式画像。ジェイソンとルシアが写っている"
-crediti_immagine: "画像：Rockstar Games、Grand Theft Auto VI公式サイト"
 ---
 
 **Rockstar Games**が**GTA 6のスクリーンショット**の新たなコレクションを公開した。その名も**Launch Gallery**で、11月5日から**Grand Theft Auto VI**の公式サイトで公開されている。画像は約40枚（メディアによって35〜39枚とカウントが分かれる）で、**ジェイソン**と**ルシア**、複数の脇役キャラクター、そして**Leonida**州のさまざまな場所が写っている。**PS5**と**Xbox Series X|S**での11月19日の発売まで、残り2週間だ。

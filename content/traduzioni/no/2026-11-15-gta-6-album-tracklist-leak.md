@@ -3,8 +3,6 @@ titolo: "GTA 6-albumets sporliste lekket på nett: Dua Lipa og Lana Del Rey, men
 titolo_seo: "GTA 6 The Album: sporliste lekket, dette er bekreftet"
 sommario: "Den påståtte GTA 6-vinylen viser 34 låter med Dua Lipa, Lana Del Rey og Jennie. Rockstar bekrefter albumet, men ikke sporlisten: dette vet vi."
 slug: "gta-6-album-sporliste-lekket"
-alt_immagine: "Offisielt omslag til Grand Theft Auto VI The Album fra Rockstars musikkside"
-crediti_immagine: "Bilde: Rockstar Games, offisielt nettsted for GTA VI"
 ---
 
 Fire dager før lanseringen av **Grand Theft Auto VI** sirkulerer en påstått sporliste for **GTA VI: The Album** på nett. Bilder av baksiden av en vinylplate, delt videre 14. november av GTA-kontoer og nettsteder som RockstarINTEL og Dexerto, lister opp **34 låter** og artister som **Dua Lipa, Lana Del Rey og Jennie**. Dette er en lekkasje: **Rockstar Games har verken bekreftet den fullstendige sporlisten eller alle navnene som nevnes**.

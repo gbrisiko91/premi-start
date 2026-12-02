@@ -3,8 +3,6 @@ titolo: "Предзаказы GTA 6 превзошли ожидания: Take-Tw
 titolo_seo: "Предзаказы GTA 6 рекордные: что сказала Take-Two"
 sommario: "Предзаказы GTA 6 выше ожиданий: Take-Two называет их беспрецедентными и подтверждает прогноз в 8 млрд долларов. Продажи GTA 5 достигли 235 млн копий."
 slug: "gta-6-pre-orders-take-two"
-alt_immagine: "Официальное изображение Grand Theft Auto VI с сайта Rockstar Games"
-crediti_immagine: "Изображение: Rockstar Games, официальный сайт Grand Theft Auto VI"
 ---
 
 За девять дней до релиза **предзаказы GTA 6** идут лучше, чем ожидала сама **Take-Two Interactive**. Об этом 9 ноября заявил генеральный директор **Strauss Zelnick**, представляя квартальные результаты: по его словам, предзаказы **Grand Theft Auto VI** продолжают выходить на «беспрецедентный уровень». Игра **Rockstar Games** выходит 19 ноября на **PS5** и **Xbox Series X|S**.

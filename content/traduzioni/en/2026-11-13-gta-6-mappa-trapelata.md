@@ -3,8 +3,6 @@ titolo: "GTA 6: Leonida map leaks from Selfridges a week before launch"
 titolo_seo: "GTA 6 map leak: the Leonida locations revealed"
 sommario: "Photos of a Leonida poster from GTA 6's Collector's Box appeared at Selfridges. Rockstar confirms the poster, not the full leaked image shared online."
 slug: "gta-6-map-leak-leonida-selfridges"
-alt_immagine: "Official GTA 6 image from the game's PlayStation page"
-crediti_immagine: "Image: Rockstar Games / Sony Interactive Entertainment, official PlayStation page"
 ---
 
 Six days before launch, the **GTA 6 map** has made its way online. On 12 November, photos of the printed map of **Leonida** included in the official Collector's Box, taken at a Selfridges store in the UK, started circulating on social media. **Rockstar Games** has not commented and has not shown the map officially, so it should be treated as a leak, albeit a very credible one. Grand Theft Auto VI launches on 19 November on PS5 and Xbox Series X|S.

@@ -18,7 +18,7 @@ Il titolare del trattamento è **{{TITOLARE}}**. Per qualsiasi domanda sulla pri
 
 - {{NOME_SITO}} **non usa cookie**, né di profilazione né statistici.
 - Non usiamo strumenti esterni di analisi del traffico né pubblicità. Rileviamo solo il numero aggregato di clic sui pulsanti per scaricare gli sfondi, senza cookie o identificatori dei visitatori.
-- Non ti chiediamo di registrarti: l'unico dato personale che raccogliamo direttamente è l'indirizzo email, e solo se scegli di iscriverti alla newsletter.
+- Non ti chiediamo di registrarti: raccogliamo direttamente il tuo indirizzo email solo se scegli di iscriverti alla newsletter o se ci scrivi, ad esempio per proporci un videogioco.
 - I caratteri tipografici sono ospitati direttamente sul nostro sito: la tua visita non viene comunicata a Google Fonts.
 
 ## Dati raccolti durante la navigazione
@@ -43,9 +43,27 @@ La base giuridica dichiarata per questo trattamento è il legittimo interesse a 
 
 ## La newsletter
 
-Se ti iscrivi al **Soffio della settimana**, trattiamo il tuo indirizzo email per inviarti una volta a settimana una selezione delle nostre notizie. La base giuridica è il tuo consenso (art. 6, par. 1, lett. a del GDPR), che dai spuntando la casella del modulo e che puoi ritirare in qualsiasi momento con il link di cancellazione presente in ogni email oppure scrivendo a **{{EMAIL}}**.
+Se ti iscrivi al **Soffio della settimana**, trattiamo il tuo indirizzo email per inviarti una volta a settimana, la domenica, una selezione delle nostre notizie in italiano. Il modulo di iscrizione si trova nelle pagine in italiano del sito. La base giuridica è il tuo consenso (art. 6, par. 1, lett. a del GDPR), che dai spuntando la casella del modulo e che puoi ritirare in qualsiasi momento con il link di cancellazione presente in ogni email oppure scrivendo a **{{EMAIL}}**.
 
-Il modulo di iscrizione e l'elenco degli iscritti sono gestiti per nostro conto da {{NL_FORNITORE}}. Conserviamo l'indirizzo finché resti iscritto e lo cancelliamo quando ti disiscrivi. Non lo cediamo a nessuno e non lo usiamo per altri scopi.
+**Come funziona l'iscrizione.** Quando invii il modulo, una funzione del sito ospitata su Netlify inoltra soltanto il tuo indirizzo a {{NL_FORNITORE}}, senza salvarlo nei nostri archivi. Con il sistema di iscrizione principale ricevi un'email di conferma e l'iscrizione diventa attiva solo dopo che hai cliccato il link (doppia conferma); in questo caso chiediamo al fornitore di non attivare il pixel di tracciamento delle aperture. Se il sistema principale non è disponibile, il sito inoltra l'iscrizione al modulo standard del fornitore, che funziona secondo le impostazioni del nostro account.
+
+L'elenco degli iscritti è gestito per nostro conto da {{NL_FORNITORE}}, in qualità di responsabile del trattamento. Non cediamo il tuo indirizzo a nessuno e non lo usiamo per altri scopi.
+
+**Disiscrizione e cancellazione.** Sono due cose diverse:
+- con il link di cancellazione presente in ogni email **ti disiscrivi**: non ricevi più la newsletter, ma l'indirizzo non viene eliminato automaticamente. Il fornitore lo conserva contrassegnato come disiscritto, insieme alle informazioni sulla disiscrizione, per bloccare gli invii successivi. Lo conserviamo in questa forma solo per rispettare la tua scelta e per poterlo dimostrare (art. 6, par. 1, lett. c ed f del GDPR), non per scriverti;
+- se vuoi che i tuoi dati vengano **cancellati**, scrivi a **{{EMAIL}}**: eliminiamo il contatto dall'account del fornitore. Dopo la cancellazione non resta traccia della tua disiscrizione, quindi l'indirizzo potrebbe essere iscritto di nuovo solo con una nuova iscrizione.
+
+## Proposte e corrispondenza con gli sviluppatori
+
+Se ci scrivi per presentare un videogioco (ad esempio dalla pagina [Per sviluppatori]({{LINK:sviluppatori}})) o per altre questioni editoriali, trattiamo i dati contenuti nella tua email: nome e indirizzo email, eventuale ruolo e nome dello studio, il testo del messaggio, i link e i materiali che decidi di condividere (press kit, trailer, immagini, informazioni su copie di valutazione ed embarghi).
+
+**Perché li usiamo.** Per valutare la proposta, risponderti, organizzare un'eventuale recensione, anteprima o intervista e conservare traccia delle autorizzazioni all'uso dei materiali, degli embarghi concordati e delle copie ricevute che dichiariamo nei nostri articoli. La base giuridica è il legittimo interesse a gestire la corrispondenza editoriale e a documentare correttamente fonti e autorizzazioni (art. 6, par. 1, lett. f del GDPR); se decidiamo di collaborare, anche le misure precontrattuali o contrattuali richieste da te (art. 6, par. 1, lett. b).
+
+**Cosa non facciamo.** Per le proposte editoriali non esiste un modulo sul sito: ci scrivi con il tuo servizio di posta, e non usiamo database o strumenti di tracciamento per raccogliere le proposte. Il solo modulo del sito è quello di iscrizione alla newsletter, descritto sopra, e non serve per inviare proposte. Scriverci **non** ti iscrive alla newsletter e non usiamo il tuo indirizzo per comunicazioni promozionali. Non cediamo i tuoi dati a terzi; i messaggi sono conservati nella casella di posta della redazione, gestita dal fornitore del servizio di posta elettronica, **Aruba S.p.A.**, in qualità di responsabile del trattamento. Non pubblichiamo i contenuti della corrispondenza privata senza il tuo consenso.
+
+**Per quanto tempo.** Le proposte che non hanno avuto seguito vengono cancellate entro 12 mesi dall'ultimo scambio. La corrispondenza collegata a contenuti pubblicati, comprese autorizzazioni ed embarghi, è conservata finché il contenuto resta online e, dopo la rimozione, per il tempo necessario a tutelare i diritti di entrambe le parti.
+
+Ti chiediamo di non inviare password, chiavi di gioco nel primo messaggio, dati personali non necessari o dati di altre persone senza averle informate. Puoi chiedere in qualsiasi momento l'accesso o la cancellazione della corrispondenza scrivendo a **{{EMAIL}}**.
 
 ## Video incorporati da YouTube
 
