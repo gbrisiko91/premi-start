@@ -7,7 +7,7 @@ slug: "lufia-sinistrals-saga-release-date"
 
 **Lufia I & II The Sinistrals Saga**が2027年4月22日、PS5、Nintendo Switch、Switch 2、PC（Steam）で発売される。**Clear River Games**と**Taito**は12月1日にトレーラーとともに発売日を発表し、パッケージ版の予約受付も開始した。
 
-本コレクションは9月に発売日未定で発表されていた。収録されるのはスーパーファミコンで発売された2作、1993年のLufia & the Fortress of Doomと、1995年2月に米国で発売された前日譚Lufia II: Rise of the Sinistralsだ。
+本コレクションは9月に発売日未定で発表されていた。収録されるのはスーパーファミコンで発売された2作、1993年のLufia & the Fortress of Doomと、1995年2月に日本で、1996年に北米で発売された前日譚Lufia II: Rise of the Sinistralsだ。
 
 ## Lufia I & II：コレクションの内容
 

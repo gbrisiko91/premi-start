@@ -26,7 +26,7 @@ fonti:
     url: "https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027"
 ---
 
-**Kirby and the World Beyond** ha una data: arriva il 4 marzo 2027, solo su **Nintendo Switch 2**. Nintendo l'ha annunciata il 1° dicembre con un nuovo trailer, insieme a una coppia di **Joy-Con 2** dedicata al personaggio che esce lo stesso giorno.
+**Kirby and the World Beyond** uscirà il 4 marzo 2027, solo su **Nintendo Switch 2**. Nintendo ha annunciato la data il 1° dicembre con un nuovo trailer, insieme a una coppia di **Joy-Con 2** dedicata al personaggio che esce lo stesso giorno.
 
 Il gioco, sviluppato da HAL Laboratory, era stato presentato a settembre con un'uscita generica in primavera. Ora la finestra è diventata un giorno preciso, fra tre mesi.
 

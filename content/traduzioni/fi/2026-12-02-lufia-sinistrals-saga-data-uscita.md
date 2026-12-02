@@ -7,7 +7,7 @@ slug: "lufia-i-ii-sinistrals-saga-julkaisupaiva"
 
 **Lufia I & II The Sinistrals Saga** ilmestyy 22. huhtikuuta 2027 PS5:lle, Nintendo Switchille, Switch 2:lle ja PC:lle Steamin kautta. **Clear River Games** ja **Taito** kertoivat päivän 1. joulukuuta trailerin kera ja avasivat samalla fyysisten versioiden ennakkotilaukset.
 
-Kokoelma julkistettiin syyskuussa ilman tarkkaa päivää. Siihen kuuluvat Super Nintendolle julkaistut kaksi Lufiaa: vuoden 1993 Lufia & the Fortress of Doom ja esiosa Lufia II: Rise of the Sinistrals, joka saapui amerikkalaisiin kauppoihin helmikuussa 1995.
+Kokoelma julkistettiin syyskuussa ilman tarkkaa päivää. Siihen kuuluvat Super Nintendolle julkaistut kaksi Lufiaa: vuoden 1993 Lufia & the Fortress of Doom ja esiosa Lufia II: Rise of the Sinistrals, joka julkaistiin Japanissa helmikuussa 1995 ja Pohjois-Amerikassa vuonna 1996.
 
 ## Lufia I & II: mitä kokoelma sisältää
 

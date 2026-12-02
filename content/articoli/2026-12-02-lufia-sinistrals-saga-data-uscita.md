@@ -11,13 +11,13 @@ bozza: false
 verifica:
   stato: verificata
   natura: ufficiale
-  fonti_primarie: 2
-  fonti_indipendenti: 3
+  fonti_primarie: 3
+  fonti_indipendenti: 4
   controllata_il: 2026-12-02T06:44+01:00
   dubbi: []
 fonti:
   - titolo: "Steam – Lufia I & II The Sinistrals Saga"
-    url: "https://store.steampowered.com/app/4027620/Lufia_I__II_The_Sinistrals_Saga/"
+    url: "https://store.steampowered.com/app/4027620/Lufia_I_II_The_Sinistrals_Saga/"
   - titolo: "Clear River Games – Lufia I & II The Sinistrals Saga (negozio ufficiale)"
     url: "https://shop.clearrivergames.com/collections/lufia-i-ii-the-sinistrals-saga"
   - titolo: "Gematsu – Lufia I & II: The Sinistrals Saga launches April 22, 2027"
@@ -26,11 +26,15 @@ fonti:
     url: "https://www.rpgsite.net/news/21837-lufia-i-ii-the-sinistrals-saga-release-date-physical-release-ps5-switch-2-pc-steam"
   - titolo: "Time Extension – SNES RPGs Lufia and Lufia II are headed to modern platforms in 2027"
     url: "https://www.timeextension.com/news/2026/09/snes-rpgs-lufia-and-lufia-ii-are-headed-to-modern-platforms-in-2027"
+  - titolo: "TAITO – Lufia I & II The Sinistrals Saga, sito ufficiale"
+    url: "https://taito.co.jp/en/lufia"
+  - titolo: "GameFAQs – Lufia II: Rise of the Sinistrals, date di pubblicazione"
+    url: "https://gamefaqs.gamespot.com/snes/588451-lufia-ii-rise-of-the-sinistrals/data"
 ---
 
 **Lufia I & II The Sinistrals Saga** uscirà il 22 aprile 2027 su PS5, Nintendo Switch, Switch 2 e PC tramite Steam. **Clear River Games** e **Taito** hanno annunciato la data il 1° dicembre con un trailer, aprendo anche i preordini delle edizioni fisiche.
 
-La raccolta era stata annunciata a settembre senza una data precisa. Contiene i due Lufia usciti su Super Nintendo: Lufia & the Fortress of Doom del 1993 e il prequel Lufia II: Rise of the Sinistrals, arrivato nei negozi americani a febbraio 1995.
+La raccolta era stata annunciata a settembre senza una data precisa. Contiene i due Lufia usciti su Super Nintendo: Lufia & the Fortress of Doom del 1993 e il prequel Lufia II: Rise of the Sinistrals, uscito in Giappone nel febbraio 1995 e in Nord America nel 1996.
 
 ## Lufia I & II: cosa c'è nella raccolta
 

@@ -7,7 +7,7 @@ slug: "lufia-sinistrals-saga-release-date"
 
 **Lufia I & II The Sinistrals Saga** выйдет 22 апреля 2027 года на PS5, Nintendo Switch, Switch 2 и PC в Steam. **Clear River Games** и **Taito** объявили дату 1 декабря вместе с трейлером и открыли предзаказы физических изданий.
 
-Сборник анонсировали в сентябре без точной даты. В него входят две части Lufia, вышедшие на Super Nintendo: Lufia & the Fortress of Doom 1993 года и приквел Lufia II: Rise of the Sinistrals, появившийся в американских магазинах в феврале 1995 года.
+Сборник анонсировали в сентябре без точной даты. В него входят две части Lufia, вышедшие на Super Nintendo: Lufia & the Fortress of Doom 1993 года и приквел Lufia II: Rise of the Sinistrals, выпущенный в Японии в феврале 1995 года, а в Северной Америке в 1996 году.
 
 ## Lufia I & II: что входит в сборник
 
