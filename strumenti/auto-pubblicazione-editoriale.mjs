@@ -87,6 +87,7 @@ async function checkPR(pr, triggerSha) {
   const check = valutaCambiamenti(files.map(f=>({stato:"A",file:f.filename})), {
     leggi: p => src[p], esiste: p => existing.has(p), oggi: now,
   });
+  if (check.avvisi.length) summary("PR #" + pr.number + ": AVVISI NON BLOCCANTI:\n" + check.avvisi.map(p=>"- " + p.controllo + " " + p.file + ": " + p.testo).join("\n"));
   if (!check.candidata) return summary("PR #" + pr.number + ": BLOCCATA dal gate indipendente:\n" +
     check.problemi.map(p=>"- " + p.controllo + " " + p.file + ": " + p.testo).join("\n"));
   // Il job privilegiato NON esegue/checkout il codice della PR; usa solo lo script già su main.
