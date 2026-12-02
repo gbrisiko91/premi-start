@@ -3,8 +3,6 @@ titolo: "GTA 6、発売1週間前にLeonidaのマップがSelfridgesから流出
 titolo_seo: "GTA 6マップ流出：明らかになったLeonidaの地名"
 sommario: "Selfridgesに展示されたGTA 6のLeonida記念ポスターの写真が拡散。Rockstarはポスターの存在を認めているが、ネット上の全体画像が本物かは未確認。"
 slug: "gta-6-map-leak-leonida-selfridges"
-alt_immagine: "PlayStationのゲーム紹介ページに掲載されたGTA 6の公式画像"
-crediti_immagine: "画像：Rockstar Games / Sony Interactive Entertainment、PlayStation公式ページ"
 ---
 
 発売6日前、**GTA 6の地図**とされる画像がネット上に出回った。11月12日、公式Collector's Boxに同梱される**Leonida**の印刷マップの写真がSNSで拡散し始めた。撮影場所はイギリスのSelfridgesの店舗だ。**Rockstar Games**はコメントしておらず、マップを公式に公開してもいないため、非常に信憑性が高いとはいえ、あくまでリークとして扱うべきだろう。Grand Theft Auto VIは11月19日にPS5とXbox Series X|Sで発売される。

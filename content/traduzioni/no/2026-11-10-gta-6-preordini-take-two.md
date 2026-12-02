@@ -3,8 +3,6 @@ titolo: "GTA 6-forhåndsbestillinger over forventning: Take-Two snakker om enest
 titolo_seo: "GTA 6 forhåndsbestillinger: dette sa Take-Two"
 sommario: "GTA 6-forhåndsbestillingene er over forventning: Take-Two kaller dem enestående og bekrefter ventede inntekter på 8 milliarder. GTA 5 når 235 mill. kopier."
 slug: "gta-6-forhandsbestillinger-take-two"
-alt_immagine: "Offisielt bilde av Grand Theft Auto VI fra Rockstar Games' nettsted"
-crediti_immagine: "Bilde: Rockstar Games, Grand Theft Auto VIs offisielle nettsted"
 ---
 
 Ni dager før lansering går **forhåndsbestillingene av GTA 6** bedre enn selv **Take-Two Interactive** hadde ventet. Det sa toppsjef **Strauss Zelnick** 9. november da han la frem kvartalstallene: bestillingene av **Grand Theft Auto VI** fortsetter å nå, med hans egne ord, «enestående nivåer». Spillet fra **Rockstar Games** kommer 19. november til **PS5** og **Xbox Series X|S**.

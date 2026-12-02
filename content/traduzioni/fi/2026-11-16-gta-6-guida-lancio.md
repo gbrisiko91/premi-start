@@ -3,8 +3,6 @@ titolo: "GTA 6: julkaisuopas – päivämäärä, kellonajat, esilataus ja tila 
 titolo_seo: "GTA 6: julkaisupäivä, kellonajat, esilataus ja tilantarve"
 sommario: "GTA 6 saapuu 19. marraskuuta 2026 PS5:lle ja Xbox Series X|S:lle. Opas kellonaikoihin, esilataukseen, kokoon ja fyysiseen kopioon Rockstarin lähteillä."
 slug: "gta-6-julkaisu-opas"
-alt_immagine: "Grand Theft Auto VI:n virallinen mainoskuva"
-crediti_immagine: "Kuva: Rockstar Games"
 ---
 
 **GTA 6 julkaistaan 19. marraskuuta 2026 PS5:lle ja Xbox Series X|S:lle.** Tässä tärkeimmät tiedot **Grand Theft Auto VI:n** julkaisusta: kellonajat Italiassa, esilataus, koko, fyysiset kopiot ja PC-versio. **Päivitetty: 16. marraskuuta 2026.**

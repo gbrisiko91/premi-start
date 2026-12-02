@@ -3,8 +3,6 @@ titolo: "Precarga de GTA 6 desde el 10 de noviembre: horarios en Italia y 212 GB
 titolo_seo: "GTA 6 precarga: fecha, horarios y tamaño de 212 GB"
 sommario: "La precarga de GTA 6 empieza el 10 de noviembre en PS5 y Xbox Series X|S, nueve días antes del lanzamiento. Horarios y espacio que necesitas."
 slug: "gta-6-precarga-tamano"
-alt_immagine: "Imagen oficial de Grand Theft Auto VI para el anuncio de la precarga en PS5 y Xbox"
-crediti_immagine: "Imagen: Rockstar Games, Rockstar Newswire oficial"
 ---
 
 La **precarga de GTA 6** comenzará el **10 de noviembre**, nueve días antes del lanzamiento del 19 de noviembre. Lo ha confirmado **Rockstar Games** en su Newswire: quienes hayan comprado la versión digital en **PS5** o **Xbox Series X|S** podrán descargar el juego por adelantado. El dato que más da que hablar es el tamaño: unos **212 GB**.

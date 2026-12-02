@@ -3,8 +3,6 @@ titolo: "GTA 6, copias físicas sin código: las quejas a tres días del lanzami
 titolo_seo: "GTA 6 copia física sin código: qué está pasando"
 sommario: "Algunas copias físicas de GTA 6 para PS5 y Xbox tendrían el código de descarga ya usado o ausente. Rockstar no ha comentado nada: esto es lo que se sabe."
 slug: "gta-6-copia-fisica-sin-codigo"
-alt_immagine: "Imagen oficial de Grand Theft Auto VI de la web de Rockstar Games"
-crediti_immagine: "Imagen: Rockstar Games, web oficial de Grand Theft Auto VI"
 ---
 
 Algunos compradores de la **copia física de GTA 6** afirman haber abierto la caja y no haber encontrado un código válido: en algunos casos la tira está vacía y, en otros, el código aparece como ya canjeado. Las quejas aparecieron en Reddit y en X en los días posteriores al 12 de noviembre, cuando las cajas llegaron a las tiendas, y las han recogido Kotaku y Notebookcheck. **Rockstar Games** todavía no ha hecho declaraciones. Por ahora no hemos encontrado casos registrados en Italia.

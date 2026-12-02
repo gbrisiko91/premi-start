@@ -3,8 +3,6 @@ titolo: "Трек-лист альбома GTA 6 утёк в сеть: Dua Lipa �
 titolo_seo: "Альбом GTA 6: утёкший трек-лист и что подтверждено"
 sommario: "На предполагаемом виниле GTA 6 — 34 трека с Dua Lipa, Lana Del Rey и Jennie. Rockstar подтвердила альбом, но не трек-лист: рассказываем, что известно."
 slug: "gta-6-album-tracklist-leak"
-alt_immagine: "Официальная обложка Grand Theft Auto VI The Album со страницы музыки на сайте Rockstar"
-crediti_immagine: "Изображение: Rockstar Games, официальный сайт GTA VI"
 ---
 
 За четыре дня до выхода **Grand Theft Auto VI** в сети распространяется предполагаемый трек-лист **GTA VI: The Album**. Снимки обратной стороны винилового издания, которые 14 ноября разошлись по аккаунтам, посвящённым GTA, и таким сайтам, как RockstarINTEL и Dexerto, перечисляют **34 песни** и таких исполнителей, как **Dua Lipa, Lana Del Rey и Jennie**. Это слух: **Rockstar Games не подтвердила ни полный список треков, ни все указанные имена**.

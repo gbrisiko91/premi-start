@@ -3,8 +3,6 @@ titolo: "GTA 6 Preload ab 10. November: Uhrzeiten und 212 GB freier Speicher nö
 titolo_seo: "GTA 6 Preload: Datum, Uhrzeiten und 212 GB Download"
 sommario: "Der Preload von GTA 6 startet am 10. November auf PS5 und Xbox Series X|S, neun Tage vor dem Release. Hier die Uhrzeiten und wie viel Speicher nötig ist."
 slug: "gta-6-preload-datum-uhrzeit-groesse"
-alt_immagine: "Offizielles Bild von Grand Theft Auto VI zur Ankündigung des Preloads auf PS5 und Xbox"
-crediti_immagine: "Bild: Rockstar Games, offizieller Rockstar Newswire"
 ---
 
 Der **Preload von GTA 6** beginnt am **10. November**, neun Tage vor dem Release am 19. November. Das hat **Rockstar Games** in seinem Newswire bestätigt: Wer die digitale Version für **PS5** oder **Xbox Series X|S** gekauft hat, kann das Spiel vorab herunterladen. Für die meisten Diskussionen sorgt die Größe: rund **212 GB**.

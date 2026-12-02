@@ -8,10 +8,6 @@ categoria: console
 tag: [gta-6, rockstar-games, ps5, xbox-series-x]
 viralita: 87
 bozza: false
-immagine: "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg"
-immagine_riserva: "https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_14_Mobile.17zv0lmevzbgs.jpg"
-alt_immagine: "Immagine ufficiale di Grand Theft Auto VI dal sito Rockstar, con Jason e Lucia"
-crediti_immagine: "Immagine: Rockstar Games, sito ufficiale di Grand Theft Auto VI"
 fonti:
   - titolo: "Rockstar Games – Grand Theft Auto VI, Launch Gallery ufficiale"
     url: "https://www.rockstargames.com/VI/launch-gallery"
@@ -60,5 +56,3 @@ GTA 6 esce il 19 novembre 2026 su PS5 e Xbox Series X|S. Il preload digitale par
 ### GTA 6 esce anche su PC?
 
 Per ora no. Rockstar non ha annunciato una data per la versione PC, attesa dopo quella console.
-
-<!-- NOTE PER LA REDAZIONE: il numero di screenshot varia tra le fonti (VGC "quasi 40", TweakTown/PC Gamer 39, altri 35-38): verificare contando le immagini sulla pagina ufficiale. Il dettaglio dell'aereo militare e dell'alligatore viene da tbreak, che riassume più testate: controllare guardando la galleria. Il trailer del giorno di lancio è un'aspettativa di VGC, non un annuncio di Rockstar. Non ho potuto aprire il post del Newswire (pagina non raggiungibile). Immagine: og:image della pagina ufficiale rockstargames.com/VI/launch-gallery; riserva: immagine di Jason e Lucia dalla stessa pagina. Non ho potuto verificare che si carichino (gli indirizzi contengono un codice che cambia se Rockstar aggiorna il sito): aprirli nel browser prima di pubblicare. Spunto: si può aggiungere una seconda immagine nel testo scegliendo uno screenshot dalla sezione media ufficiale. -->

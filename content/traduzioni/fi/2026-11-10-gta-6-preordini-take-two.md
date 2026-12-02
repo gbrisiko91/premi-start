@@ -3,8 +3,6 @@ titolo: "GTA 6:n ennakkotilaukset ylittävät odotukset: Take-Two puhuu ennennä
 titolo_seo: "GTA 6 ennakkotilaukset ennätyksellisiä: Take-Two kertoo"
 sommario: "GTA 6:n ennakkotilaukset ylittävät odotukset: Take-Two kutsuu niitä ennennäkemättömiksi ja pitää 8 miljardin ennusteen. GTA 5 on 235 miljoonassa."
 slug: "gta-6-ennakkotilaukset-take-two"
-alt_immagine: "Grand Theft Auto VI:n virallinen kuva Rockstar Gamesin sivustolta"
-crediti_immagine: "Kuva: Rockstar Games, Grand Theft Auto VI:n virallinen sivusto"
 ---
 
 Yhdeksän päivää ennen julkaisua **GTA 6:n ennakkotilaukset** sujuvat paremmin kuin edes **Take-Two Interactive** itse odotti. Näin kertoi toimitusjohtaja **Strauss Zelnick** 9. marraskuuta neljänneksen tuloksia esitellessään: **Grand Theft Auto VI:n** ennakkotilaukset yltävät hänen sanojensa mukaan yhä "ennennäkemättömille tasoille". **Rockstar Gamesin** peli julkaistaan 19. marraskuuta **PS5:lle** ja **Xbox Series X|S:lle**.

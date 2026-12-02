@@ -8,10 +8,6 @@ categoria: industria
 tag: [gta-6, take-two, rockstar-games, gta-5]
 viralita: 86
 bozza: false
-immagine: "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg"
-immagine_riserva: "https://www.rockstargames.com/VI/_next/static/media/heroBackground.17_mn1qm8~f_4.jpg"
-alt_immagine: "Immagine ufficiale di Grand Theft Auto VI dal sito di Rockstar Games"
-crediti_immagine: "Immagine: Rockstar Games, sito ufficiale di Grand Theft Auto VI"
 fonti:
   - titolo: "Take-Two Interactive – Risultati del secondo trimestre fiscale 2027 (comunicato ufficiale)"
     url: "https://www.sec.gov/Archives/edgar/data/0000946581/000162828026072175/ttwo2q27earningsrelease.htm"
@@ -67,5 +63,3 @@ GTA 6 esce il 19 novembre 2026 su PS5 e Xbox Series X|S. Il preload è disponibi
 ### GTA 6 esce su PC?
 
 Per ora no: Rockstar non ha annunciato né una data né una versione PC, e Take-Two non ha aggiunto dettagli.
-
-<!-- NOTE PER LA REDAZIONE: i dati finanziari (calo del 18%, 1,6 miliardi, perdita di 54 milioni, previsione 8-8,2 miliardi, trimestre 3,35-3,5 miliardi) vengono dal comunicato ufficiale Take-Two depositato alla SEC il 9 novembre. La frase "livelli senza precedenti" è nel comunicato. Il dato dei 235 milioni di GTA 5 è riportato da Push Square ("ha raggiunto") e VGTimes ("si avvicina"): nel testo ho scritto "circa". Le cifre sui preordini (7,7 milioni, ~750 milioni di dollari, quota PS5, prevalenza della Ultimate Edition) sono STIME di Sensor Tower riprese da VGTimes e GamesRadar+, non dati ufficiali: tenerle dichiarate come stime. Verificare il prezzo europeo della Ultimate Edition se si vuole citarlo in euro. Orario lotteria festival: 16:00 ET = 22:00 italiane (ora solare). Spunto: aggiornare il pezzo quando Take-Two o Rockstar diffonderanno i numeri di lancio. Immagine: og:image del sito ufficiale rockstargames.com/VI (già usata nelle bozze GTA del 6 e 8 novembre, valutare uno screenshot diverso dalla galleria ufficiale per non ripetere la copertina); riserva: sfondo della pagina ufficiale del festival, di cui non ho potuto vedere il contenuto: aprirla nel browser prima di pubblicare. -->

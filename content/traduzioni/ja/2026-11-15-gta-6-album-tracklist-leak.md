@@ -3,8 +3,6 @@ titolo: "GTA 6のアルバム収録曲リストがネットに流出か　Dua Li
 titolo_seo: "GTA 6 The Album収録曲リスト流出：確定している情報は"
 sommario: "GTA 6のアナログ盤とされる画像に、Dua Lipa、Lana Del Rey、Jennieらの34曲が記載。Rockstarはアルバムを発表済みだが、曲目は未確認だ。"
 slug: "gta-6-album-tracklist-leak"
-alt_immagine: "Rockstarの音楽ページに掲載された『Grand Theft Auto VI: The Album』の公式ジャケット"
-crediti_immagine: "画像：Rockstar Games、GTA VI公式サイト"
 ---
 
 **Grand Theft Auto VI**の発売を4日後に控え、**GTA VI: The Album**の収録曲リストとされるものがネット上で出回っている。アナログ盤の裏面を写した画像が、11月14日にGTA関連のアカウントやRockstarINTEL、Dexertoなどのサイトで拡散されたもので、**34曲**と**Dua Lipa、Lana Del Rey、Jennie**といったアーティストの名前が並んでいる。ただしこれはあくまで噂であり、**Rockstar Gamesは曲目の全容も、記載されたすべての名前も確認していない**。

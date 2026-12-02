@@ -3,8 +3,6 @@ titolo: "GTA 6のパッケージ版が初めて流出、箱には212GBではな�
 titolo_seo: "GTA 6 パッケージ版：箱の記載は必要容量230GB"
 sommario: "GTA 6のパッケージ版：ドイツの店舗に届いたPS5版の写真で、必要容量230GB、ダウンロードコード、ポスターが判明。現時点でわかっていることをまとめた。"
 slug: "gta-6-physical-copy-230-gb"
-alt_immagine: "Rockstar公式サイトに掲載されたJasonとLuciaが写るGrand Theft Auto VIの公式画像"
-crediti_immagine: "画像：Rockstar Games、Grand Theft Auto VI公式サイト"
 ---
 
 発売まで残り11日となったところで、**GTA 6のパッケージ版**が初めてネット上に現れた。小売チェーンで働いているとされるドイツのユーザーが11月7日にRedditに投稿した写真には、**Grand Theft Auto VI**の**PS5**版パッケージが写っている。議論を呼んだのは裏面の記載で、必要な空き容量は**230GB**と、これまで**Rockstar Games**が示していた212GBより18GB多い。

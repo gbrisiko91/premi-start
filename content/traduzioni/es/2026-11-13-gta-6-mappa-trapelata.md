@@ -3,8 +3,6 @@ titolo: "GTA 6: el mapa de Leonida se filtra desde Selfridges a una semana del l
 titolo_seo: "Mapa de GTA 6 filtrado: los lugares de Leonida"
 sommario: "Circulan fotos del póster de Leonida incluido en la caja coleccionista de GTA 6. Rockstar confirma el póster, pero no valida el mapa completo filtrado."
 slug: "gta-6-mapa-filtrado-leonida"
-alt_immagine: "Imagen oficial de GTA 6 de la página de PlayStation dedicada al juego"
-crediti_immagine: "Imagen: Rockstar Games / Sony Interactive Entertainment, página oficial de PlayStation"
 ---
 
 A seis días del lanzamiento, el **mapa de GTA 6** ha acabado en internet. El 12 de noviembre empezaron a circular por redes sociales fotos del mapa impreso de **Leonida** incluido en la Collector's Box oficial, tomadas en una tienda Selfridges del Reino Unido. **Rockstar Games** no ha hecho comentarios ni ha mostrado el mapa oficialmente, así que hay que tomarlo como una filtración, aunque muy creíble. Grand Theft Auto VI sale el 19 de noviembre en PS5 y Xbox Series X|S.

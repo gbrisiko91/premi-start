@@ -3,8 +3,6 @@ titolo: "GTA 6 pre-orders beat expectations: Take-Two talks of unprecedented lev
 titolo_seo: "GTA 6 pre-orders record: what Take-Two said"
 sommario: "GTA 6 pre-orders are above expectations: Take-Two calls them unprecedented and confirms $8 billion in forecast bookings. GTA 5 soars to 235 million copies."
 slug: "gta-6-pre-orders-take-two-unprecedented"
-alt_immagine: "Official Grand Theft Auto VI image from the Rockstar Games website"
-crediti_immagine: "Image: Rockstar Games, official Grand Theft Auto VI website"
 ---
 
 Nine days before release, **GTA 6 pre-orders** are going better than even **Take-Two Interactive** expected. CEO **Strauss Zelnick** said so on 9 November while presenting the quarterly results: reservations for **Grand Theft Auto VI** continue to reach, in his words, "unprecedented levels". The **Rockstar Games** title arrives on 19 November on **PS5** and **Xbox Series X|S**.

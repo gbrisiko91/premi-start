@@ -3,8 +3,6 @@ titolo: "GTA 6のプリロードは11月10日から：イタリアでの開始�
 titolo_seo: "GTA 6 プリロード：開始日、イタリアでの時刻、容量212 GB"
 sommario: "GTA 6のプリロードは発売9日前の11月10日にPS5とXbox Series X|Sで開始。イタリアでの開始時刻と必要な空き容量をまとめました。"
 slug: "gta-6-preload-date-file-size"
-alt_immagine: "PS5とXboxでのプリロード告知用のGrand Theft Auto VI公式画像"
-crediti_immagine: "画像：Rockstar Games、公式Rockstar Newswireより"
 ---
 
 **GTA 6のプリロード**は、11月19日の発売の9日前にあたる**11月10日**に始まります。**Rockstar Games**がNewswireで発表したもので、**PS5**または**Xbox Series X|S**でダウンロード版を購入した人は、事前にゲームをダウンロードできます。最も話題になっているのはその容量で、約**212 GB**です。

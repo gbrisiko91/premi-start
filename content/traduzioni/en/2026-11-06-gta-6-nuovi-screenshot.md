@@ -3,8 +3,6 @@ titolo: "GTA 6, nearly 40 new official screenshots: what the Launch Gallery show
 titolo_seo: "GTA 6 screenshots: what the Launch Gallery shows"
 sommario: "New GTA 6 screenshots: Rockstar releases the Launch Gallery with nearly 40 official images of Jason, Lucia and Leonida, two weeks before the game launches."
 slug: "gta-6-new-screenshots-launch-gallery"
-alt_immagine: "Official Grand Theft Auto VI image from the Rockstar website, featuring Jason and Lucia"
-crediti_immagine: "Image: Rockstar Games, official Grand Theft Auto VI website"
 ---
 
 **Rockstar Games** has released a new collection of **GTA 6 screenshots**: it is called the **Launch Gallery** and has been live since 5 November on the official **Grand Theft Auto VI** website. There are nearly 40 images (outlets' counts range from 35 to 39), showing **Jason**, **Lucia**, several supporting characters and many corners of the state of **Leonida**. The game launches in two weeks, on 19 November, on **PS5** and **Xbox Series X|S**.

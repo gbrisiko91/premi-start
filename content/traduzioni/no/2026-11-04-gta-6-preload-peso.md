@@ -3,8 +3,6 @@ titolo: "GTA 6 kan forhåndslastes fra 10. november: tidspunkter i Italia og 212
 titolo_seo: "GTA 6 forhåndsnedlasting: dato, tidspunkter og 212 GB"
 sommario: "Forhåndsnedlastingen av GTA 6 starter 10. november på PS5 og Xbox Series X|S, ni dager før lansering. Her er tidspunktene i Italia og plassen du trenger."
 slug: "gta-6-forhandsnedlasting-filstorrelse"
-alt_immagine: "Offisielt bilde av Grand Theft Auto VI for kunngjøringen av forhåndsnedlastingen på PS5 og Xbox"
-crediti_immagine: "Bilde: Rockstar Games, offisielle Rockstar Newswire"
 ---
 
 **Forhåndsnedlastingen av GTA 6** starter **10. november**, ni dager før lanseringen 19. november. Det bekreftet **Rockstar Games** på sin Newswire: de som har kjøpt den digitale versjonen på **PS5** eller **Xbox Series X|S**, kan laste ned spillet på forhånd. Tallet som skaper mest debatt, er størrelsen: rundt **212 GB**.

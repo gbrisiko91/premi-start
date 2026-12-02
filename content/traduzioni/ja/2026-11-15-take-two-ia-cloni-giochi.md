@@ -3,8 +3,6 @@ titolo: "Take-TwoとAIによるゲームのクローン：ZelnickがAnthropicと
 titolo_seo: "Take-TwoとAIゲームクローン：ZelnickがAnthropicとOpenAIに言及"
 sommario: "Take-Two CEOのStrauss Zelnickが、AIで作られたゲームのクローンと知的財産権について発言。AnthropicとOpenAIに関するコメントをまとめた。"
 slug: "take-two-ai-game-clones-zelnick"
-alt_immagine: "Take-Twoの看板タイトル『Grand Theft Auto VI』の公式ポスター"
-crediti_immagine: "画像：Rockstar Games、GTA VI公式サイト"
 ---
 
 **Take-Two Interactive**のCEO、**Strauss Zelnick**が、IGNのインタビューで人工知能を使って作られたゲームのクローンについて語った。この発言は11月14日にGamesRadar+でも取り上げられている。Anthropicの対策やOpenAIが取りうる取り組みについての質問に答える形で、どの企業も自社と他社の知的財産を守るべきだと主張した。ただし、両社が特定のゲームをコピーしたと非難したわけではない。

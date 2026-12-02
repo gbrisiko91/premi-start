@@ -3,8 +3,6 @@ titolo: "Take-Two y los clones hechos con IA: lo que dijo Zelnick sobre Anthropi
 titolo_seo: "Take-Two y clones con IA: Zelnick sobre Anthropic y OpenAI"
 sommario: "Strauss Zelnick, CEO de Take-Two, habla de los clones de videojuegos hechos con IA y de los derechos de autor: sus declaraciones sobre Anthropic y OpenAI."
 slug: "take-two-clones-ia-zelnick-anthropic-openai"
-alt_immagine: "Póster oficial de Grand Theft Auto VI, el juego estrella de Take-Two"
-crediti_immagine: "Imagen: Rockstar Games, web oficial de GTA VI"
 ---
 
 **Strauss Zelnick**, CEO de **Take-Two Interactive**, habló de los clones de videojuegos creados con inteligencia artificial en una entrevista con IGN, recogida por GamesRadar+ el 14 de noviembre. Al responder a una pregunta sobre las medidas de Anthropic y sobre posibles iniciativas de OpenAI, defendió que toda empresa debería proteger tanto su propiedad intelectual como la ajena. No acusó a ninguna de las dos compañías de haber copiado un juego concreto.

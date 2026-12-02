@@ -3,8 +3,6 @@ titolo: "GTA 6 launch guide: date, times, preload and storage space on PS5 and X
 titolo_seo: "GTA 6: release date, launch times, preload and file size"
 sommario: "GTA 6 arrives on 19 November 2026 on PS5 and Xbox Series X|S. Guide to Italian times, preload, file size and physical copies, with Rockstar sources."
 slug: "gta-6-launch-guide-release-date-times"
-alt_immagine: "Official promotional image for Grand Theft Auto VI"
-crediti_immagine: "Image: Rockstar Games"
 ---
 
 **GTA 6 comes out on 19 November 2026 on PS5 and Xbox Series X|S.** Here is the key information about the launch of **Grand Theft Auto VI**: Italian times, pre-loading, file size, physical copies and the PC version. **Updated: 16 November 2026.**

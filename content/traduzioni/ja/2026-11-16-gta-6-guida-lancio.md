@@ -3,8 +3,6 @@ titolo: "GTA 6発売ガイド：発売日、時間、プリロード、PS5とXbo
 titolo_seo: "GTA 6 発売日・イタリアでの時間・プリロード・必要容量"
 sommario: "GTA 6は2026年11月19日にPS5とXbox Series X|Sで発売。イタリアでの解禁時間、プリロード、容量、パッケージ版をRockstarの情報をもとに解説。"
 slug: "gta-6-launch-guide-release-time-preload"
-alt_immagine: "Grand Theft Auto VIの公式プロモーション画像"
-crediti_immagine: "画像：Rockstar Games"
 ---
 
 **GTA 6は2026年11月19日にPS5とXbox Series X|Sで発売される。** ここでは**Grand Theft Auto VI**の発売に関する主な情報、つまりイタリアでの時間、プリロード、容量、パッケージ版、PC版についてまとめた。**更新：2026年11月16日**
