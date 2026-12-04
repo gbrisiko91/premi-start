@@ -3,6 +3,8 @@ titolo: "Exoprimal cierra: Capcom apagará los servidores del shooter de dinosau
 titolo_seo: "Exoprimal cierra: servidores apagados en septiembre de 2027"
 sommario: "Capcom cierra Exoprimal: el shooter de dinosaurios saldrá de las tiendas el 31 de marzo de 2027 y sus servidores se apagarán el 30 de septiembre de 2027."
 slug: "exoprimal-cierre-servidores"
+alt_immagine: "Imagen promocional oficial de Exoprimal"
+crediti_immagine: "Imagen: Capcom vía Steam"
 ---
 
 **Capcom** anunció el 25 de noviembre el cierre de **Exoprimal**, el shooter por equipos con dinosaurios lanzado en julio de 2023. El juego desaparecerá de las tiendas digitales el 31 de marzo de 2027 y dejará de funcionar el 30 de septiembre de 2027, cuando se apaguen los servidores.

@@ -3,6 +3,8 @@ titolo: "Exoprimal legges ned: Capcom stenger serverne til dinosaurskytespillet 
 titolo_seo: "Exoprimal legges ned: serverne stenges i september 2027"
 sommario: "Capcom legger ned Exoprimal: lagskytespillet med dinosaurer fjernes fra de digitale butikkene 31. mars 2027, og serverne stenges 30. september 2027."
 slug: "exoprimal-servere-stenges"
+alt_immagine: "Offisielt reklamebilde for Exoprimal"
+crediti_immagine: "Bilde: Capcom via Steam"
 ---
 
 **Capcom** kunngjorde 25. november at **Exoprimal**, lagskytespillet med dinosaurer som kom ut i juli 2023, legges ned. Spillet forsvinner fra de digitale butikkene 31. mars 2027 og slutter å fungere 30. september 2027, når serverne slås av.

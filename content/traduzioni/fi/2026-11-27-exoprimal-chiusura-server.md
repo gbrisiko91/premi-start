@@ -3,6 +3,8 @@ titolo: "Exoprimal suljetaan: Capcom sammuttaa dinosaurusräiskinnän palvelimet
 titolo_seo: "Exoprimal suljetaan: palvelimet kiinni syyskuussa 2027"
 sommario: "Capcom sulkee Exoprimalin: dinosaurusräiskintä poistuu digitaalisista kaupoista 31. maaliskuuta 2027, ja palvelimet sammutetaan 30. syyskuuta 2027."
 slug: "exoprimal-palvelimet-suljetaan"
+alt_immagine: "Exoprimal: virallinen mainoskuva"
+crediti_immagine: "Kuva: Capcom Steamin kautta"
 ---
 
 **Capcom** ilmoitti 25. marraskuuta sulkevansa **Exoprimalin**, heinäkuussa 2023 julkaistun dinosauruksia vilisevän joukkueräiskinnän. Peli katoaa digitaalisista kaupoista 31. maaliskuuta 2027 ja lakkaa toimimasta 30. syyskuuta 2027, kun palvelimet sammutetaan.

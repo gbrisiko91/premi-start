@@ -3,6 +3,8 @@ titolo: "GTA 6、PS5で3900万人がプレイ　Sony「PlayStation史上最大�
 titolo_seo: "GTA 6 PS5 発売4日で3900万人がプレイ"
 sommario: "GTA 6のPS5でのユニークプレイヤーが11月19日から22日に3900万人を突破。プレイ時間は6億8300万時間で、SonyはPlayStation史上最大のローンチとした。"
 slug: "gta-6-ps5-39-million-players"
+alt_immagine: "Grand Theft Auto VIの公式ポスター"
+crediti_immagine: "画像：Rockstar Games、GTA VI公式サイト"
 ---
 
 **GTA 6**は、**PlayStation 5**で発売から最初の4日間に3900万人を超えるユニークプレイヤーを記録した。**Sony Interactive Entertainment**が、イタリア時間の11月23日から24日にかけての深夜に公開した[PlayStation Blog](https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/)の記事で発表した。Sonyによれば、30年、5世代にわたるPlayStationの歴史で最大のローンチだという。

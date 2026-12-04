@@ -3,6 +3,8 @@ titolo: "Yooka-Laylee and the Impossible Lair Definitive Edition ohittaa Xboxin:
 titolo_seo: "Yooka-Laylee Impossible Lair Definitive Edition ilman Xboxia"
 sommario: "Yooka-Laylee Impossible Lair Definitive Edition tulee 15. joulukuuta PS5:lle, Switch 2:lle ja PC:lle, ei Xboxille: Playtonicille se on liian kallista."
 slug: "yooka-laylee-impossible-lair-definitive-edition-xbox"
+alt_immagine: "Yooka-Laylee and the Impossible Lair: Definitive Editionin pohjana olevan pelin mainoskuva"
+crediti_immagine: "Kuva: Playtonic Games Steamin kautta"
 ---
 
 **Yooka-Laylee and the Impossible Lair: Definitive Edition** julkaistaan 15. joulukuuta PS5:lle, Nintendo Switch 2:lle ja PC:lle (Steam), mutta ei Xboxille. Pure Xboxin perjantaina 27. marraskuuta uutisoimassa X-viestissä **Playtonic Games** kertoi syyn: pelin siirtäminen muille alustoille on brittistudiolle tällä hetkellä liian kallista.

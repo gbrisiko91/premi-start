@@ -3,6 +3,8 @@ titolo: "GTA 6 auf PS5: Unsere ersten Eindrücke – beeindruckend, aber anstren
 titolo_seo: "GTA 6 PS5: Erste Eindrücke und vorläufige Wertung"
 sommario: "GTA 6 auf PS5 fast bis zum Ende des ersten Kapitels gespielt: großartige Grafik, bessere Fahr- und Schussmechanik als GTA V, aber eine ermüdende Karte. Vorläufig 8,5/10."
 slug: "gta-6-ps5-erste-eindruecke"
+alt_immagine: "Offizielles Poster von Grand Theft Auto VI"
+crediti_immagine: "Bild: Rockstar Games, offizielle Website von GTA VI"
 ---
 
 Diesmal fassen wir keine Pressemitteilungen zusammen: Wir haben **GTA 6 selbst auf unserer PS5 gespielt** und die Spielsitzungen aufgezeichnet. Wie viele Stunden es genau waren, können wir nicht sagen. Wir sind fast am Ende des ersten Kapitels. Für einen ersten Eindruck reicht das, für ein endgültiges Urteil nicht. Deshalb ist die Wertung vorläufig.
