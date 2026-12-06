@@ -1,1 +1,33 @@
-[]
+[
+  {
+    "id": "blue-dice-studios-print-a-robot",
+    "titolare": "Blue Dice Studios",
+    "evidenza": "Consenso scritto alla copertura editoriale nel comunicato di annuncio di Daniel Rieger e consegna diretta del press kit, 5 dicembre 2026. Evidenza conservata nel dossier editoriale privato SC-PAR-01.",
+    "data": "2026-12-05",
+    "scadenza": null,
+    "stato": "attiva",
+    "ambiti": [
+      "sito",
+      "anteprime"
+    ],
+    "lingue": [
+      "it",
+      "en",
+      "de",
+      "es",
+      "no",
+      "sv",
+      "fi",
+      "ja",
+      "ru"
+    ],
+    "asset": [
+      "https://soffiacartuccia.it/img/articoli/print-a-robot/cover.webp",
+      "https://soffiacartuccia.it/img/articoli/print-a-robot/slicer.webp",
+      "https://soffiacartuccia.it/img/articoli/print-a-robot/crafting.webp",
+      "https://soffiacartuccia.it/img/articoli/print-a-robot/workshop.webp",
+      "https://soffiacartuccia.it/img/articoli/print-a-robot/printing.webp",
+      "https://soffiacartuccia.it/img/articoli/print-a-robot/blueprints.webp"
+    ]
+  }
+]
