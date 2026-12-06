@@ -4,6 +4,8 @@ titolo_seo: "GBald: första intryck av indieskjutaren"
 sommario: "Vi testade GBald på PC: tillfredsställande strider, medryckande musik, fiender som fastnar i trappor och risk för upprepning."
 parola_chiave: "gbald första intryck"
 slug: gbald-prime-impressioni
+alt_immagine: "Officiell key art för GBald med logotyp, den beväpnade huvudpersonen och villan"
+crediti_immagine: "Bild: Terrabyte Games, officiellt presskit (redaktionell användning godkänd)"
 ---
 
 Vissa spel behöver ingen komplicerad berättelse för att underhålla. En osannolik huvudperson, en absurd situation och massor av action räcker.
@@ -12,11 +14,26 @@ Vissa spel behöver ingen komplicerad berättelse för att underhålla. En osann
 
 Vi provade spelet på PC med ett exemplar som utgivaren tillhandahöll kostnadsfritt. Här är våra första intryck.
 
+Nedan hittar du vår gameplayvideo från GBald.
+
+<div class="video-yt" data-id="QbG8-AnQ5YM" data-titolo="GBald, gameplay på PC | Soffia Cartuccia">
+  <a href="https://www.youtube.com/watch?v=QbG8-AnQ5YM" target="_blank" rel="noopener">
+    <img src="https://i.ytimg.com/vi/QbG8-AnQ5YM/hqdefault.jpg" alt="Gameplay från GBald på PC, inspelat av Soffia Cartuccia" width="480" height="360" loading="lazy">
+    <span class="video-yt__play" aria-hidden="true"></span>
+  </a>
+</div>
+
 ## Ett oväntat positivt välkomnande
 
 En av de första trevliga överraskningarna var italienska i menyerna och inledningstexterna. Vissa översättningar kan förbättras, men vi uppskattade språkstödet, särskilt i en oberoende produktion. Steam listar bara engelska och ryska; vi har inte undersökt hur omfattande den italienska lokaliseringen är.
 
+![Inledande varning i GBald med språkmenyn inställd på italienska](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "Den inledande varningen, med italienska valt. Skärmbild: Soffia Cartuccia från GBald (Terrabyte Games)")
+
 Även huvudmenyn och inställningarna övertygade: enkla, intuitiva och effektiva. Det finns tre svårighetsgrader, en garderob och en topplista. Ett menyval för moddar är markerat som en kommande funktion.
+
+![Huvudmenyn i GBald på italienska, med alternativen Spela, Topplista och Garderob](/img/articoli/gbald/gbald-menu-principale.webp "Huvudmenyn på italienska: alternativet Mods är markerat som kommande. Skärmbild: Soffia Cartuccia från GBald (Terrabyte Games)")
+
+![Val av svårighetsgrad i GBald med nivåerna Lätt, Normal och Svår](/img/articoli/gbald/gbald-selezione-difficolta.webp "De tre svårighetsgraderna (italienskt gränssnitt). Skärmbild: Soffia Cartuccia från GBald (Terrabyte Games)")
 
 ## Det är riktigt roligt att skjuta
 
@@ -24,11 +41,15 @@ Striderna var en av höjdpunkterna i vårt test. Kontrollerna är följsamma och
 
 GBald satsar på omedelbar action och underhåller till en början just genom sin enkla formel. Grafiken är också trevlig. Vi märkte inga allmänna prestandaproblem under spelsessionen.
 
+![Huvudpersonen i GBald slåss mot villans personal under den sjätte vågen](/img/articoli/gbald/gbald-combattimento-ondata.webp "En strid i den sjätte vågen. Bild: Terrabyte Games, officiellt presskit (redaktionell användning godkänd)")
+
 ## Ett soundtrack som vann oss över
 
 Musiken var ett av inslagen vi uppskattade mest. Ljud som påminner om rap och trap ackompanjerar striderna och bidrar till spelets överdrivna uttryck.
 
 Enligt utgivaren och Steam-sidan går det att spela in ett musikspår mellan vågorna genom ett rytmbaserat minispel. En intressant idé vars integration i spelet förtjänar ytterligare testning.
+
+![Rytmminispelet i studion i GBald, med spåren Drums, Bass och Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Rytmminispelet i studion. Bild: Terrabyte Games, officiellt presskit (redaktionell användning godkänd)")
 
 ## När fienderna slutar slåss
 
@@ -43,6 +64,8 @@ I ett vågbaserat spel är fiendernas beteende avgörande för spänning, tempo 
 På sammanlagt ungefär trettio minuter, inklusive menyer och inställningar, nådde vi den åttonde vågen. Striderna var roliga till en början, men efter hand började vi uppleva en viss upprepning.
 
 Vapenuppgraderingar och sidoaktiviteter kan ge variation, men testets längd räcker inte för ett slutgiltigt omdöme om progressionen.
+
+![Vapenverkstaden i GBald med uppgraderingar av gevärets skada och magasin](/img/articoli/gbald/gbald-officina-armi.webp "Verkstaden för vapenuppgraderingar. Bild: Terrabyte Games, officiellt presskit (redaktionell användning godkänd)")
 
 ## Användningen av artificiell intelligens
 

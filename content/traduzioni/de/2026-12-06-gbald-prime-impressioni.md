@@ -4,6 +4,8 @@ titolo_seo: "GBald: Erste Eindrücke vom Indie-Shooter"
 sommario: "Wir haben GBald auf dem PC gespielt: befriedigende Kämpfe, mitreißende Musik, auf Treppen feststeckende Gegner und drohende Wiederholungen."
 parola_chiave: "gbald erste eindrücke"
 slug: gbald-prime-impressioni
+alt_immagine: "Offizielles Key Art von GBald mit Logo, bewaffnetem Protagonisten und der Villa"
+crediti_immagine: "Bild: Terrabyte Games, offizielles Pressekit (redaktionelle Nutzung genehmigt)"
 ---
 
 Manche Spiele brauchen keine ausgefeilte Geschichte, um zu unterhalten. Eine ungewöhnliche Hauptfigur, eine absurde Situation und jede Menge Action genügen.
@@ -12,11 +14,26 @@ Manche Spiele brauchen keine ausgefeilte Geschichte, um zu unterhalten. Eine ung
 
 Wir haben das Spiel auf dem PC mit einem kostenlos vom Publisher bereitgestellten Exemplar ausprobiert. Hier sind unsere ersten Eindrücke.
 
+Unten findet ihr unser Gameplay-Video zu GBald.
+
+<div class="video-yt" data-id="QbG8-AnQ5YM" data-titolo="GBald, Gameplay auf dem PC | Soffia Cartuccia">
+  <a href="https://www.youtube.com/watch?v=QbG8-AnQ5YM" target="_blank" rel="noopener">
+    <img src="https://i.ytimg.com/vi/QbG8-AnQ5YM/hqdefault.jpg" alt="GBald-Gameplay auf dem PC, aufgenommen von Soffia Cartuccia" width="480" height="360" loading="lazy">
+    <span class="video-yt__play" aria-hidden="true"></span>
+  </a>
+</div>
+
 ## Ein überraschend positiver Empfang
 
 Eine der ersten angenehmen Überraschungen war die italienische Sprache in den Menüs und Einleitungstexten. Manche Übersetzungen sind verbesserungswürdig, doch gerade bei einer unabhängigen Produktion haben wir das Angebot geschätzt. Auf Steam werden nur Englisch und Russisch aufgeführt; den vollständigen Umfang der italienischen Lokalisierung haben wir nicht überprüft.
 
+![Einleitender Hinweis von GBald mit auf Italienisch eingestelltem Sprachmenü](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "Der einleitende Hinweis mit ausgewählter italienischer Sprache. Screenshot: Soffia Cartuccia aus GBald (Terrabyte Games)")
+
 Auch Hauptmenü und Einstellungen überzeugten uns. Sie sind einfach, intuitiv und zweckmäßig. Es gibt drei Schwierigkeitsgrade, eine Garderobe und eine Ranglistenrubrik. Ein Menüpunkt für Mods ist als künftige Funktion gekennzeichnet.
+
+![Hauptmenü von GBald auf Italienisch mit den Punkten Spielen, Rangliste und Garderobe](/img/articoli/gbald/gbald-menu-principale.webp "Das Hauptmenü auf Italienisch: Der Punkt Mods ist als demnächst verfügbar markiert. Screenshot: Soffia Cartuccia aus GBald (Terrabyte Games)")
+
+![Auswahl des Schwierigkeitsgrads in GBald mit den Stufen Leicht, Normal und Schwer](/img/articoli/gbald/gbald-selezione-difficolta.webp "Die drei Schwierigkeitsgrade (italienische Oberfläche). Screenshot: Soffia Cartuccia aus GBald (Terrabyte Games)")
 
 ## Schießen macht richtig Spaß
 
@@ -24,11 +41,15 @@ Die Kämpfe gehörten zu den Höhepunkten unseres Tests. Die Steuerung ist flüs
 
 GBald setzt auf unmittelbare Action und unterhält zunächst gerade durch seine einfache Formel. Auch die Grafik ist ansprechend. Allgemeine Leistungseinbrüche sind uns während der Sitzung nicht aufgefallen.
 
+![Der Protagonist von GBald kämpft in der sechsten Welle gegen das Personal der Villa](/img/articoli/gbald/gbald-combattimento-ondata.webp "Ein Kampf in der sechsten Welle. Bild: Terrabyte Games, offizielles Pressekit (redaktionelle Nutzung genehmigt)")
+
 ## Ein Soundtrack, der uns begeistert
 
 Die Musik gehörte zu unseren liebsten Elementen. An Rap und Trap erinnernde Klänge begleiten die Kämpfe und prägen den überdrehten Charakter des Spiels.
 
 Laut Publisher und Steam-Seite lässt sich zwischen den Wellen über ein Rhythmus-Minispiel ein eigener Track aufnehmen. Eine interessante Idee, deren Einbindung ins Spiel weitere Tests verdient.
+
+![Rhythmus-Minispiel von GBald im Studio mit den Spuren Drums, Bass und Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Das Rhythmus-Minispiel im Studio. Bild: Terrabyte Games, offizielles Pressekit (redaktionelle Nutzung genehmigt)")
 
 ## Wenn die Gegner nicht mehr kämpfen
 
@@ -43,6 +64,8 @@ Bei einem wellenbasierten Spiel ist das Gegnerverhalten entscheidend für Spannu
 In insgesamt etwa dreißig Minuten einschließlich Menüs und Einstellungen erreichten wir die achte Welle. Anfangs machte das Kämpfen Spaß, doch mit der Zeit empfanden wir den Ablauf als zunehmend repetitiv.
 
 Waffenverbesserungen und Nebenaktivitäten könnten für Abwechslung sorgen. Die kurze Testdauer erlaubt uns aber kein endgültiges Urteil über die gesamte Progression.
+
+![Waffenwerkstatt von GBald mit Upgrades für Schaden und Magazin des Gewehrs](/img/articoli/gbald/gbald-officina-armi.webp "Die Werkstatt zum Aufrüsten der Waffen. Bild: Terrabyte Games, offizielles Pressekit (redaktionelle Nutzung genehmigt)")
 
 ## Der Einsatz künstlicher Intelligenz
 

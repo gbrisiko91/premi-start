@@ -4,6 +4,8 @@ titolo_seo: "GBald：インディーシューターのファーストインプ�
 sommario: "PC版GBaldをプレイ。爽快な戦闘、魅力的な音楽、階段で動けなくなる敵、そして単調さの懸念について。"
 parola_chiave: "gbald ファーストインプレッション"
 slug: gbald-prime-impressioni
+alt_immagine: "ロゴ、銃を持つ主人公、屋敷が描かれたGBaldの公式キービジュアル"
+crediti_immagine: "画像：Terrabyte Games 公式プレスキット（編集目的での使用許可済み）"
 ---
 
 複雑な物語がなくても楽しめるゲームはある。意外な主人公とばかげた状況、そしてたっぷりのアクションがあれば十分だ。
@@ -12,11 +14,26 @@ slug: gbald-prime-impressioni
 
 パブリッシャーから無償提供されたコピーを使い、PCで本作をプレイした。以下はそのファーストインプレッションだ。
 
+以下は、私たちが収録したGBaldのゲームプレイ動画です。
+
+<div class="video-yt" data-id="QbG8-AnQ5YM" data-titolo="GBald PCゲームプレイ | Soffia Cartuccia">
+  <a href="https://www.youtube.com/watch?v=QbG8-AnQ5YM" target="_blank" rel="noopener">
+    <img src="https://i.ytimg.com/vi/QbG8-AnQ5YM/hqdefault.jpg" alt="Soffia CartucciaがPCで収録したGBaldのゲームプレイ" width="480" height="360" loading="lazy">
+    <span class="video-yt__play" aria-hidden="true"></span>
+  </a>
+</div>
+
 ## 予想外に好印象だった第一歩
 
 まず嬉しかったのは、メニューと冒頭のテキストにイタリア語が用意されていたことだ。一部の翻訳には改善の余地があるものの、インディー作品での対応はありがたい。Steamの対応言語欄には英語とロシア語のみが記載されており、イタリア語対応の全範囲は確認していない。
 
+![言語メニューがイタリア語に設定されたGBaldの冒頭の注意書き](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "冒頭の注意書き（イタリア語を選択）。スクリーンショット：Soffia Cartuccia（GBald／Terrabyte Games）")
+
 メインメニューと設定もシンプルで直感的、使いやすい。難易度は3段階で、衣装を選ぶ項目とランキング欄がある。MODの項目もあるが、今後の機能として表示されている。
+
+![プレイ、ランキング、衣装部屋などの項目が並ぶGBaldのイタリア語メインメニュー](/img/articoli/gbald/gbald-menu-principale.webp "イタリア語のメインメニュー。Modsの項目は近日公開と表示されている。スクリーンショット：Soffia Cartuccia（GBald／Terrabyte Games）")
+
+![イージー、ノーマル、ハードの3段階が並ぶGBaldの難易度選択画面](/img/articoli/gbald/gbald-selezione-difficolta.webp "3段階の難易度（イタリア語表示）。スクリーンショット：Soffia Cartuccia（GBald／Terrabyte Games）")
 
 ## 撃つこと自体が楽しい
 
@@ -24,11 +41,15 @@ slug: gbald-prime-impressioni
 
 GBaldはすぐにアクションを楽しめる作りで、序盤はそのシンプルさが魅力となっている。グラフィックも好印象で、試遊中に全体的な動作の遅延は見られなかった。
 
+![第6ウェーブで屋敷の使用人たちと戦うGBaldの主人公](/img/articoli/gbald/gbald-combattimento-ondata.webp "第6ウェーブの戦闘。画像：Terrabyte Games 公式プレスキット（編集目的での使用許可済み）")
+
 ## 心をつかんだサウンドトラック
 
 音楽は特に気に入った要素の一つだ。ラップやトラップに近いサウンドが戦闘を彩り、作品の突飛な個性を際立たせる。
 
 パブリッシャーとSteamの説明によれば、ウェーブの合間にはリズムミニゲームで楽曲を録音できるという。面白い発想であり、ゲーム全体にどう組み込まれているかは、さらに試す価値がある。
+
+![Drums、Bass、Leadのトラックが並ぶGBaldのスタジオのリズムミニゲーム](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "スタジオのリズムミニゲーム。画像：Terrabyte Games 公式プレスキット（編集目的での使用許可済み）")
 
 ## 敵が戦わなくなったとき
 
@@ -43,6 +64,8 @@ GBaldはすぐにアクションを楽しめる作りで、序盤はそのシン
 メニューや設定の確認も含めて約30分で、第8ウェーブに到達した。最初は戦闘を楽しめたが、時間が経つにつれて繰り返しが気になり始めた。
 
 武器の強化やサブアクティビティが変化を生む可能性はある。ただし、今回の試遊時間では進行全体について最終的な評価はできない。
+
+![ライフルの威力とマガジン容量を強化するGBaldの武器工房](/img/articoli/gbald/gbald-officina-armi.webp "武器を強化する工房。画像：Terrabyte Games 公式プレスキット（編集目的での使用許可済み）")
 
 ## 人工知能の利用
 

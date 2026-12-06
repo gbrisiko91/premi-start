@@ -7,6 +7,9 @@ data: 2026-12-06
 categoria: pc
 tag: [gbald, indie, steam, sparatutto, prime-impressioni]
 bozza: false
+immagine: "/img/articoli/gbald/gbald-copertina.webp"
+alt_immagine: "Key art ufficiale di GBald con il logo, il protagonista armato e la villa"
+crediti_immagine: "Immagine: Terrabyte Games, press kit ufficiale (uso editoriale autorizzato)"
 verifica:
   stato: verificata
   natura: recensione
@@ -25,13 +28,28 @@ Ci sono videogiochi che non hanno bisogno di raccontare storie particolarmente e
 
 Abbiamo provato il gioco su PC grazie a una copia fornita gratuitamente dal publisher. Queste sono le nostre prime impressioni.
 
+Qui sotto trovate il nostro video di gameplay di GBald.
+
+<div class="video-yt" data-id="QbG8-AnQ5YM" data-titolo="GBald, gameplay su PC | Soffia Cartuccia">
+  <a href="https://www.youtube.com/watch?v=QbG8-AnQ5YM" target="_blank" rel="noopener">
+    <img src="https://i.ytimg.com/vi/QbG8-AnQ5YM/hqdefault.jpg" alt="Gameplay di GBald su PC registrato da Soffia Cartuccia" width="480" height="360" loading="lazy">
+    <span class="video-yt__play" aria-hidden="true"></span>
+  </a>
+</div>
+
 ## Un'accoglienza inaspettatamente positiva
 
 Una delle prime piacevoli sorprese è stata la presenza della lingua italiana nei menu e nei testi iniziali. Nonostante alcune traduzioni migliorabili, è un elemento che abbiamo apprezzato, soprattutto considerando la natura indipendente della produzione. La scheda Steam elenca soltanto inglese e russo: non abbiamo verificato la copertura completa dell'italiano.
 
+![Avvertenza iniziale di GBald con il menu della lingua impostato su Italiano](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "L'avvertenza iniziale, con la lingua italiana selezionata. Screenshot: Soffia Cartuccia da GBald (Terrabyte Games)")
+
 Anche il menu principale e le impostazioni ci hanno convinto: semplici, intuitivi ed efficaci, permettono di orientarsi rapidamente senza complicazioni inutili.
 
+![Menu principale di GBald in italiano, con le voci Gioca, Classifica e Guardaroba](/img/articoli/gbald/gbald-menu-principale.webp "Il menu principale: la voce Mods è indicata come in arrivo. Screenshot: Soffia Cartuccia da GBald (Terrabyte Games)")
+
 Sono disponibili tre livelli di difficoltà, un guardaroba e una sezione dedicata alle classifiche. Compare inoltre una voce relativa alle mod, indicata al momento come funzionalità futura.
+
+![Selezione della difficoltà di GBald con i livelli Facile, Normale e Difficile](/img/articoli/gbald/gbald-selezione-difficolta.webp "I tre livelli di difficoltà. Screenshot: Soffia Cartuccia da GBald (Terrabyte Games)")
 
 ## Sparare è dannatamente divertente
 
@@ -39,11 +57,15 @@ Il combattimento è uno degli aspetti più riusciti della nostra prova. I contro
 
 GBald punta sull'immediatezza dell'azione, riuscendo inizialmente a intrattenere proprio grazie alla semplicità della sua formula. Anche il comparto grafico risulta gradevole. Durante la nostra sessione non abbiamo riscontrato rallentamenti generali.
 
+![Il protagonista di GBald affronta il personale della villa durante la sesta ondata](/img/articoli/gbald/gbald-combattimento-ondata.webp "Uno scontro della sesta ondata, interfaccia in inglese. Immagine: Terrabyte Games, press kit ufficiale (uso editoriale autorizzato)")
+
 ## Una colonna sonora che conquista
 
 Tra gli elementi che abbiamo maggiormente apprezzato figura la componente musicale. Le sonorità vicine al rap e alla trap accompagnano i combattimenti e contribuiscono all'identità sopra le righe della produzione.
 
 Secondo quanto illustrato dal publisher e dalla pagina Steam, tra un'ondata e l'altra è possibile registrare un brano attraverso un minigioco ritmico. È un'idea interessante, la cui integrazione nel gameplay meriterebbe una prova più approfondita.
+
+![Minigioco ritmico di GBald nello studio, con le tracce Drums, Bass e Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Il minigioco ritmico dello studio, interfaccia in inglese. Immagine: Terrabyte Games, press kit ufficiale (uso editoriale autorizzato)")
 
 ## Quando i nemici decidono di non combattere
 
@@ -58,6 +80,8 @@ In un titolo costruito attorno a ondate di combattimento, il comportamento degli
 In circa trenta minuti complessivi, inclusi menu e impostazioni, abbiamo raggiunto l'ottava ondata. Se inizialmente il sistema di combattimento ci ha divertito, con il passare dei minuti abbiamo iniziato a percepire una certa ripetitività.
 
 Il sistema di potenziamento delle armi e le attività secondarie potrebbero contribuire a spezzare la monotonia, ma la durata della prova non ci permette di esprimere un giudizio definitivo sulla progressione complessiva.
+
+![Officina delle armi di GBald con i potenziamenti di danno e caricatore del fucile](/img/articoli/gbald/gbald-officina-armi.webp "L'officina per il potenziamento delle armi, interfaccia in inglese. Immagine: Terrabyte Games, press kit ufficiale (uso editoriale autorizzato)")
 
 ## L'utilizzo dell'intelligenza artificiale
 
