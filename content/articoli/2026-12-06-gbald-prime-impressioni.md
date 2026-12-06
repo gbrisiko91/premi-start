@@ -8,6 +8,7 @@ categoria: pc
 tag: [gbald, indie, steam, sparatutto, prime-impressioni]
 bozza: false
 immagine: "/img/articoli/gbald/gbald-copertina.webp"
+immagine_riserva: "/img/articoli/gbald/gbald-copertina.jpg"
 alt_immagine: "Key art ufficiale di GBald con il logo, il protagonista armato e la villa"
 crediti_immagine: "Immagine: Terrabyte Games, press kit ufficiale (uso editoriale autorizzato)"
 verifica:
