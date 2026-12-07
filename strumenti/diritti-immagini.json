@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "terrabyte-gbald-press-kit",
+    "stato": "attiva",
+    "titolare": "Terrabyte Games",
+    "evidenza": "registro-privato:L-008",
+    "data": "2026-12-07",
+    "scadenza": null,
+    "ambiti": ["sito", "anteprime", "social"],
+    "lingue": ["it", "en", "de", "es", "no", "sv", "fi", "ja", "ru"],
+    "asset": [
+      "/img/articoli/gbald/gbald-combattimento-ondata.webp",
+      "/img/articoli/gbald/gbald-combattimento-ondata.jpg",
+      "/img/articoli/gbald/gbald-salone-quinta-ondata.webp",
+      "/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp",
+      "/img/articoli/gbald/gbald-officina-armi.webp",
+      "/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp",
+      "/img/articoli/gbald/gbald-menu-principale.webp",
+      "/img/articoli/gbald/gbald-selezione-difficolta.webp"
+    ]
+  }
+]
