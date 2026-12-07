@@ -7,10 +7,11 @@ data: 2026-12-06
 categoria: pc
 tag: [gbald, indie, steam, sparatutto, prime-impressioni]
 bozza: false
-immagine: "/img/articoli/gbald/gbald-copertina.webp"
-immagine_riserva: "/img/articoli/gbald/gbald-copertina.jpg"
-alt_immagine: "Key art ufficiale di GBald con il logo, il protagonista armato e la villa"
-crediti_immagine: "Immagine: Terrabyte Games, press kit ufficiale (uso editoriale autorizzato)"
+immagine: "/img/articoli/gbald/gbald-combattimento-ondata.webp"
+immagine_riserva: "/img/articoli/gbald/gbald-combattimento-ondata.jpg"
+alt_immagine: "Il protagonista di GBald affronta il personale della villa durante la sesta ondata"
+crediti_immagine: "Immagine: press kit ufficiale di GBald, sviluppato da Podliva Entertaiment e pubblicato da Terrabyte Games"
+autorizzazione_immagine: "terrabyte-gbald-press-kit"
 verifica:
   stato: verificata
   natura: recensione
@@ -42,15 +43,15 @@ Qui sotto trovate il nostro video di gameplay di GBald.
 
 Una delle prime piacevoli sorprese è stata la presenza della lingua italiana nei menu e nei testi iniziali. Nonostante alcune traduzioni migliorabili, è un elemento che abbiamo apprezzato, soprattutto considerando la natura indipendente della produzione. La scheda Steam elenca soltanto inglese e russo: non abbiamo verificato la copertura completa dell'italiano.
 
-![Avvertenza iniziale di GBald con il menu della lingua impostato su Italiano](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "L'avvertenza iniziale, con la lingua italiana selezionata. Screenshot: Soffia Cartuccia da GBald (Terrabyte Games)")
+![Avvertenza iniziale di GBald con il menu della lingua impostato su Italiano](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "L'avvertenza iniziale, con la lingua italiana selezionata. Screenshot: Soffia Cartuccia da GBald, sviluppato da Podliva Entertaiment e pubblicato da Terrabyte Games")
 
 Anche il menu principale e le impostazioni ci hanno convinto: semplici, intuitivi ed efficaci, permettono di orientarsi rapidamente senza complicazioni inutili.
 
-![Menu principale di GBald in italiano, con le voci Gioca, Classifica e Guardaroba](/img/articoli/gbald/gbald-menu-principale.webp "Il menu principale: la voce Mods è indicata come in arrivo. Screenshot: Soffia Cartuccia da GBald (Terrabyte Games)")
+![Menu principale di GBald in italiano, con le voci Gioca, Classifica e Guardaroba](/img/articoli/gbald/gbald-menu-principale.webp "Il menu principale: la voce Mods è indicata come in arrivo. Screenshot: Soffia Cartuccia da GBald, sviluppato da Podliva Entertaiment e pubblicato da Terrabyte Games")
 
 Sono disponibili tre livelli di difficoltà, un guardaroba e una sezione dedicata alle classifiche. Compare inoltre una voce relativa alle mod, indicata al momento come funzionalità futura.
 
-![Selezione della difficoltà di GBald con i livelli Facile, Normale e Difficile](/img/articoli/gbald/gbald-selezione-difficolta.webp "I tre livelli di difficoltà. Screenshot: Soffia Cartuccia da GBald (Terrabyte Games)")
+![Selezione della difficoltà di GBald con i livelli Facile, Normale e Difficile](/img/articoli/gbald/gbald-selezione-difficolta.webp "I tre livelli di difficoltà. Screenshot: Soffia Cartuccia da GBald, sviluppato da Podliva Entertaiment e pubblicato da Terrabyte Games")
 
 ## Sparare è dannatamente divertente
 
@@ -58,7 +59,7 @@ Il combattimento è uno degli aspetti più riusciti della nostra prova. I contro
 
 GBald punta sull'immediatezza dell'azione, riuscendo inizialmente a intrattenere proprio grazie alla semplicità della sua formula. Anche il comparto grafico risulta gradevole. Durante la nostra sessione non abbiamo riscontrato rallentamenti generali.
 
-![Il protagonista di GBald affronta il personale della villa durante la sesta ondata](/img/articoli/gbald/gbald-combattimento-ondata.webp "Uno scontro della sesta ondata, interfaccia in inglese. Immagine: Terrabyte Games, press kit ufficiale (uso editoriale autorizzato)")
+![Il protagonista di GBald con il fucile nel salone della villa, alla fine della quinta ondata](/img/articoli/gbald/gbald-salone-quinta-ondata.webp "Il salone principale a quinta ondata conclusa, interfaccia in inglese. Immagine: press kit ufficiale di GBald, sviluppato da Podliva Entertaiment e pubblicato da Terrabyte Games")
 
 ## Una colonna sonora che conquista
 
@@ -66,7 +67,7 @@ Tra gli elementi che abbiamo maggiormente apprezzato figura la componente musica
 
 Secondo quanto illustrato dal publisher e dalla pagina Steam, tra un'ondata e l'altra è possibile registrare un brano attraverso un minigioco ritmico. È un'idea interessante, la cui integrazione nel gameplay meriterebbe una prova più approfondita.
 
-![Minigioco ritmico di GBald nello studio, con le tracce Drums, Bass e Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Il minigioco ritmico dello studio, interfaccia in inglese. Immagine: Terrabyte Games, press kit ufficiale (uso editoriale autorizzato)")
+![Minigioco ritmico di GBald nello studio, con le tracce Drums, Bass e Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Il minigioco ritmico dello studio, interfaccia in inglese. Immagine: press kit ufficiale di GBald, sviluppato da Podliva Entertaiment e pubblicato da Terrabyte Games")
 
 ## Quando i nemici decidono di non combattere
 
@@ -82,11 +83,13 @@ In circa trenta minuti complessivi, inclusi menu e impostazioni, abbiamo raggiun
 
 Il sistema di potenziamento delle armi e le attività secondarie potrebbero contribuire a spezzare la monotonia, ma la durata della prova non ci permette di esprimere un giudizio definitivo sulla progressione complessiva.
 
-![Officina delle armi di GBald con i potenziamenti di danno e caricatore del fucile](/img/articoli/gbald/gbald-officina-armi.webp "L'officina per il potenziamento delle armi, interfaccia in inglese. Immagine: Terrabyte Games, press kit ufficiale (uso editoriale autorizzato)")
+![Officina delle armi di GBald con i potenziamenti di danno e caricatore del fucile](/img/articoli/gbald/gbald-officina-armi.webp "L'officina per il potenziamento delle armi, interfaccia in inglese. Immagine: press kit ufficiale di GBald, sviluppato da Podliva Entertaiment e pubblicato da Terrabyte Games")
 
 ## L'utilizzo dell'intelligenza artificiale
 
 Nella dichiarazione pubblicata su Steam, gli sviluppatori riferiscono di aver impiegato IA generativa per alcuni elementi visivi del gioco, parte della localizzazione inglese e materiali della pagina del negozio. Precisano che durante il gameplay non vengono generati contenuti o codice tramite IA.
+
+Su nostra richiesta, Terrabyte Games ci ha confermato per iscritto che per gli sfondi delle due key art ufficiali del press kit, quella orizzontale da 920 × 430 pixel e quella verticale da 600 × 900, è stata utilizzata l'IA generativa; gli sfondi sono stati poi integrati nelle composizioni finali. Per questo motivo non usiamo le key art in questo articolo: la copertina è uno screenshot di gioco del press kit.
 
 ## GBald: le nostre prime impressioni
 

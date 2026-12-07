@@ -4,8 +4,8 @@ titolo_seo: "GBald: ensivaikutelmia indie-räiskinnästä"
 sommario: "Kokeilimme GBaldia PC:llä: tyydyttävää taistelua, mukaansatempaavaa musiikkia, portaisiin juuttuvia vihollisia ja toiston uhka."
 parola_chiave: "gbald ensivaikutelmat"
 slug: gbald-prime-impressioni
-alt_immagine: "GBaldin virallinen key art, jossa logo, aseistettu päähenkilö ja kartano"
-crediti_immagine: "Kuva: Terrabyte Games, virallinen lehdistöpaketti (toimituksellinen käyttö sallittu)"
+alt_immagine: "GBaldin päähenkilö taistelee kartanon henkilökuntaa vastaan kuudennessa aallossa"
+crediti_immagine: "Kuva: GBaldin virallinen lehdistöpaketti. GBaldin on kehittänyt Podliva Entertaiment ja julkaissut Terrabyte Games"
 ---
 
 Jotkin pelit eivät tarvitse monimutkaista tarinaa viihdyttääkseen. Epätodennäköinen päähenkilö, absurdi tilanne ja runsas toiminta riittävät.
@@ -27,13 +27,13 @@ Alla on GBaldin pelikuvavideomme.
 
 Yksi ensimmäisistä iloisista yllätyksistä oli italian kieli valikoissa ja aloitusteksteissä. Joissakin käännöksissä olisi parantamisen varaa, mutta arvostimme italian mukanaoloa etenkin indie-tuotannossa. Steamin sivulla luetellaan vain englanti ja venäjä; italiankielisen lokalisoinnin kattavuutta emme ole tarkistaneet.
 
-![GBaldin aloitusvaroitus, jossa kielivalikossa on valittuna italia](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "Aloitusvaroitus, kieleksi valittuna italia. Kuvakaappaus: Soffia Cartuccia, GBald (Terrabyte Games)")
+![GBaldin aloitusvaroitus, jossa kielivalikossa on valittuna italia](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "Aloitusvaroitus, kieleksi valittuna italia. Kuvakaappaus: Soffia Cartuccia. GBaldin on kehittänyt Podliva Entertaiment ja julkaissut Terrabyte Games")
 
 Päävalikko ja asetukset vakuuttivat yksinkertaisuudellaan, intuitiivisuudellaan ja toimivuudellaan. Pelissä on kolme vaikeustasoa, vaatekaappi ja tulostaulukko-osio. Modien valikkokohta on merkitty tulevaksi ominaisuudeksi.
 
-![GBaldin italiankielinen päävalikko, jossa näkyvät pelaaminen, tulostaulukko ja vaatekaappi](/img/articoli/gbald/gbald-menu-principale.webp "Italiankielinen päävalikko: Mods-kohta on merkitty tulevaksi. Kuvakaappaus: Soffia Cartuccia, GBald (Terrabyte Games)")
+![GBaldin italiankielinen päävalikko, jossa näkyvät pelaaminen, tulostaulukko ja vaatekaappi](/img/articoli/gbald/gbald-menu-principale.webp "Italiankielinen päävalikko: Mods-kohta on merkitty tulevaksi. Kuvakaappaus: Soffia Cartuccia. GBaldin on kehittänyt Podliva Entertaiment ja julkaissut Terrabyte Games")
 
-![GBaldin vaikeustason valinta, vaihtoehtoina helppo, normaali ja vaikea](/img/articoli/gbald/gbald-selezione-difficolta.webp "Kolme vaikeustasoa (italiankielinen käyttöliittymä). Kuvakaappaus: Soffia Cartuccia, GBald (Terrabyte Games)")
+![GBaldin vaikeustason valinta, vaihtoehtoina helppo, normaali ja vaikea](/img/articoli/gbald/gbald-selezione-difficolta.webp "Kolme vaikeustasoa (italiankielinen käyttöliittymä). Kuvakaappaus: Soffia Cartuccia. GBaldin on kehittänyt Podliva Entertaiment ja julkaissut Terrabyte Games")
 
 ## Ampuminen on todella hauskaa
 
@@ -41,7 +41,7 @@ Taistelu oli kokeilumme parhaimpia puolia. Ohjaus on sujuvaa ja reagoi nopeasti,
 
 GBald panostaa välittömään toimintaan ja viihdyttää aluksi juuri yksinkertaisen kaavansa ansiosta. Myös grafiikka on miellyttävää. Emme havainneet yleisiä hidastumisia kokeilun aikana.
 
-![GBaldin päähenkilö taistelee kartanon henkilökuntaa vastaan kuudennessa aallossa](/img/articoli/gbald/gbald-combattimento-ondata.webp "Taistelu kuudennessa aallossa. Kuva: Terrabyte Games, virallinen lehdistöpaketti (toimituksellinen käyttö sallittu)")
+![GBaldin päähenkilö kiväärin kanssa kartanon pääsalissa viidennen aallon päätyttyä](/img/articoli/gbald/gbald-salone-quinta-ondata.webp "Pääsali viidennen aallon jälkeen. Kuva: GBaldin virallinen lehdistöpaketti. GBaldin on kehittänyt Podliva Entertaiment ja julkaissut Terrabyte Games")
 
 ## Musiikki vei mukanaan
 
@@ -49,7 +49,7 @@ Musiikki kuului suosikkeihimme. Rapia ja trapia muistuttavat sävyt säestävät
 
 Julkaisijan ja Steamin mukaan aaltojen välissä voi äänittää kappaleen rytmiminipelissä. Kiinnostava idea, jonka yhteyttä muuhun pelattavuuteen olisi syytä tutkia tarkemmin.
 
-![GBaldin rytmiminipeli studiossa, raitoina Drums, Bass ja Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Studion rytmiminipeli. Kuva: Terrabyte Games, virallinen lehdistöpaketti (toimituksellinen käyttö sallittu)")
+![GBaldin rytmiminipeli studiossa, raitoina Drums, Bass ja Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Studion rytmiminipeli. Kuva: GBaldin virallinen lehdistöpaketti. GBaldin on kehittänyt Podliva Entertaiment ja julkaissut Terrabyte Games")
 
 ## Kun viholliset lakkaavat taistelemasta
 
@@ -65,11 +65,13 @@ Noin kolmessakymmenessä minuutissa, valikot ja asetukset mukaan lukien, saavuti
 
 Aseiden parannukset ja sivutoiminnot voivat tuoda vaihtelua, mutta kokeilun kesto ei riitä lopulliseen arvioon etenemisestä.
 
-![GBaldin asepaja, jossa kiväärin vahinkoa ja lipasta parannetaan](/img/articoli/gbald/gbald-officina-armi.webp "Asepaja aseiden päivittämiseen. Kuva: Terrabyte Games, virallinen lehdistöpaketti (toimituksellinen käyttö sallittu)")
+![GBaldin asepaja, jossa kiväärin vahinkoa ja lipasta parannetaan](/img/articoli/gbald/gbald-officina-armi.webp "Asepaja aseiden päivittämiseen. Kuva: GBaldin virallinen lehdistöpaketti. GBaldin on kehittänyt Podliva Entertaiment ja julkaissut Terrabyte Games")
 
 ## Tekoälyn käyttö
 
 Steamissa julkaistun ilmoituksen mukaan kehittäjät käyttivät generatiivista tekoälyä joidenkin visuaalisten pelielementtien, englanninkielisen lokalisoinnin osien ja kauppasivun materiaalien luomiseen. Heidän mukaansa tekoäly ei luo sisältöä tai koodia pelaamisen aikana.
+
+Pyynnöstämme Terrabyte Games vahvisti kirjallisesti, että lehdistöpaketin kahden virallisen key artin, vaakasuuntaisen 920 × 430 -version ja pystysuuntaisen 600 × 900 -version, taustat on tehty generatiivisella tekoälyllä ja liitetty sen jälkeen lopullisiin sommitelmiin. Siksi emme käytä key arteja tässä artikkelissa: kansikuva on lehdistöpaketin kuvakaappaus pelistä.
 
 ## GBald: ensivaikutelmamme
 

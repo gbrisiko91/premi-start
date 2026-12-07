@@ -4,8 +4,8 @@ titolo_seo: "GBald：インディーシューターのファーストインプ�
 sommario: "PC版GBaldをプレイ。爽快な戦闘、魅力的な音楽、階段で動けなくなる敵、そして単調さの懸念について。"
 parola_chiave: "gbald ファーストインプレッション"
 slug: gbald-prime-impressioni
-alt_immagine: "ロゴ、銃を持つ主人公、屋敷が描かれたGBaldの公式キービジュアル"
-crediti_immagine: "画像：Terrabyte Games 公式プレスキット（編集目的での使用許可済み）"
+alt_immagine: "第6ウェーブで屋敷の使用人たちと戦うGBaldの主人公"
+crediti_immagine: "画像：GBald 公式プレスキット（開発：Podliva Entertaiment、パブリッシャー：Terrabyte Games）"
 ---
 
 複雑な物語がなくても楽しめるゲームはある。意外な主人公とばかげた状況、そしてたっぷりのアクションがあれば十分だ。
@@ -27,13 +27,13 @@ crediti_immagine: "画像：Terrabyte Games 公式プレスキット（編集目
 
 まず嬉しかったのは、メニューと冒頭のテキストにイタリア語が用意されていたことだ。一部の翻訳には改善の余地があるものの、インディー作品での対応はありがたい。Steamの対応言語欄には英語とロシア語のみが記載されており、イタリア語対応の全範囲は確認していない。
 
-![言語メニューがイタリア語に設定されたGBaldの冒頭の注意書き](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "冒頭の注意書き（イタリア語を選択）。スクリーンショット：Soffia Cartuccia（GBald／Terrabyte Games）")
+![言語メニューがイタリア語に設定されたGBaldの冒頭の注意書き](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "冒頭の注意書き（イタリア語を選択）。スクリーンショット：Soffia Cartuccia（GBald、開発：Podliva Entertaiment、パブリッシャー：Terrabyte Games）")
 
 メインメニューと設定もシンプルで直感的、使いやすい。難易度は3段階で、衣装を選ぶ項目とランキング欄がある。MODの項目もあるが、今後の機能として表示されている。
 
-![プレイ、ランキング、衣装部屋などの項目が並ぶGBaldのイタリア語メインメニュー](/img/articoli/gbald/gbald-menu-principale.webp "イタリア語のメインメニュー。Modsの項目は近日公開と表示されている。スクリーンショット：Soffia Cartuccia（GBald／Terrabyte Games）")
+![プレイ、ランキング、衣装部屋などの項目が並ぶGBaldのイタリア語メインメニュー](/img/articoli/gbald/gbald-menu-principale.webp "イタリア語のメインメニュー。Modsの項目は近日公開と表示されている。スクリーンショット：Soffia Cartuccia（GBald、開発：Podliva Entertaiment、パブリッシャー：Terrabyte Games）")
 
-![イージー、ノーマル、ハードの3段階が並ぶGBaldの難易度選択画面](/img/articoli/gbald/gbald-selezione-difficolta.webp "3段階の難易度（イタリア語表示）。スクリーンショット：Soffia Cartuccia（GBald／Terrabyte Games）")
+![イージー、ノーマル、ハードの3段階が並ぶGBaldの難易度選択画面](/img/articoli/gbald/gbald-selezione-difficolta.webp "3段階の難易度（イタリア語表示）。スクリーンショット：Soffia Cartuccia（GBald、開発：Podliva Entertaiment、パブリッシャー：Terrabyte Games）")
 
 ## 撃つこと自体が楽しい
 
@@ -41,7 +41,7 @@ crediti_immagine: "画像：Terrabyte Games 公式プレスキット（編集目
 
 GBaldはすぐにアクションを楽しめる作りで、序盤はそのシンプルさが魅力となっている。グラフィックも好印象で、試遊中に全体的な動作の遅延は見られなかった。
 
-![第6ウェーブで屋敷の使用人たちと戦うGBaldの主人公](/img/articoli/gbald/gbald-combattimento-ondata.webp "第6ウェーブの戦闘。画像：Terrabyte Games 公式プレスキット（編集目的での使用許可済み）")
+![第5ウェーブ終了後、屋敷の大広間でライフルを構えるGBaldの主人公](/img/articoli/gbald/gbald-salone-quinta-ondata.webp "第5ウェーブ終了後の大広間。画像：GBald 公式プレスキット（開発：Podliva Entertaiment、パブリッシャー：Terrabyte Games）")
 
 ## 心をつかんだサウンドトラック
 
@@ -49,7 +49,7 @@ GBaldはすぐにアクションを楽しめる作りで、序盤はそのシン
 
 パブリッシャーとSteamの説明によれば、ウェーブの合間にはリズムミニゲームで楽曲を録音できるという。面白い発想であり、ゲーム全体にどう組み込まれているかは、さらに試す価値がある。
 
-![Drums、Bass、Leadのトラックが並ぶGBaldのスタジオのリズムミニゲーム](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "スタジオのリズムミニゲーム。画像：Terrabyte Games 公式プレスキット（編集目的での使用許可済み）")
+![Drums、Bass、Leadのトラックが並ぶGBaldのスタジオのリズムミニゲーム](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "スタジオのリズムミニゲーム。画像：GBald 公式プレスキット（開発：Podliva Entertaiment、パブリッシャー：Terrabyte Games）")
 
 ## 敵が戦わなくなったとき
 
@@ -65,11 +65,13 @@ GBaldはすぐにアクションを楽しめる作りで、序盤はそのシン
 
 武器の強化やサブアクティビティが変化を生む可能性はある。ただし、今回の試遊時間では進行全体について最終的な評価はできない。
 
-![ライフルの威力とマガジン容量を強化するGBaldの武器工房](/img/articoli/gbald/gbald-officina-armi.webp "武器を強化する工房。画像：Terrabyte Games 公式プレスキット（編集目的での使用許可済み）")
+![ライフルの威力とマガジン容量を強化するGBaldの武器工房](/img/articoli/gbald/gbald-officina-armi.webp "武器を強化する工房。画像：GBald 公式プレスキット（開発：Podliva Entertaiment、パブリッシャー：Terrabyte Games）")
 
 ## 人工知能の利用
 
 Steamで公開された説明によると、開発者は一部のゲーム内ビジュアル素材、英語ローカライズの一部、ストアページの素材に生成AIを使用したという。プレイ中にAIがコンテンツやコードを生成することはないと説明している。
+
+私たちの問い合わせに対し、Terrabyte Gamesは、プレスキットに含まれる2点の公式キービジュアル（横長の920 × 430版と縦長の600 × 900版）の背景に生成AIを使用し、その後最終的な構図に組み込んだことを書面で認めました。そのため本記事ではキービジュアルを使用せず、プレスキットのゲームプレイ画面をカバー画像にしています。
 
 ## GBald：私たちの第一印象
 

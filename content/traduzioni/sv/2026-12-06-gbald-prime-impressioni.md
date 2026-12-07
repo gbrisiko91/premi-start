@@ -4,8 +4,8 @@ titolo_seo: "GBald: första intryck av indieskjutaren"
 sommario: "Vi testade GBald på PC: tillfredsställande strider, medryckande musik, fiender som fastnar i trappor och risk för upprepning."
 parola_chiave: "gbald första intryck"
 slug: gbald-prime-impressioni
-alt_immagine: "Officiell key art för GBald med logotyp, den beväpnade huvudpersonen och villan"
-crediti_immagine: "Bild: Terrabyte Games, officiellt presskit (redaktionell användning godkänd)"
+alt_immagine: "Huvudpersonen i GBald slåss mot villans personal under den sjätte vågen"
+crediti_immagine: "Bild: officiellt presskit för GBald, utvecklat av Podliva Entertaiment och utgivet av Terrabyte Games"
 ---
 
 Vissa spel behöver ingen komplicerad berättelse för att underhålla. En osannolik huvudperson, en absurd situation och massor av action räcker.
@@ -27,13 +27,13 @@ Nedan hittar du vår gameplayvideo från GBald.
 
 En av de första trevliga överraskningarna var italienska i menyerna och inledningstexterna. Vissa översättningar kan förbättras, men vi uppskattade språkstödet, särskilt i en oberoende produktion. Steam listar bara engelska och ryska; vi har inte undersökt hur omfattande den italienska lokaliseringen är.
 
-![Inledande varning i GBald med språkmenyn inställd på italienska](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "Den inledande varningen, med italienska valt. Skärmbild: Soffia Cartuccia från GBald (Terrabyte Games)")
+![Inledande varning i GBald med språkmenyn inställd på italienska](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "Den inledande varningen, med italienska valt. Skärmbild: Soffia Cartuccia från GBald, utvecklat av Podliva Entertaiment och utgivet av Terrabyte Games")
 
 Även huvudmenyn och inställningarna övertygade: enkla, intuitiva och effektiva. Det finns tre svårighetsgrader, en garderob och en topplista. Ett menyval för moddar är markerat som en kommande funktion.
 
-![Huvudmenyn i GBald på italienska, med alternativen Spela, Topplista och Garderob](/img/articoli/gbald/gbald-menu-principale.webp "Huvudmenyn på italienska: alternativet Mods är markerat som kommande. Skärmbild: Soffia Cartuccia från GBald (Terrabyte Games)")
+![Huvudmenyn i GBald på italienska, med alternativen Spela, Topplista och Garderob](/img/articoli/gbald/gbald-menu-principale.webp "Huvudmenyn på italienska: alternativet Mods är markerat som kommande. Skärmbild: Soffia Cartuccia från GBald, utvecklat av Podliva Entertaiment och utgivet av Terrabyte Games")
 
-![Val av svårighetsgrad i GBald med nivåerna Lätt, Normal och Svår](/img/articoli/gbald/gbald-selezione-difficolta.webp "De tre svårighetsgraderna (italienskt gränssnitt). Skärmbild: Soffia Cartuccia från GBald (Terrabyte Games)")
+![Val av svårighetsgrad i GBald med nivåerna Lätt, Normal och Svår](/img/articoli/gbald/gbald-selezione-difficolta.webp "De tre svårighetsgraderna (italienskt gränssnitt). Skärmbild: Soffia Cartuccia från GBald, utvecklat av Podliva Entertaiment och utgivet av Terrabyte Games")
 
 ## Det är riktigt roligt att skjuta
 
@@ -41,7 +41,7 @@ Striderna var en av höjdpunkterna i vårt test. Kontrollerna är följsamma och
 
 GBald satsar på omedelbar action och underhåller till en början just genom sin enkla formel. Grafiken är också trevlig. Vi märkte inga allmänna prestandaproblem under spelsessionen.
 
-![Huvudpersonen i GBald slåss mot villans personal under den sjätte vågen](/img/articoli/gbald/gbald-combattimento-ondata.webp "En strid i den sjätte vågen. Bild: Terrabyte Games, officiellt presskit (redaktionell användning godkänd)")
+![Huvudpersonen i GBald med gevär i villans stora hall efter den femte vågen](/img/articoli/gbald/gbald-salone-quinta-ondata.webp "Den stora hallen efter den femte vågen. Bild: officiellt presskit för GBald, utvecklat av Podliva Entertaiment och utgivet av Terrabyte Games")
 
 ## Ett soundtrack som vann oss över
 
@@ -49,7 +49,7 @@ Musiken var ett av inslagen vi uppskattade mest. Ljud som påminner om rap och t
 
 Enligt utgivaren och Steam-sidan går det att spela in ett musikspår mellan vågorna genom ett rytmbaserat minispel. En intressant idé vars integration i spelet förtjänar ytterligare testning.
 
-![Rytmminispelet i studion i GBald, med spåren Drums, Bass och Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Rytmminispelet i studion. Bild: Terrabyte Games, officiellt presskit (redaktionell användning godkänd)")
+![Rytmminispelet i studion i GBald, med spåren Drums, Bass och Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Rytmminispelet i studion. Bild: officiellt presskit för GBald, utvecklat av Podliva Entertaiment och utgivet av Terrabyte Games")
 
 ## När fienderna slutar slåss
 
@@ -65,11 +65,13 @@ På sammanlagt ungefär trettio minuter, inklusive menyer och inställningar, n�
 
 Vapenuppgraderingar och sidoaktiviteter kan ge variation, men testets längd räcker inte för ett slutgiltigt omdöme om progressionen.
 
-![Vapenverkstaden i GBald med uppgraderingar av gevärets skada och magasin](/img/articoli/gbald/gbald-officina-armi.webp "Verkstaden för vapenuppgraderingar. Bild: Terrabyte Games, officiellt presskit (redaktionell användning godkänd)")
+![Vapenverkstaden i GBald med uppgraderingar av gevärets skada och magasin](/img/articoli/gbald/gbald-officina-armi.webp "Verkstaden för vapenuppgraderingar. Bild: officiellt presskit för GBald, utvecklat av Podliva Entertaiment och utgivet av Terrabyte Games")
 
 ## Användningen av artificiell intelligens
 
 I sin deklaration på Steam uppger utvecklarna att generativ AI användes för vissa visuella spelelement, delar av den engelska lokaliseringen och material på butikssidan. Enligt dem genereras varken innehåll eller kod med AI under själva spelandet.
+
+På vår begäran bekräftade Terrabyte Games skriftligen att generativ AI användes för bakgrunderna i presskitets två officiella key art-bilder, den liggande versionen på 920 × 430 och den stående på 600 × 900; bakgrunderna integrerades sedan i de slutliga kompositionerna. Därför använder vi inte key art i den här artikeln: omslagsbilden är en skärmbild från spelet ur presskitet.
 
 ## GBald: våra första intryck
 

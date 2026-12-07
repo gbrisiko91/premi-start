@@ -4,8 +4,8 @@ titolo_seo: "GBald: førsteinntrykk av indie-skytespillet"
 sommario: "Vi prøvde GBald på PC: tilfredsstillende kamper, fengende musikk, fiender som setter seg fast i trapper og fare for gjentakelser."
 parola_chiave: "gbald førsteinntrykk"
 slug: gbald-prime-impressioni
-alt_immagine: "Offisiell key art for GBald med logo, den væpnede hovedpersonen og villaen"
-crediti_immagine: "Bilde: Terrabyte Games, offisiell pressepakke (redaksjonell bruk tillatt)"
+alt_immagine: "Hovedpersonen i GBald kjemper mot villaens personale i den sjette bølgen"
+crediti_immagine: "Bilde: offisiell pressepakke for GBald, utviklet av Podliva Entertaiment og utgitt av Terrabyte Games"
 ---
 
 Noen spill trenger ingen innviklet historie for å underholde. En usannsynlig hovedperson, en absurd situasjon og masse action er nok.
@@ -27,13 +27,13 @@ Nedenfor finner du gameplay-videoen vår fra GBald.
 
 En av de første hyggelige overraskelsene var italiensk i menyene og innledningstekstene. Noen oversettelser kan forbedres, men vi satte pris på språkstøtten, særlig i en uavhengig produksjon. Steam oppgir bare engelsk og russisk; vi har ikke undersøkt hvor omfattende den italienske lokaliseringen er.
 
-![Innledende advarsel i GBald med språkmenyen satt til italiensk](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "Den innledende advarselen, med italiensk valgt. Skjermbilde: Soffia Cartuccia fra GBald (Terrabyte Games)")
+![Innledende advarsel i GBald med språkmenyen satt til italiensk](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "Den innledende advarselen, med italiensk valgt. Skjermbilde: Soffia Cartuccia fra GBald, utviklet av Podliva Entertaiment og utgitt av Terrabyte Games")
 
 Hovedmenyen og innstillingene overbeviste også: enkle, intuitive og effektive. Det finnes tre vanskelighetsgrader, en garderobe og en resultatliste. Et menyvalg for modifikasjoner er merket som en kommende funksjon.
 
-![Hovedmenyen i GBald på italiensk, med valgene Spill, Rangering og Garderobe](/img/articoli/gbald/gbald-menu-principale.webp "Hovedmenyen på italiensk: Mods-valget er merket som kommer snart. Skjermbilde: Soffia Cartuccia fra GBald (Terrabyte Games)")
+![Hovedmenyen i GBald på italiensk, med valgene Spill, Rangering og Garderobe](/img/articoli/gbald/gbald-menu-principale.webp "Hovedmenyen på italiensk: Mods-valget er merket som kommer snart. Skjermbilde: Soffia Cartuccia fra GBald, utviklet av Podliva Entertaiment og utgitt av Terrabyte Games")
 
-![Valg av vanskelighetsgrad i GBald med nivåene Lett, Normal og Vanskelig](/img/articoli/gbald/gbald-selezione-difficolta.webp "De tre vanskelighetsgradene (italiensk grensesnitt). Skjermbilde: Soffia Cartuccia fra GBald (Terrabyte Games)")
+![Valg av vanskelighetsgrad i GBald med nivåene Lett, Normal og Vanskelig](/img/articoli/gbald/gbald-selezione-difficolta.webp "De tre vanskelighetsgradene (italiensk grensesnitt). Skjermbilde: Soffia Cartuccia fra GBald, utviklet av Podliva Entertaiment og utgitt av Terrabyte Games")
 
 ## Det er skikkelig morsomt å skyte
 
@@ -41,7 +41,7 @@ Kampene var et av høydepunktene i testen. Kontrollene er smidige og responsive,
 
 GBald satser på umiddelbar action og underholder i starten nettopp med sin enkle formel. Grafikken er også tiltalende. Vi opplevde ingen generelle ytelsesproblemer i løpet av økten.
 
-![Hovedpersonen i GBald kjemper mot villaens personale i den sjette bølgen](/img/articoli/gbald/gbald-combattimento-ondata.webp "En kamp i den sjette bølgen. Bilde: Terrabyte Games, offisiell pressepakke (redaksjonell bruk tillatt)")
+![Hovedpersonen i GBald med gevær i villaens hovedhall etter den femte bølgen](/img/articoli/gbald/gbald-salone-quinta-ondata.webp "Hovedhallen etter at den femte bølgen er ryddet. Bilde: offisiell pressepakke for GBald, utviklet av Podliva Entertaiment og utgitt av Terrabyte Games")
 
 ## Et lydspor som fenget
 
@@ -49,7 +49,7 @@ Musikken var blant elementene vi likte best. Lyder som minner om rap og trap fø
 
 Ifølge utgiveren og Steam-siden kan man spille inn et musikkspor mellom bølgene gjennom et rytmisk minispill. En interessant idé som fortjener nærmere undersøkelse av hvordan den passer inn i resten av spillet.
 
-![Rytmeminispillet i studioet i GBald, med sporene Drums, Bass og Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Rytmeminispillet i studioet. Bilde: Terrabyte Games, offisiell pressepakke (redaksjonell bruk tillatt)")
+![Rytmeminispillet i studioet i GBald, med sporene Drums, Bass og Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Rytmeminispillet i studioet. Bilde: offisiell pressepakke for GBald, utviklet av Podliva Entertaiment og utgitt av Terrabyte Games")
 
 ## Når fiendene slutter å kjempe
 
@@ -65,11 +65,13 @@ På omtrent tretti minutter totalt, inkludert menyer og innstillinger, nådde vi
 
 Våpenoppgraderinger og sideaktiviteter kan skape variasjon, men den korte testen gir ikke grunnlag for en endelig vurdering av progresjonen.
 
-![Våpenverkstedet i GBald med oppgraderinger av skade og magasin for geværet](/img/articoli/gbald/gbald-officina-armi.webp "Verkstedet for våpenoppgraderinger. Bilde: Terrabyte Games, offisiell pressepakke (redaksjonell bruk tillatt)")
+![Våpenverkstedet i GBald med oppgraderinger av skade og magasin for geværet](/img/articoli/gbald/gbald-officina-armi.webp "Verkstedet for våpenoppgraderinger. Bilde: offisiell pressepakke for GBald, utviklet av Podliva Entertaiment og utgitt av Terrabyte Games")
 
 ## Bruk av kunstig intelligens
 
 I erklæringen på Steam opplyser utviklerne at de brukte generativ KI til enkelte visuelle spillelementer, deler av den engelske lokaliseringen og materiale til butikksiden. De sier at KI ikke genererer innhold eller kode mens man spiller.
+
+Etter forespørsel fra oss bekreftet Terrabyte Games skriftlig at generativ KI ble brukt til bakgrunnene i de to offisielle key art-bildene i pressepakken, den liggende versjonen på 920 × 430 og den stående på 600 × 900; bakgrunnene ble deretter satt inn i de ferdige komposisjonene. Derfor bruker vi ikke key art i denne artikkelen: forsidebildet er et skjermbilde fra spillet i pressepakken.
 
 ## GBald: våre førsteinntrykk
 

@@ -4,8 +4,8 @@ titolo_seo: "GBald: Erste Eindrücke vom Indie-Shooter"
 sommario: "Wir haben GBald auf dem PC gespielt: befriedigende Kämpfe, mitreißende Musik, auf Treppen feststeckende Gegner und drohende Wiederholungen."
 parola_chiave: "gbald erste eindrücke"
 slug: gbald-prime-impressioni
-alt_immagine: "Offizielles Key Art von GBald mit Logo, bewaffnetem Protagonisten und der Villa"
-crediti_immagine: "Bild: Terrabyte Games, offizielles Pressekit (redaktionelle Nutzung genehmigt)"
+alt_immagine: "Der Protagonist von GBald kämpft in der sechsten Welle gegen das Personal der Villa"
+crediti_immagine: "Bild: offizielles Pressekit von GBald, entwickelt von Podliva Entertaiment und veröffentlicht von Terrabyte Games"
 ---
 
 Manche Spiele brauchen keine ausgefeilte Geschichte, um zu unterhalten. Eine ungewöhnliche Hauptfigur, eine absurde Situation und jede Menge Action genügen.
@@ -27,13 +27,13 @@ Unten findet ihr unser Gameplay-Video zu GBald.
 
 Eine der ersten angenehmen Überraschungen war die italienische Sprache in den Menüs und Einleitungstexten. Manche Übersetzungen sind verbesserungswürdig, doch gerade bei einer unabhängigen Produktion haben wir das Angebot geschätzt. Auf Steam werden nur Englisch und Russisch aufgeführt; den vollständigen Umfang der italienischen Lokalisierung haben wir nicht überprüft.
 
-![Einleitender Hinweis von GBald mit auf Italienisch eingestelltem Sprachmenü](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "Der einleitende Hinweis mit ausgewählter italienischer Sprache. Screenshot: Soffia Cartuccia aus GBald (Terrabyte Games)")
+![Einleitender Hinweis von GBald mit auf Italienisch eingestelltem Sprachmenü](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "Der einleitende Hinweis mit ausgewählter italienischer Sprache. Screenshot: Soffia Cartuccia aus GBald, entwickelt von Podliva Entertaiment und veröffentlicht von Terrabyte Games")
 
 Auch Hauptmenü und Einstellungen überzeugten uns. Sie sind einfach, intuitiv und zweckmäßig. Es gibt drei Schwierigkeitsgrade, eine Garderobe und eine Ranglistenrubrik. Ein Menüpunkt für Mods ist als künftige Funktion gekennzeichnet.
 
-![Hauptmenü von GBald auf Italienisch mit den Punkten Spielen, Rangliste und Garderobe](/img/articoli/gbald/gbald-menu-principale.webp "Das Hauptmenü auf Italienisch: Der Punkt Mods ist als demnächst verfügbar markiert. Screenshot: Soffia Cartuccia aus GBald (Terrabyte Games)")
+![Hauptmenü von GBald auf Italienisch mit den Punkten Spielen, Rangliste und Garderobe](/img/articoli/gbald/gbald-menu-principale.webp "Das Hauptmenü auf Italienisch: Der Punkt Mods ist als demnächst verfügbar markiert. Screenshot: Soffia Cartuccia aus GBald, entwickelt von Podliva Entertaiment und veröffentlicht von Terrabyte Games")
 
-![Auswahl des Schwierigkeitsgrads in GBald mit den Stufen Leicht, Normal und Schwer](/img/articoli/gbald/gbald-selezione-difficolta.webp "Die drei Schwierigkeitsgrade (italienische Oberfläche). Screenshot: Soffia Cartuccia aus GBald (Terrabyte Games)")
+![Auswahl des Schwierigkeitsgrads in GBald mit den Stufen Leicht, Normal und Schwer](/img/articoli/gbald/gbald-selezione-difficolta.webp "Die drei Schwierigkeitsgrade (italienische Oberfläche). Screenshot: Soffia Cartuccia aus GBald, entwickelt von Podliva Entertaiment und veröffentlicht von Terrabyte Games")
 
 ## Schießen macht richtig Spaß
 
@@ -41,7 +41,7 @@ Die Kämpfe gehörten zu den Höhepunkten unseres Tests. Die Steuerung ist flüs
 
 GBald setzt auf unmittelbare Action und unterhält zunächst gerade durch seine einfache Formel. Auch die Grafik ist ansprechend. Allgemeine Leistungseinbrüche sind uns während der Sitzung nicht aufgefallen.
 
-![Der Protagonist von GBald kämpft in der sechsten Welle gegen das Personal der Villa](/img/articoli/gbald/gbald-combattimento-ondata.webp "Ein Kampf in der sechsten Welle. Bild: Terrabyte Games, offizielles Pressekit (redaktionelle Nutzung genehmigt)")
+![Der Protagonist von GBald mit Gewehr in der Haupthalle der Villa am Ende der fünften Welle](/img/articoli/gbald/gbald-salone-quinta-ondata.webp "Die Haupthalle nach der fünften Welle. Bild: offizielles Pressekit von GBald, entwickelt von Podliva Entertaiment und veröffentlicht von Terrabyte Games")
 
 ## Ein Soundtrack, der uns begeistert
 
@@ -49,7 +49,7 @@ Die Musik gehörte zu unseren liebsten Elementen. An Rap und Trap erinnernde Kl�
 
 Laut Publisher und Steam-Seite lässt sich zwischen den Wellen über ein Rhythmus-Minispiel ein eigener Track aufnehmen. Eine interessante Idee, deren Einbindung ins Spiel weitere Tests verdient.
 
-![Rhythmus-Minispiel von GBald im Studio mit den Spuren Drums, Bass und Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Das Rhythmus-Minispiel im Studio. Bild: Terrabyte Games, offizielles Pressekit (redaktionelle Nutzung genehmigt)")
+![Rhythmus-Minispiel von GBald im Studio mit den Spuren Drums, Bass und Lead](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "Das Rhythmus-Minispiel im Studio. Bild: offizielles Pressekit von GBald, entwickelt von Podliva Entertaiment und veröffentlicht von Terrabyte Games")
 
 ## Wenn die Gegner nicht mehr kämpfen
 
@@ -65,11 +65,13 @@ In insgesamt etwa dreißig Minuten einschließlich Menüs und Einstellungen erre
 
 Waffenverbesserungen und Nebenaktivitäten könnten für Abwechslung sorgen. Die kurze Testdauer erlaubt uns aber kein endgültiges Urteil über die gesamte Progression.
 
-![Waffenwerkstatt von GBald mit Upgrades für Schaden und Magazin des Gewehrs](/img/articoli/gbald/gbald-officina-armi.webp "Die Werkstatt zum Aufrüsten der Waffen. Bild: Terrabyte Games, offizielles Pressekit (redaktionelle Nutzung genehmigt)")
+![Waffenwerkstatt von GBald mit Upgrades für Schaden und Magazin des Gewehrs](/img/articoli/gbald/gbald-officina-armi.webp "Die Werkstatt zum Aufrüsten der Waffen. Bild: offizielles Pressekit von GBald, entwickelt von Podliva Entertaiment und veröffentlicht von Terrabyte Games")
 
 ## Der Einsatz künstlicher Intelligenz
 
 In ihrer Erklärung auf Steam geben die Entwickler an, generative KI für einige visuelle Spielelemente, Teile der englischen Lokalisierung und Materialien der Shopseite eingesetzt zu haben. Laut ihrer Aussage werden während des Spielens weder Inhalte noch Code durch KI erzeugt.
+
+Auf unsere Anfrage hat Terrabyte Games schriftlich bestätigt, dass für die Hintergründe der beiden offiziellen Key Arts aus dem Pressekit, der Querformat-Version mit 920 × 430 und der Hochformat-Version mit 600 × 900 Pixeln, generative KI verwendet wurde; die Hintergründe wurden anschließend in die finalen Kompositionen eingefügt. Deshalb verwenden wir die Key Arts in diesem Artikel nicht: Das Titelbild ist ein Gameplay-Screenshot aus dem Pressekit.
 
 ## GBald: unsere ersten Eindrücke
 

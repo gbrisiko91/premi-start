@@ -4,8 +4,8 @@ titolo_seo: "GBald: first impressions of the indie shooter"
 sommario: "We tried GBald on PC: satisfying combat, engaging music, enemies stuck on stairs and a gameplay loop that risks becoming repetitive."
 parola_chiave: "gbald first impressions"
 slug: gbald-prime-impressioni
-alt_immagine: "Official GBald key art with the logo, the armed protagonist and the mansion"
-crediti_immagine: "Image: Terrabyte Games, official press kit (editorial use authorised)"
+alt_immagine: "The GBald protagonist faces the mansion staff during the sixth wave"
+crediti_immagine: "Image: official press kit of GBald, developed by Podliva Entertaiment and published by Terrabyte Games"
 ---
 
 Some games do not need an elaborate story to entertain. An unlikely protagonist, an absurd situation and plenty of action will do.
@@ -27,15 +27,15 @@ Below you can watch our GBald gameplay video.
 
 One of the first pleasant surprises was finding Italian in the menus and opening text. Although some translations could be improved, we appreciated its presence, especially for an independent production. The Steam listing only mentions English and Russian; we have not verified the full extent of the Italian localisation.
 
-![GBald opening disclaimer with the language menu set to Italian](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "The opening disclaimer, with Italian selected. Screenshot: Soffia Cartuccia from GBald (Terrabyte Games)")
+![GBald opening disclaimer with the language menu set to Italian](/img/articoli/gbald/gbald-avvertenza-lingua-italiana.webp "The opening disclaimer, with Italian selected. Screenshot: Soffia Cartuccia from GBald, developed by Podliva Entertaiment and published by Terrabyte Games")
 
 The main menu and settings also impressed us. Simple, intuitive and effective, they make navigation straightforward.
 
-![GBald main menu in Italian, with the Play, Leaderboard and Wardrobe entries](/img/articoli/gbald/gbald-menu-principale.webp "The main menu in Italian: the Mods entry is marked as coming soon. Screenshot: Soffia Cartuccia from GBald (Terrabyte Games)")
+![GBald main menu in Italian, with the Play, Leaderboard and Wardrobe entries](/img/articoli/gbald/gbald-menu-principale.webp "The main menu in Italian: the Mods entry is marked as coming soon. Screenshot: Soffia Cartuccia from GBald, developed by Podliva Entertaiment and published by Terrabyte Games")
 
 There are three difficulty levels, a wardrobe and a leaderboard section. A menu entry for mods is also present, currently marked as a future feature.
 
-![GBald difficulty selection screen with the Easy, Normal and Hard levels](/img/articoli/gbald/gbald-selezione-difficolta.webp "The three difficulty levels (Italian interface). Screenshot: Soffia Cartuccia from GBald (Terrabyte Games)")
+![GBald difficulty selection screen with the Easy, Normal and Hard levels](/img/articoli/gbald/gbald-selezione-difficolta.webp "The three difficulty levels (Italian interface). Screenshot: Soffia Cartuccia from GBald, developed by Podliva Entertaiment and published by Terrabyte Games")
 
 ## Shooting is genuinely fun
 
@@ -43,7 +43,7 @@ Combat was one of the highlights of our test. The controls are smooth and respon
 
 GBald focuses on immediate action and initially entertains through the simplicity of its formula. The visuals are pleasant too. We encountered no general slowdowns during our session.
 
-![The GBald protagonist faces the mansion staff during the sixth wave](/img/articoli/gbald/gbald-combattimento-ondata.webp "A fight in the sixth wave. Image: Terrabyte Games, official press kit (editorial use authorised)")
+![The GBald protagonist with a rifle in the mansion's main hall at the end of the fifth wave](/img/articoli/gbald/gbald-salone-quinta-ondata.webp "The main hall after the fifth wave has been cleared. Image: official press kit of GBald, developed by Podliva Entertaiment and published by Terrabyte Games")
 
 ## A soundtrack that won us over
 
@@ -51,7 +51,7 @@ Music was among the elements we enjoyed most. Sounds reminiscent of rap and trap
 
 According to the publisher and the Steam page, players can record a track between waves through a rhythm minigame. It is an interesting idea whose integration into the gameplay deserves further testing.
 
-![GBald rhythm minigame in the studio, with the Drums, Bass and Lead tracks](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "The studio rhythm minigame. Image: Terrabyte Games, official press kit (editorial use authorised)")
+![GBald rhythm minigame in the studio, with the Drums, Bass and Lead tracks](/img/articoli/gbald/gbald-studio-minigioco-ritmico.webp "The studio rhythm minigame. Image: official press kit of GBald, developed by Podliva Entertaiment and published by Terrabyte Games")
 
 ## When enemies decide not to fight
 
@@ -67,11 +67,13 @@ In roughly thirty minutes overall, including menus and settings, we reached the 
 
 Weapon upgrades and secondary activities might help break the monotony, but our limited playtime does not allow us to reach a definitive judgement on the overall progression.
 
-![GBald weapon workshop with damage and magazine upgrades for the rifle](/img/articoli/gbald/gbald-officina-armi.webp "The weapon upgrade workshop. Image: Terrabyte Games, official press kit (editorial use authorised)")
+![GBald weapon workshop with damage and magazine upgrades for the rifle](/img/articoli/gbald/gbald-officina-armi.webp "The weapon upgrade workshop. Image: official press kit of GBald, developed by Podliva Entertaiment and published by Terrabyte Games")
 
 ## The use of artificial intelligence
 
 In their Steam disclosure, the developers say generative AI was used for some in-game visual assets, parts of the English localisation and store page materials. They state that AI generates neither content nor code during gameplay.
+
+At our request, Terrabyte Games confirmed in writing that generative AI was used for the backgrounds of the two official key art images in the press kit, the 920 × 430 landscape version and the 600 × 900 portrait version; the backgrounds were then integrated into the final compositions. For this reason we do not use the key art in this article: the cover is a gameplay screenshot from the press kit.
 
 ## GBald: our first impressions
 
