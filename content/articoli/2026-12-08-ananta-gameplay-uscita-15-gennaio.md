@@ -12,8 +12,8 @@ verifica:
   stato: verificata
   natura: ufficiale
   fonti_primarie: 2
-  fonti_indipendenti: 2
-  controllata_il: 2026-12-08T11:40+01:00
+  fonti_indipendenti: 3
+  controllata_il: 2026-12-08T12:10+01:00
   dubbi: []
 fonti:
   - titolo: "PlayStation Blog – ANANTA launches on PS5 January 15, 2027, new gameplay revealed"
@@ -22,6 +22,10 @@ fonti:
     url: "https://www.playstation.com/it-it/games/ananta/"
   - titolo: "PlayStation (YouTube) – Ananta, Gameplay Trailer"
     url: "https://www.youtube.com/watch?v=p5qLy5r5fY8"
+  - titolo: "PlayStation Blog – Gamescom Opening Night Live highlights: 20 games coming to PlayStation"
+    url: "https://blog.playstation.com/?p=422072"
+  - titolo: "Gematsu – ANANTA launches January 15, 2027"
+    url: "https://www.gematsu.com/2026/08/ananta-launches-january-15-2027"
   - titolo: "Gematsu – ANANTA Game Overview trailer, PS5 pre-orders now available"
     url: "https://www.gematsu.com/2026/12/ananta-game-overview-trailer-ps5-pre-orders-now-available"
   - titolo: "Automaton – ANANTA will not have a character gacha system, NetEase confirms"
@@ -30,11 +34,11 @@ fonti:
     url: "https://www.pcgamer.com/games/rpg/ananta-guide/"
 ---
 
-Nella notte italiana tra il 7 e l'8 dicembre NetEase Games ha pubblicato un nuovo trailer di **ANANTA**, il gioco di ruolo open world ambientato in città e sviluppato da **Naked Rain**. Sono circa otto minuti di gameplay, arrivati insieme alla data di uscita: il 15 gennaio 2027, gratis, su PS5, PC, iOS e Android.
+Nella notte italiana tra il 7 e l'8 dicembre NetEase Games ha pubblicato un nuovo trailer di **ANANTA**, il gioco di ruolo open world ambientato in città e sviluppato da **Naked Rain**. Sono circa otto minuti di gameplay, e insieme si sono aperti i preordini su PS5. La data di uscita non cambia: è il 15 gennaio 2027, gratis, su PS5, PC, iOS e Android, come annunciato ad agosto alla Gamescom Opening Night Live.
 
 ## ANANTA, data di uscita e piattaforme
 
-L'annuncio è firmato sul [PlayStation Blog](https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/) da Kun Lin, Global Publishing Lead di Naked Rain. Su PS5 i preordini sono aperti dall'8 dicembre sul PlayStation Store. Su PC il gioco uscirà sia con il client ufficiale sia su Steam, come riporta Gematsu. La classificazione PEGI indicata dallo store italiano è 12.
+Il nuovo post sul [PlayStation Blog](https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/) è firmato da Kun Lin, Global Publishing Lead di Naked Rain. Su PS5 i preordini sono aperti dall'8 dicembre sul PlayStation Store. Su PC il gioco uscirà sia con il client ufficiale sia su Steam, come riporta Gematsu. La classificazione PEGI indicata dallo store italiano è 12.
 
 ## Cosa mostra il trailer di gameplay
 

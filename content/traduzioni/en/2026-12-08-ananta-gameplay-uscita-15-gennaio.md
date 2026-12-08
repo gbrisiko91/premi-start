@@ -5,11 +5,11 @@ sommario: "ANANTA launches free on January 15, 2027 on PS5, PC and mobile. NetEa
 slug: "ananta-gameplay-release-date"
 ---
 
-Overnight between 7 and 8 December (Italian time), NetEase Games released a new trailer for **ANANTA**, the urban open-world role-playing game developed by **Naked Rain**. It is roughly eight minutes of gameplay and it came with a release date: 15 January 2027, free to play, on PS5, PC, iOS and Android.
+Overnight between 7 and 8 December (Italian time), NetEase Games released a new trailer for **ANANTA**, the urban open-world role-playing game developed by **Naked Rain**. It is roughly eight minutes of gameplay, and PS5 pre-orders opened at the same time. The release date has not changed: 15 January 2027, free to play, on PS5, PC, iOS and Android, as announced in August at Gamescom Opening Night Live.
 
 ## ANANTA release date and platforms
 
-The announcement on the [PlayStation Blog](https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/) is signed by Kun Lin, Global Publishing Lead at Naked Rain. PS5 pre-orders opened on the PlayStation Store on 8 December. On PC the game will be available through the official client and on Steam, Gematsu reports. The Italian PlayStation Store lists a PEGI 12 rating.
+The new post on the [PlayStation Blog](https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/) is signed by Kun Lin, Global Publishing Lead at Naked Rain. PS5 pre-orders opened on the PlayStation Store on 8 December. On PC the game will be available through the official client and on Steam, Gematsu reports. The Italian PlayStation Store lists a PEGI 12 rating.
 
 ## What the gameplay trailer shows
 

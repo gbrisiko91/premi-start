@@ -5,11 +5,11 @@ sommario: "ANANTA выйдет бесплатно 15 января 2027 года 
 slug: "ananta-gameplay-release-date"
 ---
 
-В ночь на 8 декабря NetEase Games опубликовала новый трейлер **ANANTA**, городской ролевой игры с открытым миром от студии **Naked Rain**. Это около восьми минут геймплея, а вместе с ними пришла и дата: 15 января 2027 года, бесплатно, на PS5, ПК, iOS и Android.
+В ночь на 8 декабря NetEase Games опубликовала новый трейлер **ANANTA**, городской ролевой игры с открытым миром от студии **Naked Rain**. Это около восьми минут геймплея, и одновременно открылся предзаказ на PS5. Дата выхода не изменилась: 15 января 2027 года, бесплатно, на PS5, ПК, iOS и Android, как было объявлено в августе на Gamescom Opening Night Live.
 
 ## ANANTA: дата выхода и платформы
 
-Анонс в [PlayStation Blog](https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/) подписал Кун Линь (Kun Lin), Global Publishing Lead в Naked Rain. Предзаказ на PS5 открылся в PlayStation Store 8 декабря. На ПК игра выйдет через официальный клиент и в Steam, сообщает Gematsu. Итальянский PlayStation Store указывает рейтинг PEGI 12.
+Новую запись в [PlayStation Blog](https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/) подписал Кун Линь (Kun Lin), Global Publishing Lead в Naked Rain. Предзаказ на PS5 открылся в PlayStation Store 8 декабря. На ПК игра выйдет через официальный клиент и в Steam, сообщает Gematsu. Итальянский PlayStation Store указывает рейтинг PEGI 12.
 
 ## Что показывает геймплейный трейлер
 

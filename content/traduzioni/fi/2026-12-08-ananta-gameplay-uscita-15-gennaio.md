@@ -5,11 +5,11 @@ sommario: "ANANTA julkaistaan ilmaiseksi 15. tammikuuta 2027 PS5:lle, PC:lle ja 
 slug: "ananta-gameplay-release-date"
 ---
 
-NetEase Games julkaisi 8. joulukuuta vastaisena yönä uuden trailerin **ANANTA**-peliin, **Naked Rainin** kehittämään kaupunkiin sijoittuvaan avoimen maailman roolipeliin. Pelikuvaa on noin kahdeksan minuuttia, ja mukana tuli julkaisupäivä: 15. tammikuuta 2027, ilmaiseksi PS5:lle, PC:lle, iOS:lle ja Androidille.
+NetEase Games julkaisi 8. joulukuuta vastaisena yönä uuden trailerin **ANANTA**-peliin, **Naked Rainin** kehittämään kaupunkiin sijoittuvaan avoimen maailman roolipeliin. Pelikuvaa on noin kahdeksan minuuttia, ja samalla avautuivat PS5-ennakkotilaukset. Julkaisupäivä pysyy samana: 15. tammikuuta 2027, ilmaiseksi PS5:lle, PC:lle, iOS:lle ja Androidille, kuten elokuussa Gamescom Opening Night Livessä kerrottiin.
 
 ## ANANTAn julkaisupäivä ja alustat
 
-[PlayStation Blogin](https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/) ilmoituksen on kirjoittanut Kun Lin, Naked Rainin Global Publishing Lead. PS5:llä ennakkotilaukset avautuivat PlayStation Storessa 8. joulukuuta. PC:llä peli julkaistaan virallisen asiakasohjelman kautta ja Steamissa, kertoo Gematsu. Italian PlayStation Store ilmoittaa ikärajaksi PEGI 12.
+[PlayStation Blogin](https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/) uuden kirjoituksen on kirjoittanut Kun Lin, Naked Rainin Global Publishing Lead. PS5:llä ennakkotilaukset avautuivat PlayStation Storessa 8. joulukuuta. PC:llä peli julkaistaan virallisen asiakasohjelman kautta ja Steamissa, kertoo Gematsu. Italian PlayStation Store ilmoittaa ikärajaksi PEGI 12.
 
 ## Mitä pelitraileri näyttää
 
