@@ -1,15 +1,17 @@
 ---
 titolo: "Marathon ilmaiseksi viikon ajan: Symbiosis tuo pysyvän PvE-tilan"
 titolo_seo: "Marathon ilmaiseksi viikon Symbiosis-päivityksen myötä"
-sommario: "Marathon on ilmainen 8.-15.12. PS5:llä, Xboxilla ja PC:llä. Kokeilu alkaa klo 20 Symbiosis-päivityksellä, joka tuo ensimmäisen pysyvän PvE-tilan."
+sommario: "Marathon on ilmainen 8.-15.12. PS5:llä, Xboxilla ja PC:llä. Kokeilu alkaa klo 22 Symbiosis-päivityksen myötä, joka tuo ensimmäisen pysyvän PvE-tilan."
 slug: "marathon-free-week-symbiosis"
 ---
 
-**Marathonia** voi pelata ilmaiseksi viikon ajan. Tänään 8. joulukuuta kello 20.00 Suomen aikaa **Bungie** julkaisee ammuntapelinsä suuren Symbiosis-päivityksen ja avaa samalla Open Play Weekin: 15. joulukuuta asti kuka tahansa voi ladata ja pelata koko pelin PS5:llä, Xbox Series X|S:llä ja PC:llä Steamin kautta.
+**Marathonia** voi pelata ilmaiseksi viikon ajan. Tänään 8. joulukuuta **Bungie** julkaisee ammuntapelinsä suuren Symbiosis-päivityksen ja avaa Open Play Weekin. Kehitystiimin mukaan ilmainen kokeilu alkaa kello 22.00 Suomen aikaa: siitä 15. joulukuuta asti kuka tahansa voi ladata ja pelata koko pelin PS5:llä, Xbox Series X|S:llä ja PC:llä Steamin kautta. Itse päivitys julkaistaan päivän mittaan, eri alustoilla eri aikaan.
 
 ## Marathon ilmaiseksi 8. ja 15. joulukuuta välillä: näin kokeilu toimii
 
-Kokeilu on väliaikainen, ja Marathon pysyy maksullisena pelinä. Viikon aikana kaikkea voi pelata, myös uutta PvE-tilaa ja tuttuja extraction-otteluita muita pelaajia vastaan. Jos ostaa pelin 15. joulukuuta jälkeen, esineet ja edistyminen säilyvät. Bungie ei ole kertonut tarkkaa päättymisaikaa, ja konsoleilla peli vaatii maksullisen verkkotilauksen.
+Kokeilu on väliaikainen, ja Marathon pysyy maksullisena pelinä. Viikon aikana kaikkea voi pelata, myös uutta PvE-tilaa ja tuttuja extraction-otteluita muita pelaajia vastaan. Jos ostaa pelin 15. joulukuuta jälkeen, esineet ja edistyminen säilyvät. Bungie ei ole kertonut tarkkaa päättymisaikaa.
+
+Muista myös tämä: PS5:llä ja Xboxilla tarvitaan silti erikseen myytävä maksullinen verkkotilaus, kuten Bungie pelin vaatimuksissa muistuttaa.
 
 Kyse ei ole ensimmäisestä kerrasta: ilmainen viikko järjestettiin jo kesäkuussa, kun Season 2 alkoi.
 

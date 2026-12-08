@@ -1,15 +1,17 @@
 ---
 titolo: "Marathon is free for a week: Symbiosis brings permanent PvE"
 titolo_seo: "Marathon free for a week with Symbiosis"
-sommario: "Marathon is free from 8 to 15 December on PS5, Xbox and PC. The trial starts at 10am PT with Symbiosis, which adds Expedition, the first permanent PvE mode."
+sommario: "Marathon is free from 8 to 15 December on PS5, Xbox and PC. The trial starts at 12pm PT with Symbiosis, which adds Expedition, the first permanent PvE mode."
 slug: "marathon-free-week-symbiosis"
 ---
 
-**Marathon** can be played for free for a week. Today, 8 December, at 10am PT (6pm GMT, 7pm in Italy) **Bungie** releases Symbiosis, the big update for its shooter, and opens Open Play Week at the same time: until 15 December anyone can download and play the full game on PS5, Xbox Series X|S and PC via Steam.
+**Marathon** can be played for free for a week. Today, 8 December, **Bungie** releases Symbiosis, the big update for its shooter, and opens Open Play Week. According to the development team, the free trial starts at 12pm PT (8pm GMT, 9pm in Italy): from then until 15 December anyone can download and play the full game on PS5, Xbox Series X|S and PC via Steam. The update itself rolls out during the day, at different times depending on the platform.
 
 ## Marathon free from 8 to 15 December: how the trial works
 
-The trial is temporary and Marathon remains a paid game. During the week you can play everything, including the new PvE mode and the usual extraction matches against other players. Anyone who buys the game after 15 December keeps their items and progress. Bungie has not given the exact closing time, and it notes that on console the game requires a paid online subscription.
+The trial is temporary and Marathon remains a paid game. During the week you can play everything, including the new PvE mode and the usual extraction matches against other players. Anyone who buys the game after 15 December keeps their items and progress. Bungie has not given the exact closing time.
+
+One thing to keep in mind: on PS5 and Xbox you still need a paid online subscription, sold separately, as Bungie notes in the game's requirements.
 
 It is not the first time: there was already a free week in June, when Season 2 launched.
 

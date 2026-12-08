@@ -1,15 +1,17 @@
 ---
 titolo: "Marathon eine Woche kostenlos: Mit Symbiosis kommt dauerhaftes PvE"
 titolo_seo: "Marathon eine Woche kostenlos mit Symbiosis"
-sommario: "Marathon ist vom 8. bis 15. Dezember auf PS5, Xbox und PC kostenlos. Der Test startet um 19 Uhr mit Symbiosis und Expedition, dem ersten dauerhaften PvE-Modus."
+sommario: "Marathon ist vom 8. bis 15. Dezember auf PS5, Xbox und PC kostenlos. Der Test startet um 21 Uhr mit Symbiosis und Expedition, dem ersten dauerhaften PvE-Modus."
 slug: "marathon-free-week-symbiosis"
 ---
 
-**Marathon** lässt sich eine Woche lang kostenlos spielen. Heute, am 8. Dezember, um 19 Uhr MEZ veröffentlicht **Bungie** Symbiosis, das große Update seines Shooters, und startet gleichzeitig die Open Play Week: Bis zum 15. Dezember kann jeder das komplette Spiel auf PS5, Xbox Series X|S und PC über Steam herunterladen und spielen.
+**Marathon** lässt sich eine Woche lang kostenlos spielen. Heute, am 8. Dezember, veröffentlicht **Bungie** Symbiosis, das große Update seines Shooters, und startet die Open Play Week. Laut dem Entwicklerteam beginnt der kostenlose Test um 21 Uhr MEZ: Ab dann und bis zum 15. Dezember kann jeder das komplette Spiel auf PS5, Xbox Series X|S und PC über Steam herunterladen und spielen. Das Update selbst erscheint im Laufe des Tages, je nach Plattform zu unterschiedlichen Zeiten.
 
 ## Marathon kostenlos vom 8. bis 15. Dezember: So funktioniert der Test
 
-Der Test ist zeitlich begrenzt, Marathon bleibt ein Kaufspiel. In dieser Woche ist alles spielbar, auch der neue PvE-Modus und die klassischen Extraction-Matches gegen andere Spieler. Wer das Spiel nach dem 15. Dezember kauft, behält Gegenstände und Fortschritt. Eine genaue Uhrzeit für das Ende hat Bungie nicht genannt, und auf Konsole braucht man laut Bungie ein kostenpflichtiges Online-Abo.
+Der Test ist zeitlich begrenzt, Marathon bleibt ein Kaufspiel. In dieser Woche ist alles spielbar, auch der neue PvE-Modus und die klassischen Extraction-Matches gegen andere Spieler. Wer das Spiel nach dem 15. Dezember kauft, behält Gegenstände und Fortschritt. Eine genaue Uhrzeit für das Ende hat Bungie nicht genannt.
+
+Wichtig: Auf PS5 und Xbox braucht man trotzdem ein kostenpflichtiges Online-Abo, das separat verkauft wird, wie Bungie in den Spielanforderungen angibt.
 
 Es ist nicht das erste Mal: Schon im Juni gab es zum Start von Season 2 eine kostenlose Woche.
 

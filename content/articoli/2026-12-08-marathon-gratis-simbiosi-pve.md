@@ -1,7 +1,7 @@
 ---
 titolo: "Marathon gratis per una settimana: con Simbiosi arriva il PvE permanente"
 titolo_seo: "Marathon gratis per una settimana con Simbiosi"
-sommario: "Marathon gratis dall'8 al 15 dicembre su PS5, Xbox e PC: la prova parte alle 19:00 con Simbiosi, che porta Spedizione, la prima modalità PvE permanente."
+sommario: "Marathon gratis dall'8 al 15 dicembre su PS5, Xbox e PC: la prova parte alle 21:00 con Simbiosi, che porta Spedizione, la prima modalità PvE permanente."
 parola_chiave: "marathon gratis"
 data: 2026-12-08
 categoria: console
@@ -13,7 +13,7 @@ verifica:
   natura: ufficiale
   fonti_primarie: 2
   fonti_indipendenti: 3
-  controllata_il: 2026-12-08T11:40+01:00
+  controllata_il: 2026-12-08T12:15+01:00
   dubbi: []
 fonti:
   - titolo: "Bungie (comunicato su Games Press) – First look: Marathon Symbiosis gameplay trailer"
@@ -22,6 +22,8 @@ fonti:
     url: "https://www.bungie.net/7/it/News/Article/futureofmarathon"
   - titolo: "Bungie – Simbiosi: settimana di gioco gratuito ed evento Crew Up"
     url: "https://www.bungie.net/7/it/News/Article/symbiosis_open_play_week_crew_up"
+  - titolo: "Marathon Development Team (X) – Open Play Week, 1 dicembre 2026"
+    url: "https://x.com/MarathonDevTeam/status/2127872771401347131"
   - titolo: "Multiplayer.it – Marathon cambia pelle l'8 dicembre con l'aggiornamento Simbiosi"
     url: "https://multiplayer.it/notizie/marathon-cambia-pelle-l8-dicembre-con-laggiornamento-simbiosi.html"
   - titolo: "PC Gamer – Bungie drops gameplay trailer for Marathon's co-op PvE roguelite mode"
@@ -30,11 +32,13 @@ fonti:
     url: "https://www.gamesradar.com/games/fps/marathon-season-2-takes-bungies-brutal-new-shooter-one-step-closer-to-pve-with-a-sponsored-survival-mode-thats-more-pvp-lite-and-a-low-risk-way-to-play/"
 ---
 
-**Marathon** si può provare gratis per una settimana. Oggi, 8 dicembre, alle 19:00 italiane **Bungie** pubblica Simbiosi, il grande aggiornamento del suo sparatutto, e nello stesso momento apre la Open Play Week: fino al 15 dicembre chiunque potrà scaricare e giocare la versione completa su PS5, Xbox Series X|S e PC tramite Steam.
+**Marathon** si può provare gratis per una settimana. Oggi, 8 dicembre, **Bungie** pubblica Simbiosi, il grande aggiornamento del suo sparatutto, e apre la Open Play Week. Secondo il team di sviluppo la prova gratuita parte alle 21:00 italiane: da quel momento e fino al 15 dicembre chiunque potrà scaricare e giocare la versione completa su PS5, Xbox Series X|S e PC tramite Steam. L'aggiornamento arriva nel corso della giornata, con tempi diversi a seconda della piattaforma.
 
 ## Marathon gratis dall'8 al 15 dicembre: come funziona la prova
 
-La prova è temporanea e Marathon resta un gioco a pagamento. Durante la settimana si gioca a tutto, compresa la nuova modalità PvE e le classiche partite di estrazione contro altri giocatori. Chi decide di comprarlo dopo il 15 dicembre conserva oggetti e progressi. Bungie non ha indicato l'ora esatta di chiusura e ricorda che su console il gioco richiede l'abbonamento online a pagamento.
+La prova è temporanea e Marathon resta un gioco a pagamento. Durante la settimana si gioca a tutto, compresa la nuova modalità PvE e le classiche partite di estrazione contro altri giocatori. Chi decide di comprarlo dopo il 15 dicembre conserva oggetti e progressi. Bungie non ha indicato l'ora esatta di chiusura.
+
+Un dettaglio da non dimenticare: su PS5 e Xbox serve comunque un abbonamento online a pagamento, venduto a parte, come ricorda Bungie nei requisiti del gioco.
 
 Non è la prima volta: una settimana gratuita c'era già stata a giugno, all'arrivo della Stagione 2.
 

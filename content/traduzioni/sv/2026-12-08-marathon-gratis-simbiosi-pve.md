@@ -1,15 +1,17 @@
 ---
 titolo: "Marathon gratis i en vecka: Symbiosis ger permanent PvE"
 titolo_seo: "Marathon gratis i en vecka med Symbiosis"
-sommario: "Marathon är gratis 8 till 15 december på PS5, Xbox och PC. Provet startar kl. 19.00 med Symbiosis och Expedition, det första permanenta PvE-läget."
+sommario: "Marathon är gratis 8 till 15 december på PS5, Xbox och PC. Provet startar kl. 21.00 med Symbiosis och Expedition, det första permanenta PvE-läget."
 slug: "marathon-free-week-symbiosis"
 ---
 
-**Marathon** går att spela gratis i en vecka. I dag, den 8 december, klockan 19.00 svensk tid släpper **Bungie** Symbiosis, den stora uppdateringen till skjutspelet, och öppnar samtidigt Open Play Week: fram till 15 december kan vem som helst ladda ner och spela hela spelet på PS5, Xbox Series X|S och PC via Steam.
+**Marathon** går att spela gratis i en vecka. I dag, den 8 december, släpper **Bungie** Symbiosis, den stora uppdateringen till skjutspelet, och öppnar Open Play Week. Enligt utvecklarteamet startar gratisprovet klockan 21.00 svensk tid: från dess och fram till 15 december kan vem som helst ladda ner och spela hela spelet på PS5, Xbox Series X|S och PC via Steam. Själva uppdateringen rullas ut under dagen, vid olika tider beroende på plattform.
 
 ## Marathon gratis 8 till 15 december: så fungerar provperioden
 
-Provperioden är tillfällig och Marathon är fortfarande ett betalspel. Under veckan går allt att spela, även det nya PvE-läget och de vanliga extraction-matcherna mot andra spelare. Den som köper spelet efter 15 december behåller föremål och framsteg. Bungie har inte angett exakt sluttid, och på konsol kräver spelet en betald onlineprenumeration.
+Provperioden är tillfällig och Marathon är fortfarande ett betalspel. Under veckan går allt att spela, även det nya PvE-läget och de vanliga extraction-matcherna mot andra spelare. Den som köper spelet efter 15 december behåller föremål och framsteg. Bungie har inte angett exakt sluttid.
+
+Tänk också på att PS5 och Xbox fortfarande kräver en betald onlineprenumeration som säljs separat, vilket Bungie skriver i spelets krav.
 
 Det är inte första gången: en gratisvecka fanns redan i juni, när Season 2 startade.
 

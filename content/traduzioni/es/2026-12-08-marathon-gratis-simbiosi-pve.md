@@ -1,15 +1,17 @@
 ---
 titolo: "Marathon gratis durante una semana: Simbiosis trae el PvE permanente"
 titolo_seo: "Marathon gratis una semana con Simbiosis"
-sommario: "Marathon es gratis del 8 al 15 de diciembre en PS5, Xbox y PC. La prueba empieza a las 19:00 con Simbiosis, que añade Expedición, el primer modo PvE permanente."
+sommario: "Marathon es gratis del 8 al 15 de diciembre en PS5, Xbox y PC. La prueba empieza a las 21:00 con Simbiosis, que añade Expedición, el primer modo PvE permanente."
 slug: "marathon-free-week-symbiosis"
 ---
 
-**Marathon** se puede jugar gratis durante una semana. Hoy, 8 de diciembre, a las 19:00 (hora peninsular española) **Bungie** lanza Simbiosis, la gran actualización de su shooter, y abre al mismo tiempo la Open Play Week: hasta el 15 de diciembre cualquiera podrá descargar y jugar la versión completa en PS5, Xbox Series X|S y PC a través de Steam.
+**Marathon** se puede jugar gratis durante una semana. Hoy, 8 de diciembre, **Bungie** lanza Simbiosis, la gran actualización de su shooter, y abre la Open Play Week. Según el equipo de desarrollo, la prueba gratuita empieza a las 21:00 (hora peninsular española): desde ese momento y hasta el 15 de diciembre cualquiera podrá descargar y jugar la versión completa en PS5, Xbox Series X|S y PC a través de Steam. La actualización llega a lo largo del día, en horarios distintos según la plataforma.
 
 ## Marathon gratis del 8 al 15 de diciembre: cómo funciona la prueba
 
-La prueba es temporal y Marathon sigue siendo un juego de pago. Durante la semana se puede jugar a todo, incluido el nuevo modo PvE y las clásicas partidas de extracción contra otros jugadores. Quien lo compre después del 15 de diciembre conserva objetos y progreso. Bungie no ha indicado la hora exacta de cierre y recuerda que en consola el juego requiere la suscripción online de pago.
+La prueba es temporal y Marathon sigue siendo un juego de pago. Durante la semana se puede jugar a todo, incluido el nuevo modo PvE y las clásicas partidas de extracción contra otros jugadores. Quien lo compre después del 15 de diciembre conserva objetos y progreso. Bungie no ha indicado la hora exacta de cierre.
+
+Un detalle importante: en PS5 y Xbox sigue haciendo falta una suscripción online de pago, que se vende por separado, como recuerda Bungie en los requisitos del juego.
 
 No es la primera vez: ya hubo una semana gratuita en junio, con la llegada de la Temporada 2.
 
