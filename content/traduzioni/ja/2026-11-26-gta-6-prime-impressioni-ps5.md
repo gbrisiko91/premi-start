@@ -3,6 +3,8 @@ titolo: "GTA 6をPS5でプレイ：圧巻の映像、移動は少し疲れる―
 titolo_seo: "GTA 6 PS5版：序盤の感想と暫定評価"
 sommario: "PS5版GTA 6を第1章の終盤までプレイ。映像は圧巻で運転や銃撃戦もGTA Vから進化したが、広すぎるマップは疲れる。暫定評価は8.5/10。"
 slug: "gta-6-ps5-first-impressions-jp"
+alt_immagine: "Grand Theft Auto VIの公式ポスター"
+crediti_immagine: "画像：Rockstar Games、GTA VI公式サイト"
 ---
 
 今回はプレスリリースの紹介ではない。**私たち自身がPS5でGTA 6をプレイし、その様子を録画した。**正確なプレイ時間は数えていないが、第1章の終わりに近づいている。第一印象を語るには十分でも、最終的な結論を出すにはまだ早い。だから今回の点数は暫定的なものだ。

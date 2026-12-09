@@ -3,6 +3,8 @@ titolo: "GTA 6 ja review bombing Metacriticissa: kohteena SoulCalibur ja Ocarina
 titolo_seo: "GTA 6 review bombing Metacriticissa: klassikot kärsivät"
 sommario: "GTA 6 review bombing: Metacriticissa kriitikoilta 99 ja käyttäjiltä 5,7, ja nyt nollat osuvat myös klassikoihin kuten SoulCaliburiin ja Ocarina of Timeen."
 slug: "gta-6-review-bombing-metacritic-klassikot"
+alt_immagine: "Grand Theft Auto VI:n virallinen juliste"
+crediti_immagine: "Kuva: Rockstar Games, GTA VI:n virallinen sivusto"
 ---
 
 **Metacriticissa** **GTA 6**:n ympärillä käyty arvosanasota on laajentunut klassikoihin. Muutaman päivän ajan rakastetut pelit, kuten Dreamcastin **SoulCalibur** ja The Legend of Zelda: Ocarina of Time, ovat saaneet vyöryttäin nollia ja yhden rivin arvosteluja, joilla ei ole mitään tekemistä itse pelin kanssa. Ilmiö huomattiin X:ssä 22.–23. marraskuuta, ja siitä ovat kertoneet Time Extension, TheGamer ja Notebookcheck.

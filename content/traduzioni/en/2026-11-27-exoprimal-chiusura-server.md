@@ -3,6 +3,8 @@ titolo: "Exoprimal is closing: Capcom will shut down the dinosaur shooter's serv
 titolo_seo: "Exoprimal shutting down: servers off in September 2027"
 sommario: "Capcom is shutting down Exoprimal: the dinosaur shooter leaves digital stores on 31 March 2027 and its servers go offline on 30 September 2027."
 slug: "exoprimal-server-shutdown"
+alt_immagine: "Official promotional image of Exoprimal"
+crediti_immagine: "Image: Capcom via Steam"
 ---
 
 **Capcom** announced on 25 November that it is shutting down **Exoprimal**, the team-based dinosaur shooter released in July 2023. The game will disappear from digital stores on 31 March 2027 and will stop working on 30 September 2027, when the servers are switched off.

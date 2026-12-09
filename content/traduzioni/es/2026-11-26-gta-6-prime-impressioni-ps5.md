@@ -3,6 +3,8 @@ titolo: "GTA 6 en PS5: primeras impresiones, espectacular pero agotador al recor
 titolo_seo: "GTA 6 PS5: primeras impresiones y nota provisional"
 sommario: "Probamos GTA 6 en PS5 casi hasta el final del primer capítulo: gráficos impresionantes, mejor conducción y tiroteos que GTA V, pero un mapa agotador. Nota: 8,5/10."
 slug: "gta-6-ps5-primeras-impresiones"
+alt_immagine: "Póster oficial de Grand Theft Auto VI"
+crediti_immagine: "Imagen: Rockstar Games, web oficial de GTA VI"
 ---
 
 Esta vez no resumimos comunicados: **hemos jugado a GTA 6** en nuestra propia PS5 y lo hemos grabado. No sabemos decir cuántas horas exactas llevamos, pero estamos casi al final del primer capítulo. Basta para formarnos una primera opinión, no para emitir un veredicto definitivo. Por eso la nota es provisional.

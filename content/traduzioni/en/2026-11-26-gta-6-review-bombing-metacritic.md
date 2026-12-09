@@ -3,6 +3,8 @@ titolo: "GTA 6 review bombing on Metacritic: SoulCalibur and Ocarina of Time in 
 titolo_seo: "GTA 6 review bombing on Metacritic: classics hit too"
 sommario: "GTA 6 review bombing: on Metacritic it has 99 from critics and 5.7 from users; now zero scores also hit classics like SoulCalibur and Ocarina of Time."
 slug: "gta-6-review-bombing-metacritic-classics"
+alt_immagine: "Official poster for Grand Theft Auto VI"
+crediti_immagine: "Image: Rockstar Games, official GTA VI website"
 ---
 
 On **Metacritic**, the ratings war around **GTA 6** has spread to the classics. For a few days now, much-loved games such as **SoulCalibur** for Dreamcast and The Legend of Zelda: Ocarina of Time have been receiving floods of zeros and one-line reviews that have nothing to do with the game. The phenomenon was spotted on X between 22 and 23 November and reported by Time Extension, TheGamer and Notebookcheck.

@@ -3,6 +3,8 @@ titolo: "GTA 6 på PS5: Första intrycken – fantastiskt snyggt men tröttsamt 
 titolo_seo: "GTA 6 PS5: Första intrycken och preliminärt betyg"
 sommario: "Vi har spelat GTA 6 på PS5 nästan till slutet av första kapitlet. Grafiken imponerar och körningen och skjutandet är bättre än i GTA V, men kartan tröttar ut. Preliminärt 8,5/10."
 slug: "gta-6-ps5-forsta-intrycken"
+alt_immagine: "Officiell affisch för Grand Theft Auto VI"
+crediti_immagine: "Bild: Rockstar Games, officiell webbplats för GTA VI"
 ---
 
 Den här gången sammanfattar vi inte pressmeddelanden: **vi har själva spelat GTA 6 på vår PS5** och spelat in allt. Exakt hur många timmar vet vi inte, men vi är nästan framme vid slutet av det första kapitlet. Det räcker för ett första intryck, inte för ett slutgiltigt omdöme. Därför är betyget preliminärt.
