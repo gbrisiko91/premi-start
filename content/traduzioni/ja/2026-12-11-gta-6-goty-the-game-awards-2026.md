@@ -5,7 +5,7 @@ sommario: "GTA 6がThe Game Awards 2026でゲーム・オブ・ザ・イヤー�
 slug: "gta-6-game-of-the-year-the-game-awards-2026"
 ---
 
-**Grand Theft Auto VI**が**The Game Awards 2026**のゲーム・オブ・ザ・イヤーに選ばれました。授賞式は12月10日にロサンゼルスで行われ、**Rockstar Games**は8部門を受賞。内訳は審査員による7部門と、ファン投票だけで決まるPlayers' Voiceです。
+**Grand Theft Auto VI**が**The Game Awards 2026**のゲーム・オブ・ザ・イヤーに選ばれました。授賞式は12月10日にロサンゼルスで行われ、**Rockstar Games**は8部門を受賞。内訳は通常部門の7部門と、一般投票のみで決まるPlayers' Voiceの1部門です。
 
 ## GTA 6の受賞部門
 

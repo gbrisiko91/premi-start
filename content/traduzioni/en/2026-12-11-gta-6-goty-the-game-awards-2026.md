@@ -5,7 +5,7 @@ sommario: "GTA 6 wins Game of the Year at The Game Awards 2026 and takes eight a
 slug: "gta-6-game-of-the-year-the-game-awards-2026"
 ---
 
-**Grand Theft Auto VI** is the Game of the Year at **The Game Awards 2026**. The ceremony took place on 10 December in Los Angeles, in the middle of the night in Italy, and **Rockstar Games** left with eight awards: seven chosen by the jury and Players' Voice, which is voted by the public alone.
+**Grand Theft Auto VI** is the Game of the Year at **The Game Awards 2026**. The ceremony took place on 10 December in Los Angeles, in the middle of the night in Italy, and **Rockstar Games** left with eight awards: seven in the regular categories and one decided exclusively by the public, Players' Voice.
 
 ## Every award GTA 6 won
 

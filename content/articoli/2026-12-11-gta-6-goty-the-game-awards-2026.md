@@ -11,7 +11,7 @@ bozza: false
 verifica:
   stato: verificata
   natura: ufficiale
-  fonti_primarie: 4
+  fonti_primarie: 5
   fonti_indipendenti: 4
   controllata_il: 2026-12-11T09:30+01:00
   dubbi: []
@@ -23,7 +23,9 @@ fonti:
   - titolo: "The Game Awards – Best Art Direction"
     url: "https://thegameawards.com/winners/best-art-direction"
   - titolo: "The Game Awards – Players' Voice"
-    url: "https://thegameawards.com/winners/players-voice"
+    url: "https://thegameawards.com/brackets/players-voice"
+  - titolo: "The Game Awards – FAQ e regolamento"
+    url: "https://thegameawards.com/faq"
   - titolo: "VGC – The Game Awards 2026: complete list of winners"
     url: "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
   - titolo: "Beebom – The Game Awards 2026 Winners List"
@@ -34,7 +36,7 @@ fonti:
     url: "https://mynintendonews.com/2026/12/11/the-game-awards-2026-winners-announced/"
 ---
 
-**Grand Theft Auto VI** è il Game of the Year dei **The Game Awards 2026**. La cerimonia si è tenuta il 10 dicembre a Los Angeles, quando in Italia era già notte fonda, e il gioco di **Rockstar Games** ne è uscito con otto premi: sette assegnati dalla giuria e il Players' Voice, votato solo dal pubblico.
+**Grand Theft Auto VI** è il Game of the Year dei **The Game Awards 2026**. La cerimonia si è tenuta il 10 dicembre a Los Angeles, quando in Italia era già notte fonda, e il gioco di **Rockstar Games** ne è uscito con otto premi: sette nelle categorie ordinarie e uno deciso esclusivamente dal pubblico, il Players' Voice.
 
 ## Tutti i premi di GTA 6
 

@@ -5,7 +5,7 @@ sommario: "GTA 6 vinner Game of the Year på The Game Awards 2026 och tar åtta 
 slug: "gta-6-game-of-the-year-the-game-awards-2026"
 ---
 
-**Grand Theft Auto VI** är årets spel på **The Game Awards 2026**. Galan hölls den 10 december i Los Angeles, mitt i natten i Europa, och **Rockstar Games** gick därifrån med åtta priser: sju från juryn och Players' Voice, som bara publiken röstar fram.
+**Grand Theft Auto VI** är årets spel på **The Game Awards 2026**. Galan hölls den 10 december i Los Angeles, mitt i natten i Europa, och **Rockstar Games** gick därifrån med åtta priser: sju i de ordinarie kategorierna och ett som avgörs enbart av publiken, Players' Voice.
 
 ## Alla priser till GTA 6
 
