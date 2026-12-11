@@ -29,14 +29,12 @@ GTA 6 tenía nueve nominaciones: ocho en las categorías del jurado y una en Pla
 
 El Game of the Year sigue otra regla: el 90 % del resultado lo decide un jurado de medios internacionales y el 10 % el público. Son dos premios distintos y este año los dos fueron para el mismo juego.
 
-Mientras escribimos, la página oficial de Players' Voice todavía no muestra al ganador. Beebom y My Nintendo News señalan a GTA 6, y VGC solo llega a ocho premios contándolo. Una lista de CBR indica en cambio Wuthering Waves: actualizaremos el artículo si la página oficial dice otra cosa.
-
 ## No es un récord
 
 Ocho premios son muchos, pero el récord sigue siendo de Clair Obscur: Expedition 33, que ganó nueve en 2025. GTA 6 fue el juego con más nominaciones, pero no superó esa cifra.
 
 ## Nuestra opinión
 
-La victoria era esperada: GTA 6 llegaba con notas altísimas y un lanzamiento enorme. En nuestras [primeras impresiones en PS5](/articoli/gta-6-prime-impressioni-ps5/) elogiamos los gráficos, la conducción y los tiroteos, pero el mapa nos pareció agotador. Hace unos días, además, Ocarina of Time volvió a superar a GTA 6 en el [ranking de Metacritic](/articoli/ocarina-of-time-metacritic-gta-6/), y en la gala se llevó la dirección artística. Para nosotros el GOTY es justo, aunque el mapa sigue siendo el punto donde el juego convence menos.
+La victoria era esperada: GTA 6 llegaba con notas altísimas y un lanzamiento enorme. En nuestras [primeras impresiones en PS5](/articoli/gta-6-prime-impressioni-ps5/) elogiamos los gráficos, la conducción y los tiroteos, pero el mapa nos pareció agotador. El 7 de diciembre, además, Ocarina of Time volvió a superar a GTA 6 en el [ranking de Metacritic](/articoli/ocarina-of-time-metacritic-gta-6/), y en la gala se llevó la dirección artística. Para nosotros el GOTY es justo, aunque el mapa sigue siendo el punto donde el juego convence menos.
 
 Los candidatos y los horarios de la noche están en nuestro artículo sobre [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/). ¿Qué juego habríais premiado vosotros?

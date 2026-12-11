@@ -29,14 +29,12 @@ GTA 6 hatte neun Nominierungen: acht in den Jury-Kategorien und eine bei Players
 
 Beim Game of the Year gilt eine andere Regel: 90 % des Ergebnisses kommen von einer Jury internationaler Medien, 10 % vom Publikum. Es sind zwei verschiedene Preise, und in diesem Jahr gingen beide an dasselbe Spiel.
 
-Die offizielle Seite von Players' Voice zeigt zum Zeitpunkt dieses Artikels noch keinen Gewinner. Beebom und My Nintendo News nennen GTA 6, und auch VGC kommt nur mit diesem Preis auf acht Auszeichnungen. Eine Liste von CBR nennt dagegen Wuthering Waves: Sollte die offizielle Seite etwas anderes zeigen, aktualisieren wir den Artikel.
-
 ## Kein Rekord
 
 Acht Preise sind viel, der Rekord gehört aber weiter Clair Obscur: Expedition 33, das 2025 neun gewann. GTA 6 war das meistnominierte Spiel, hat dieses Ergebnis aber nicht übertroffen.
 
 ## Unsere Meinung
 
-Der Sieg war erwartet: GTA 6 kam mit sehr hohen Wertungen und einem riesigen Launch. In unseren [ersten Eindrücken auf PS5](/articoli/gta-6-prime-impressioni-ps5/) haben wir Grafik, Fahren und Schießereien gelobt, die Karte aber als ermüdend empfunden. Vor ein paar Tagen ist Ocarina of Time außerdem im [Metacritic-Ranking](/articoli/ocarina-of-time-metacritic-gta-6/) wieder an GTA 6 vorbeigezogen, und bei der Verleihung holte es sich die Art Direction. Für uns geht der GOTY in Ordnung, auch wenn die Karte der Punkt bleibt, an dem das Spiel am wenigsten überzeugt.
+Der Sieg war erwartet: GTA 6 kam mit sehr hohen Wertungen und einem riesigen Launch. In unseren [ersten Eindrücken auf PS5](/articoli/gta-6-prime-impressioni-ps5/) haben wir Grafik, Fahren und Schießereien gelobt, die Karte aber als ermüdend empfunden. Am 7. Dezember ist Ocarina of Time außerdem im [Metacritic-Ranking](/articoli/ocarina-of-time-metacritic-gta-6/) wieder an GTA 6 vorbeigezogen, und bei der Verleihung holte es sich die Art Direction. Für uns geht der GOTY in Ordnung, auch wenn die Karte der Punkt bleibt, an dem das Spiel am wenigsten überzeugt.
 
 Nominierte und Zeiten des Abends stehen in unserem Artikel zu den [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/). Welches Spiel hättet ihr ausgezeichnet?

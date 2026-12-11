@@ -11,11 +11,10 @@ bozza: false
 verifica:
   stato: verificata
   natura: ufficiale
-  fonti_primarie: 3
+  fonti_primarie: 4
   fonti_indipendenti: 4
   controllata_il: 2026-12-11T09:30+01:00
-  dubbi:
-    - "Players' Voice: la pagina ufficiale non carica il vincitore; Beebom, My Nintendo News e il conteggio di VGC indicano GTA 6, CBR riporta Wuthering Waves"
+  dubbi: []
 fonti:
   - titolo: "The Game Awards – Game of the Year"
     url: "https://thegameawards.com/winners/game-of-the-year"
@@ -23,6 +22,8 @@ fonti:
     url: "https://thegameawards.com/winners/best-performance"
   - titolo: "The Game Awards – Best Art Direction"
     url: "https://thegameawards.com/winners/best-art-direction"
+  - titolo: "The Game Awards – Players' Voice"
+    url: "https://thegameawards.com/winners/players-voice"
   - titolo: "VGC – The Game Awards 2026: complete list of winners"
     url: "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
   - titolo: "Beebom – The Game Awards 2026 Winners List"
@@ -57,14 +58,12 @@ Le candidature di GTA 6 erano nove: otto nelle categorie della giuria e una nel 
 
 Il Game of the Year segue un'altra regola: conta per il 90% il voto di una giuria di testate internazionali e per il 10% quello del pubblico. Sono due riconoscimenti diversi, che quest'anno sono andati allo stesso gioco.
 
-La pagina ufficiale del Players' Voice, al momento in cui scriviamo, non mostra ancora il vincitore. Beebom e My Nintendo News indicano GTA 6, e anche VGC arriva a otto premi solo contandolo. Una lista di CBR riporta invece Wuthering Waves: aggiorneremo l'articolo se la pagina ufficiale dirà altro.
-
 ## Non è un record
 
 Otto premi sono tanti, ma il primato resta a Clair Obscur: Expedition 33, che nel 2025 ne aveva vinti nove. GTA 6 è stato il gioco con più candidature, ma non ha superato quel risultato.
 
 ## Il nostro parere
 
-La vittoria era attesa: GTA 6 arrivava da recensioni altissime e da un lancio enorme. Noi nelle [prime impressioni su PS5](/articoli/gta-6-prime-impressioni-ps5/) avevamo lodato grafica, guida e sparatorie, ma trovato faticosa la mappa. Pochi giorni fa, poi, Ocarina of Time era tornato davanti a GTA 6 nella [classifica di Metacritic](/articoli/ocarina-of-time-metacritic-gta-6/), e alla cerimonia si è preso la direzione artistica. Per noi il GOTY ci sta, anche se la mappa resta il punto in cui il gioco convince meno.
+La vittoria era attesa: GTA 6 arrivava da recensioni altissime e da un lancio enorme. Noi nelle [prime impressioni su PS5](/articoli/gta-6-prime-impressioni-ps5/) avevamo lodato grafica, guida e sparatorie, ma trovato faticosa la mappa. Il 7 dicembre, poi, Ocarina of Time era tornato davanti a GTA 6 nella [classifica di Metacritic](/articoli/ocarina-of-time-metacritic-gta-6/), e alla cerimonia si è preso la direzione artistica. Per noi il GOTY ci sta, anche se la mappa resta il punto in cui il gioco convince meno.
 
 Candidati e orari della serata sono nel nostro articolo sui [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/). Voi quale gioco avreste premiato?

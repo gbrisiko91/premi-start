@@ -29,14 +29,12 @@ GTA 6 hade nio nomineringar: åtta i juryns kategorier och en i Players' Voice. 
 
 Game of the Year följer en annan regel: 90 % av resultatet kommer från en jury av internationella medier och 10 % från publiken. Det är två olika priser, och i år gick båda till samma spel.
 
-När den här artikeln skrevs visade den officiella sidan för Players' Voice ännu ingen vinnare. Beebom och My Nintendo News anger GTA 6, och VGC kommer bara upp i åtta priser om den räknas med. En lista från CBR anger i stället Wuthering Waves: vi uppdaterar artikeln om den officiella sidan säger något annat.
-
 ## Inget rekord
 
 Åtta priser är mycket, men rekordet tillhör fortfarande Clair Obscur: Expedition 33, som vann nio 2025. GTA 6 var det mest nominerade spelet men slog inte det resultatet.
 
 ## Vår åsikt
 
-Segern var väntad: GTA 6 kom med mycket höga betyg och en enorm lansering. I våra [första intryck på PS5](/articoli/gta-6-prime-impressioni-ps5/) berömde vi grafiken, körningen och skjutandet men tyckte att kartan var tröttsam. För några dagar sedan gick Ocarina of Time dessutom om GTA 6 igen på [Metacritics lista](/articoli/ocarina-of-time-metacritic-gta-6/), och på galan tog det priset för art direction. För oss är GOTY-priset rimligt, även om kartan fortfarande är där spelet övertygar minst.
+Segern var väntad: GTA 6 kom med mycket höga betyg och en enorm lansering. I våra [första intryck på PS5](/articoli/gta-6-prime-impressioni-ps5/) berömde vi grafiken, körningen och skjutandet men tyckte att kartan var tröttsam. Den 7 december gick Ocarina of Time dessutom om GTA 6 igen på [Metacritics lista](/articoli/ocarina-of-time-metacritic-gta-6/), och på galan tog det priset för art direction. För oss är GOTY-priset rimligt, även om kartan fortfarande är där spelet övertygar minst.
 
 Nominerade och tider för kvällen finns i vår artikel om [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/). Vilket spel hade ni valt?

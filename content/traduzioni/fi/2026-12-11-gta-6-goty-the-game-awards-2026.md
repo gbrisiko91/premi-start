@@ -29,14 +29,12 @@ GTA 6:lla oli yhdeksän ehdokkuutta: kahdeksan tuomariston sarjoissa ja yksi Pla
 
 Vuoden pelin valinnassa sääntö on toinen: tuloksesta 90 % tulee kansainvälisten medioiden tuomaristolta ja 10 % yleisöltä. Kyse on kahdesta eri palkinnosta, ja tänä vuonna molemmat menivät samalle pelille.
 
-Tätä kirjoitettaessa Players' Voicen virallinen sivu ei vielä näytä voittajaa. Beebom ja My Nintendo News nimeävät GTA 6:n, ja myös VGC pääsee kahdeksaan palkintoon vain laskemalla sen mukaan. CBR:n listassa voittaja on sen sijaan Wuthering Waves: päivitämme artikkelia, jos virallinen sivu kertoo muuta.
-
 ## Ei ennätys
 
 Kahdeksan palkintoa on paljon, mutta ennätys kuuluu yhä Clair Obscur: Expedition 33:lle, joka voitti yhdeksän vuonna 2025. GTA 6 oli eniten ehdolla ollut peli, mutta se ei ylittänyt tätä tulosta.
 
 ## Meidän näkemyksemme
 
-Voitto oli odotettu: GTA 6 tuli markkinoille erittäin korkein arvosanoin ja valtavalla julkaisulla. [Ensivaikutelmissamme PS5:llä](/articoli/gta-6-prime-impressioni-ps5/) kehuimme grafiikkaa, ajamista ja ammuskelua, mutta kartta tuntui raskaalta. Muutama päivä sitten Ocarina of Time nousi myös takaisin GTA 6:n edelle [Metacriticin listalla](/articoli/ocarina-of-time-metacritic-gta-6/), ja gaalassa se vei taiteellisen suunnittelun palkinnon. Meistä vuoden pelin palkinto on ansaittu, vaikka kartta on yhä pelin heikoin kohta.
+Voitto oli odotettu: GTA 6 tuli markkinoille erittäin korkein arvosanoin ja valtavalla julkaisulla. [Ensivaikutelmissamme PS5:llä](/articoli/gta-6-prime-impressioni-ps5/) kehuimme grafiikkaa, ajamista ja ammuskelua, mutta kartta tuntui raskaalta. Joulukuun 7. päivänä Ocarina of Time nousi myös takaisin GTA 6:n edelle [Metacriticin listalla](/articoli/ocarina-of-time-metacritic-gta-6/), ja gaalassa se vei taiteellisen suunnittelun palkinnon. Meistä vuoden pelin palkinto on ansaittu, vaikka kartta on yhä pelin heikoin kohta.
 
 Ehdokkaat ja illan aikataulu löytyvät [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/) -artikkelistamme. Minkä pelin te olisitte palkinneet?
