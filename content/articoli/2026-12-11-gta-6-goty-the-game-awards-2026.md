@@ -16,7 +16,6 @@ verifica:
   controllata_il: 2026-12-11T09:30+01:00
   dubbi:
     - "Players' Voice: la pagina ufficiale non carica il vincitore; Beebom, My Nintendo News e il conteggio di VGC indicano GTA 6, CBR riporta Wuthering Waves"
-    - "Reuters non consultabile dalla redazione: discorso di Rob Nelson ed esibizione di Justice non inseriti"
 fonti:
   - titolo: "The Game Awards – Game of the Year"
     url: "https://thegameawards.com/winners/game-of-the-year"
