@@ -1,5 +1,5 @@
 ---
-titolo: "PS Plus Extra в декабре: Astro Bot возглавляет девять новых игр каталога"
+titolo: "PS Plus Extra и Premium в декабре: 9 игр с Astro Bot, 2 только для Premium"
 titolo_seo: "PS Plus Extra и Premium в декабре 2026: Astro Bot и другие"
 sommario: "PS Plus Extra и Premium в декабре 2026 года: с 15 декабря выходят Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins и ещё шесть игр."
 slug: "ps-plus-extra-december-2026-astro-bot"
@@ -23,9 +23,9 @@ slug: "ps-plus-extra-december-2026-astro-bot"
 
 Это не ежемесячные игры: декабрьские игры, входящие и в Essential, перечислены в нашей статье о [PS Plus в декабре 2026](/articoli/ps-plus-dicembre-2026-giochi/). В игры каталога можно играть, пока действует подписка Extra или Premium и пока они остаются в сервисе.
 
-## Astro Bot, игра года 2024, накануне The Game Awards
+## Astro Bot, игра года 2024
 
-Astro Bot от Team Asobi получил награду «Игра года» на The Game Awards 2024, а также призы за лучшую режиссуру, лучший экшен/приключение и лучшую семейную игру. Он попадает в каталог как раз перед церемонией 2026 года: даты и номинанты есть в нашей статье о [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/). Блог описывает игру как космическое приключение с более чем 50 планетами.
+Astro Bot от Team Asobi получил награду «Игра года» на The Game Awards 2024, а также призы за лучшую режиссуру, лучший экшен/приключение и лучшую семейную игру. В каталоге он появится 15 декабря, через пять дней после [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/), прошедшей 10 декабря. Блог описывает игру как космическое приключение с более чем 50 планетами.
 
 ## Mass Effect, Dynasty Warriors и разнообразный каталог
 
@@ -35,4 +35,4 @@ Mass Effect Legendary Edition включает одиночный контент
 
 Расписание везде разное. В США и Великобритании The Alters доступна с 9 декабря, в Японии с 10-го. LEGO Party!, Marvel Cosmic Invasion и Tales of the Shire выходят там только 22 декабря. Sony напоминает, что подборка может различаться по регионам, и советует проверить PlayStation Store в день выхода.
 
-Если вы недавно посмотрели свой [PlayStation Wrap-Up 2026](/articoli/playstation-wrap-up-2026-statistiche/), вы уже знаете, во что играли в этом году. С какой игры каталога вы начнёте?
+[PlayStation Wrap-Up 2026](/articoli/playstation-wrap-up-2026-statistiche/) уже показывает, во что вы играли в этом году. С какой игры каталога вы начнёте?

@@ -1,5 +1,5 @@
 ---
-titolo: "PS Plus Extra en diciembre: Astro Bot encabeza nueve juegos del catálogo"
+titolo: "PS Plus Extra y Premium en diciembre: 9 juegos con Astro Bot, 2 solo Premium"
 titolo_seo: "PS Plus Extra y Premium diciembre 2026: Astro Bot y más"
 sommario: "PS Plus Extra y Premium en diciembre de 2026: desde el 15 llegan Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins y seis juegos más."
 slug: "ps-plus-extra-december-2026-astro-bot"
@@ -23,9 +23,9 @@ Los miembros Premium reciben además Ratchet & Clank, la versión del juego lanz
 
 No son los juegos mensuales: los de diciembre, incluidos también en Essential, los repasamos en nuestro artículo sobre [PS Plus diciembre 2026](/articoli/ps-plus-dicembre-2026-giochi/). Los juegos del catálogo se pueden jugar mientras se mantenga la suscripción Extra o Premium y mientras sigan en el servicio.
 
-## Astro Bot, el GOTY 2024, en vísperas de The Game Awards
+## Astro Bot, el GOTY 2024
 
-Astro Bot, de Team Asobi, ganó el juego del año en The Game Awards 2024, además de los premios a mejor dirección, mejor acción/aventura y mejor juego familiar. Llega al catálogo justo cuando se acerca la edición 2026: fechas y nominados están en nuestro artículo sobre [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/). El blog lo describe como una aventura espacial con más de 50 planetas.
+Astro Bot, de Team Asobi, ganó el juego del año en The Game Awards 2024, además de los premios a mejor dirección, mejor acción/aventura y mejor juego familiar. Llega al catálogo el 15 de diciembre, cinco días después de [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/), celebrados el 10 de diciembre. El blog lo describe como una aventura espacial con más de 50 planetas.
 
 ## Mass Effect, Dynasty Warriors y un catálogo variado
 
@@ -35,4 +35,4 @@ Mass Effect Legendary Edition incluye el contenido para un jugador de la trilog�
 
 El calendario no es igual en todas partes. En Estados Unidos y Reino Unido, The Alters está disponible desde el 9 de diciembre, y en Japón desde el 10. LEGO Party!, Marvel Cosmic Invasion y Tales of the Shire llegan allí el 22 de diciembre. Sony recuerda que la selección puede variar según la región y aconseja revisar la PlayStation Store el día del lanzamiento.
 
-Si acabáis de ver vuestro [PlayStation Wrap-Up 2026](/articoli/playstation-wrap-up-2026-statistiche/), ya sabéis a qué habéis jugado este año. ¿Con qué juego del catálogo empezaréis?
+El [PlayStation Wrap-Up 2026](/articoli/playstation-wrap-up-2026-statistiche/) ya muestra a qué habéis jugado este año. ¿Con qué juego del catálogo empezaréis?

@@ -1,5 +1,5 @@
 ---
-titolo: "PS Plus Extra i desember: Astro Bot leder an blant ni nye katalogspill"
+titolo: "PS Plus Extra og Premium i desember: 9 spill med Astro Bot, 2 bare for Premium"
 titolo_seo: "PS Plus Extra og Premium desember 2026: Astro Bot og mer"
 sommario: "PS Plus Extra og Premium i desember 2026: fra 15. desember kommer Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins og seks andre spill."
 slug: "ps-plus-extra-december-2026-astro-bot"
@@ -23,9 +23,9 @@ Premium-medlemmer får i tillegg Ratchet & Clank, versjonen av spillet som oppri
 
 Dette er ikke de månedlige spillene: desembertitlene, som også følger med Essential, står i artikkelen vår om [PS Plus desember 2026](/articoli/ps-plus-dicembre-2026-giochi/). Katalogspillene kan spilles så lenge du har Extra eller Premium og så lenge de ligger i tjenesten.
 
-## Astro Bot, årets spill 2024, rett før Game Awards
+## Astro Bot, årets spill 2024
 
-Astro Bot fra Team Asobi vant årets spill under The Game Awards 2024, i tillegg til prisene for beste regi, beste action/eventyr og beste familiespill. Det kommer til katalogen akkurat når 2026-utgaven nærmer seg: tider og nominerte står i artikkelen vår om [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/). Bloggen beskriver det som et romeventyr med over 50 planeter.
+Astro Bot fra Team Asobi vant årets spill under The Game Awards 2024, i tillegg til prisene for beste regi, beste action/eventyr og beste familiespill. Det kommer til katalogen 15. desember, fem dager etter [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/) 10. desember. Bloggen beskriver det som et romeventyr med over 50 planeter.
 
 ## Mass Effect, Dynasty Warriors og en variert katalog
 
@@ -35,4 +35,4 @@ Mass Effect Legendary Edition inneholder enspillerinnholdet i den opprinnelige t
 
 Tidsplanen er ikke lik overalt. I USA og Storbritannia har The Alters vært tilgjengelig siden 9. desember, og i Japan siden 10. LEGO Party!, Marvel Cosmic Invasion og Tales of the Shire kommer der først 22. desember. Sony påpeker at utvalget kan variere mellom regioner og anbefaler å sjekke PlayStation Store på lanseringsdagen.
 
-Har du nettopp sett din [PlayStation Wrap-Up 2026](/articoli/playstation-wrap-up-2026-statistiche/), vet du allerede hva du har spilt i år. Hvilket katalogspill starter du med?
+[PlayStation Wrap-Up 2026](/articoli/playstation-wrap-up-2026-statistiche/) viser allerede hva du har spilt i år. Hvilket katalogspill starter du med?

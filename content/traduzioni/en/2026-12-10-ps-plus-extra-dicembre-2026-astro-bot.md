@@ -1,5 +1,5 @@
 ---
-titolo: "PS Plus Extra in December: Astro Bot leads nine new catalog games"
+titolo: "PS Plus Extra and Premium in December: 9 games led by Astro Bot, 2 Premium-only"
 titolo_seo: "PS Plus Extra and Premium December 2026: Astro Bot and more"
 sommario: "PS Plus Extra and Premium for December 2026: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and six more games, with dates by region."
 slug: "ps-plus-extra-december-2026-astro-bot"
@@ -23,9 +23,9 @@ Premium members also get Ratchet & Clank, the version of the game first released
 
 These are not the Monthly Games: December's picks, which also come with Essential, are listed in our article on [PS Plus December 2026](/articoli/ps-plus-dicembre-2026-giochi/). Catalog games stay playable while you keep an Extra or Premium subscription and while they remain in the service.
 
-## Astro Bot, the 2024 GOTY, on the eve of The Game Awards
+## Astro Bot, the 2024 GOTY
 
-Team Asobi's Astro Bot won Game of the Year at The Game Awards 2024, along with Best Game Direction, Best Action/Adventure and Best Family. It joins the catalog just as the 2026 show approaches: dates and nominees are in our article on [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/). The blog describes it as a space adventure with more than 50 planets to explore.
+Team Asobi's Astro Bot won Game of the Year at The Game Awards 2024, along with Best Game Direction, Best Action/Adventure and Best Family. It joins the catalog on 15 December, five days after [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/) on 10 December. The blog describes it as a space adventure with more than 50 planets to explore.
 
 ## Mass Effect, Dynasty Warriors and a varied catalog
 
@@ -35,4 +35,4 @@ Mass Effect Legendary Edition includes the original trilogy's single-player cont
 
 The schedule is not the same everywhere. In the US and the UK, The Alters has been available since 9 December, and in Japan since 10 December. LEGO Party!, Marvel Cosmic Invasion and Tales of the Shire arrive on 22 December in those three countries. The other games follow the general 15 December date. Sony notes that lineups can vary by region and suggests checking the PlayStation Store on release day.
 
-If you have just looked at your [PlayStation Wrap-Up 2026](/articoli/playstation-wrap-up-2026-statistiche/), you already know what you played this year. Which catalog game will you start with?
+The [PlayStation Wrap-Up 2026](/articoli/playstation-wrap-up-2026-statistiche/) already shows what you played this year. Which catalog game will you start with?

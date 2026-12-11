@@ -1,5 +1,5 @@
 ---
-titolo: "PS Plus Extra di dicembre: Astro Bot guida i nove giochi del catalogo"
+titolo: "PS Plus Extra e Premium a dicembre: 9 giochi con Astro Bot, 2 solo Premium"
 titolo_seo: "PS Plus Extra e Premium dicembre 2026: Astro Bot e gli altri"
 sommario: "PS Plus Extra e Premium dicembre 2026: dal 15 dicembre arrivano Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins e altri sei giochi."
 parola_chiave: "ps plus extra dicembre 2026"
@@ -28,7 +28,7 @@ fonti:
     url: "https://gamingbolt.com/astro-bot-dynasty-warriors-origins-and-more-coming-to-ps-plus-extra-premium-in-december"
 ---
 
-Il gioco dell'anno 2024 entra in **PlayStation Plus**. Sony ha annunciato ieri sul PlayStation Blog i giochi di dicembre per gli abbonati **Extra e Premium**: in testa c'è **Astro Bot**, seguito da Mass Effect Legendary Edition e Dynasty Warriors: Origins. In Italia la line-up arriva martedì 15 dicembre.
+Il gioco dell'anno 2024 entra in **PlayStation Plus**. Sony ha annunciato il 9 dicembre sul PlayStation Blog i giochi di dicembre per gli abbonati **Extra e Premium**: in testa c'è **Astro Bot**, seguito da Mass Effect Legendary Edition e Dynasty Warriors: Origins. In Italia la line-up arriva martedì 15 dicembre.
 
 ## I giochi di PS Plus Extra e Premium di dicembre
 
@@ -46,9 +46,9 @@ Gli abbonati Premium ricevono anche Ratchet & Clank, la versione del gioco uscit
 
 Non sono i giochi mensili: quelli di dicembre, inclusi anche nel piano Essential, li abbiamo elencati nell'articolo su [PS Plus dicembre 2026](/articoli/ps-plus-dicembre-2026-giochi/). I titoli del catalogo si giocano finché si ha l'abbonamento Extra o Premium e finché restano nel servizio.
 
-## Astro Bot, il GOTY 2024 alla vigilia dei Game Awards
+## Astro Bot, il GOTY 2024
 
-Astro Bot di Team Asobi ha vinto il Game of the Year ai The Game Awards 2024, insieme ai premi per la miglior regia, il miglior gioco action/adventure e il miglior gioco per famiglie. Arriva nel catalogo proprio mentre si avvicina l'edizione 2026: le date e i candidati sono nel nostro articolo sui [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/). Il blog lo descrive come un'avventura spaziale con oltre 50 pianeti da esplorare.
+Astro Bot di Team Asobi ha vinto il Game of the Year ai The Game Awards 2024, insieme ai premi per la miglior regia, il miglior gioco action/adventure e il miglior gioco per famiglie. Entra nel catalogo il 15 dicembre, cinque giorni dopo i [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/) del 10 dicembre. Il blog lo descrive come un'avventura spaziale con oltre 50 pianeti da esplorare.
 
 ## Mass Effect, Dynasty Warriors e un catalogo vario
 
@@ -58,4 +58,4 @@ Mass Effect Legendary Edition contiene la trilogia originale con i contenuti per
 
 Il calendario non è uguale ovunque. Secondo il blog internazionale, negli Stati Uniti e nel Regno Unito The Alters è disponibile dal 9 dicembre e in Giappone dal 10. LEGO Party!, Marvel Cosmic Invasion e Tales of the Shire arrivano invece il 22 dicembre in quei tre paesi. Sony ricorda che la line-up può cambiare da regione a regione e consiglia di controllare il PlayStation Store il giorno dell'uscita.
 
-Chi ha guardato da poco il proprio [PlayStation Wrap-Up 2026](/articoli/playstation-wrap-up-2026-statistiche/) ha già un'idea di cosa ha giocato quest'anno. Voi da quale gioco del catalogo partirete il 15 dicembre?
+Il [PlayStation Wrap-Up 2026](/articoli/playstation-wrap-up-2026-statistiche/), disponibile in Italia dal 9 dicembre, mostra già cosa avete giocato quest'anno. Voi da quale gioco del catalogo partirete il 15 dicembre?

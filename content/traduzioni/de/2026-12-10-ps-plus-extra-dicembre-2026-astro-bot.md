@@ -1,5 +1,5 @@
 ---
-titolo: "PS Plus Extra im Dezember: Astro Bot führt neun neue Katalogspiele an"
+titolo: "PS Plus Extra und Premium im Dezember: 9 Spiele mit Astro Bot, 2 nur für Premium"
 titolo_seo: "PS Plus Extra und Premium Dezember 2026: Astro Bot und mehr"
 sommario: "PS Plus Extra und Premium im Dezember 2026: Ab dem 15. Dezember kommen Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins und sechs weitere."
 slug: "ps-plus-extra-december-2026-astro-bot"
@@ -23,9 +23,9 @@ Premium-Mitglieder erhalten außerdem Ratchet & Clank, die Fassung des ursprüng
 
 Das sind nicht die monatlichen Spiele: Die Dezember-Titel, die auch Essential enthält, stehen in unserem Artikel zu [PS Plus Dezember 2026](/articoli/ps-plus-dicembre-2026-giochi/). Katalogspiele bleiben spielbar, solange man Extra oder Premium abonniert hat und sie im Dienst bleiben.
 
-## Astro Bot, das Spiel des Jahres 2024, kurz vor den Game Awards
+## Astro Bot, das Spiel des Jahres 2024
 
-Astro Bot von Team Asobi hat bei den The Game Awards 2024 den Preis für das Spiel des Jahres gewonnen, dazu die Preise für die beste Spielregie, das beste Action-Adventure und das beste Familienspiel. Es kommt in den Katalog, während die Ausgabe 2026 näher rückt: Termine und Nominierte stehen in unserem Artikel zu den [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/). Der Blog beschreibt es als Weltraumabenteuer mit über 50 Planeten.
+Astro Bot von Team Asobi hat bei den The Game Awards 2024 den Preis für das Spiel des Jahres gewonnen, dazu die Preise für die beste Spielregie, das beste Action-Adventure und das beste Familienspiel. Es kommt am 15. Dezember in den Katalog, fünf Tage nach den [The Game Awards 2026](/articoli/the-game-awards-2026-trailer-orari/) vom 10. Dezember. Der Blog beschreibt es als Weltraumabenteuer mit über 50 Planeten.
 
 ## Mass Effect, Dynasty Warriors und ein vielseitiger Katalog
 
@@ -35,4 +35,4 @@ Mass Effect Legendary Edition enthält die Einzelspielerinhalte der Original-Tri
 
 Der Zeitplan ist nicht überall gleich. In den USA und Großbritannien ist The Alters seit dem 9. Dezember verfügbar, in Japan seit dem 10. LEGO Party!, Marvel Cosmic Invasion und Tales of the Shire kommen dort erst am 22. Dezember. Sony weist darauf hin, dass sich das Lineup je nach Region unterscheiden kann, und empfiehlt, am Erscheinungstag im PlayStation Store nachzusehen.
 
-Wer gerade seinen [PlayStation Wrap-Up 2026](/articoli/playstation-wrap-up-2026-statistiche/) angesehen hat, weiß schon, was er dieses Jahr gespielt hat. Mit welchem Katalogspiel fangt ihr an?
+Der [PlayStation Wrap-Up 2026](/articoli/playstation-wrap-up-2026-statistiche/) zeigt schon, was ihr dieses Jahr gespielt habt. Mit welchem Katalogspiel fangt ihr an?
