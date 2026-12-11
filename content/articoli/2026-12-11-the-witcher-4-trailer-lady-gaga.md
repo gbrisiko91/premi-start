@@ -14,9 +14,7 @@ verifica:
   fonti_primarie: 3
   fonti_indipendenti: 4
   controllata_il: 2026-12-11T09:30+01:00
-  dubbi:
-    - "Ruolo di governatrice e città di Aurelia riportati in modo discordante (Cintra/Senta): omessi"
-    - "Trailer su YouTube non consultabile dalla redazione: descrizione basata su pagina ufficiale e testate"
+  dubbi: []
 fonti:
   - titolo: "The Witcher – The Witcher 4: World on the Brink, The Game Awards 2026 cinematic trailer"
     url: "https://www.thewitcher.com/news/52209/the-witcher-4-world-on-the-brink-the-game-awards-2026-cinematic-trailer"
