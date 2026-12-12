@@ -7,7 +7,7 @@ slug: "skull-and-bones-deluxe-free-epic-games-store"
 
 **Epic Games Store** gir bort **Skull and Bones Deluxe Edition**, piratspillet fra **Ubisoft**, til alle som henter det på PC innen torsdag 17. desember 2026 kl. 17.00 norsk tid. Det er det første mysteriespillet i julesalget, som startet 10. desember.
 
-Når du har hentet spillet, blir det værende i biblioteket på kontoen, så dette er ikke en tidsbegrenset prøveversjon. Kampanjen gjelder Deluxe Edition og bare PC-versjonen for Windows, konsollene er ikke med.
+Når du har hentet spillet, blir det værende i biblioteket på kontoen, så dette er ikke en tidsbegrenset prøveversjon. Kampanjen gjelder Deluxe Edition og bare PC-versjonen for Windows, konsollene er ikke med. Ifølge Bricksub, som sjekker tilbudet land for land, og den russiske tilbudssiden Pepper.ru er gaven ikke tilgjengelig i Russland; den offisielle butikksiden oppgir ingen regionale begrensninger.
 
 ## Hva Deluxe Edition inneholder
 
@@ -24,7 +24,7 @@ Den må ikke forveksles med Premium Edition, som Epic selger separat, og som i t
 ## Slik henter du Skull and Bones gratis
 
 1. Logg inn på Epic Games-kontoen din, på nettsiden eller i launcheren.
-2. Åpne siden for Skull and Bones Deluxe Edition i butikken.
+2. Åpne den [offisielle siden for Skull and Bones Deluxe Edition](https://store.epicgames.com/no/p/skull-and-bones--deluxe-edition) i Epic Games Store.
 3. Sjekk at prisen er null.
 4. Trykk på Hent og fullfør den gratis bestillingen.
 5. Sjekk at spillet vises i biblioteket.

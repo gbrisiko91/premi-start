@@ -7,7 +7,7 @@ slug: "skull-and-bones-deluxe-free-epic-games-store"
 
 **Epic Games Store** regala **Skull and Bones Deluxe Edition**, el juego de piratas de **Ubisoft**, a quien lo canjee en PC antes del jueves 17 de diciembre de 2026 a las 17:00, hora peninsular española (16:00 UTC). Es el primer juego misterioso de las rebajas navideñas, que empezaron el 10 de diciembre.
 
-Una vez canjeado, el juego se queda en la biblioteca de la cuenta, así que no es una prueba temporal. La promoción incluye la Deluxe Edition y solo la versión para PC con Windows; las consolas quedan fuera.
+Una vez canjeado, el juego se queda en la biblioteca de la cuenta, así que no es una prueba temporal. La promoción incluye la Deluxe Edition y solo la versión para PC con Windows; las consolas quedan fuera. Según Bricksub, que comprueba la oferta país por país, y la web rusa de ofertas Pepper.ru, el regalo no está disponible en Rusia; la ficha oficial no indica restricciones territoriales.
 
 ## Qué incluye la Deluxe Edition
 
@@ -24,7 +24,7 @@ No hay que confundirla con la Premium Edition, que Epic vende aparte y que añad
 ## Cómo conseguir Skull and Bones gratis
 
 1. Iniciad sesión en vuestra cuenta de Epic Games, en la web o en el launcher.
-2. Abrid la página de Skull and Bones Deluxe Edition en la tienda.
+2. Abrid la [página oficial de Skull and Bones Deluxe Edition](https://store.epicgames.com/es-ES/p/skull-and-bones--deluxe-edition) en Epic Games Store.
 3. Comprobad que el precio es cero.
 4. Pulsad Obtener y completad el pedido gratuito.
 5. Comprobad que el juego aparece en la biblioteca.

@@ -7,7 +7,7 @@ slug: "skull-and-bones-deluxe-free-epic-games-store"
 
 The **Epic Games Store** is giving away **Skull and Bones Deluxe Edition**, the pirate game from **Ubisoft**, to anyone who claims it on PC by Thursday 17 December 2026 at 16:00 UTC (8:00 PT, 11:00 ET, 16:00 GMT). It is the first mystery game of the holiday sale, which started on 10 December.
 
-Once claimed, the game stays in your account library, so this is not a time-limited trial. The promotion covers the Deluxe Edition and only the Windows PC version; console versions are not included.
+Once claimed, the game stays in your account library, so this is not a time-limited trial. The promotion covers the Deluxe Edition and only the Windows PC version; console versions are not included. According to Bricksub, which checks the offer country by country, and the Russian deals site Pepper.ru, the giveaway is not available in Russia; the official store page does not list any regional restrictions.
 
 ## What the Deluxe Edition includes
 
@@ -24,7 +24,7 @@ It should not be confused with the Premium Edition, which Epic sells separately 
 ## How to claim Skull and Bones for free
 
 1. Sign in to your Epic Games account, on the website or in the launcher.
-2. Open the Skull and Bones Deluxe Edition page in the store.
+2. Open the [official Skull and Bones Deluxe Edition page](https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition) on the Epic Games Store.
 3. Check that the price is zero.
 4. Click Get and complete the free order.
 5. Check that the game appears in your library.

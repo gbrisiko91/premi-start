@@ -7,7 +7,7 @@ slug: "skull-and-bones-deluxe-free-epic-games-store"
 
 **Epic Games Store** jakaa **Ubisoftin** merirosvopeliä **Skull and Bones Deluxe Edition** ilmaiseksi kaikille, jotka lunastavat sen PC:lle torstaihin 17. joulukuuta 2026 klo 18.00 mennessä Suomen aikaa. Se on joulualennusten ensimmäinen mysteeripeli, ja alennukset alkoivat 10. joulukuuta.
 
-Lunastettu peli jää tilin kirjastoon, joten kyse ei ole määräaikaisesta kokeiluversiosta. Tarjous koskee Deluxe Editionia ja vain Windows-PC:n versiota, konsolit eivät ole mukana.
+Lunastettu peli jää tilin kirjastoon, joten kyse ei ole määräaikaisesta kokeiluversiosta. Tarjous koskee Deluxe Editionia ja vain Windows-PC:n versiota, konsolit eivät ole mukana. Tarjousta maittain seuraavan Bricksubin ja venäläisen tarjoussivuston Pepper.ru:n mukaan lahja ei ole saatavilla Venäjällä; virallisella kauppasivulla ei mainita alueellisia rajoituksia.
 
 ## Mitä Deluxe Edition sisältää
 
@@ -24,7 +24,7 @@ Sitä ei pidä sekoittaa Premium Editioniin, jota Epic myy erikseen ja jossa on 
 ## Näin lunastat Skull and Bonesin ilmaiseksi
 
 1. Kirjaudu Epic Games -tilillesi verkkosivulla tai launcherissa.
-2. Avaa kaupassa Skull and Bones Deluxe Editionin sivu.
+2. Avaa Epic Games Storessa [Skull and Bones Deluxe Editionin virallinen sivu](https://store.epicgames.com/fi/p/skull-and-bones--deluxe-edition).
 3. Tarkista, että hinta on nolla.
 4. Valitse Hanki ja viimeistele ilmainen tilaus.
 5. Tarkista, että peli näkyy kirjastossasi.

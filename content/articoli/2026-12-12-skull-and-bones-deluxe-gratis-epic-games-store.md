@@ -12,8 +12,8 @@ verifica:
   stato: verificata
   natura: ufficiale
   fonti_primarie: 3
-  fonti_indipendenti: 4
-  controllata_il: 2026-12-12T08:45+01:00
+  fonti_indipendenti: 6
+  controllata_il: 2026-12-12T09:00+01:00
   dubbi: []
 fonti:
   - titolo: "Epic Games Store – Skull and Bones Deluxe Edition"
@@ -28,13 +28,17 @@ fonti:
     url: "https://www.notebookcheck.net/Epic-Games-Store-starts-countdown-to-second-mystery-free-game-of-2026-holiday-season.1474298.0.html"
   - titolo: "KeenGamer – Skull and Bones Deluxe Edition is free to keep on Epic Games Store"
     url: "https://www.keengamer.com/articles/news/deal-ubisofts-quadruple-a-skull-and-bones-deluxe-edition-is-free-to-keep-on-epic-games-store/"
+  - titolo: "Bricksub – Skull and Bones Deluxe Edition: disponibilità per paese"
+    url: "https://bricksub.com/en/d/skull-and-bones-deluxe-edition/"
+  - titolo: "Pepper.ru – [PC] Skull and Bones Deluxe Edition (не для RU-региона)"
+    url: "https://www.pepper.ru/deals/pc-skull-and-bones-deluxe-710744"
   - titolo: "Multiplayer.it – Skull and Bones è il gioco gratis dell'Epic Games Store del 10 dicembre"
     url: "https://multiplayer.it/notizie/skull-and-bones-gioco-gratis-epic-games-store-10-dicembre-2026.html"
 ---
 
 **Epic Games Store** regala **Skull and Bones Deluxe Edition**, il gioco di pirati di **Ubisoft**, a chi lo riscatta su PC entro giovedì 17 dicembre 2026 alle 17:00 italiane (16:00 UTC). È il primo gioco misterioso delle offerte natalizie, partite il 10 dicembre.
 
-Una volta riscattato, il gioco resta nella libreria dell'account: non si tratta quindi di una prova a tempo. La promozione riguarda l'edizione Deluxe e solo la versione PC per Windows, le console sono escluse.
+Una volta riscattato, il gioco resta nella libreria dell'account: non si tratta quindi di una prova a tempo. La promozione riguarda l'edizione Deluxe e solo la versione PC per Windows, le console sono escluse. Secondo Bricksub, che controlla l'offerta paese per paese, e il sito di offerte russo Pepper.ru, il regalo non è disponibile in Russia; la scheda ufficiale non indica limitazioni territoriali.
 
 ## Cosa include la Deluxe Edition
 
@@ -51,7 +55,7 @@ Non va confusa con la Premium Edition, che Epic vende a parte e che aggiunge ski
 ## Come riscattare Skull and Bones gratis
 
 1. Accedete al vostro account Epic Games, dal sito o dal launcher.
-2. Aprite la pagina di Skull and Bones Deluxe Edition sullo store.
+2. Aprite la [pagina ufficiale di Skull and Bones Deluxe Edition](https://store.epicgames.com/it/p/skull-and-bones--deluxe-edition) su Epic Games Store.
 3. Controllate che il prezzo sia zero.
 4. Premete Ottieni e completate l'ordine gratuito.
 5. Verificate che il gioco compaia nella libreria.
