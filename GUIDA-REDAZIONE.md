@@ -75,12 +75,20 @@ Parti dalla **parola chiave principale**: la frase che un lettore italiano scriv
 ## 4. Come scrivere e verificare
 
 - Lingua italiana, tono diretto e informato, da appassionati per appassionati. Testo giornalistico naturale.
-- **Scrivi sempre con parole tue.** Al massimo una citazione breve (meno di 15 parole) tra virgolette, attribuita, letta davvero in una fonte e tradotta fedelmente.
+- **Scrivi sempre con parole tue.** Al massimo una citazione breve (meno di 15 parole) tra virgolette, attribuita, letta davvero in una fonte e tradotta fedelmente. Per le interviste originali si applica esclusivamente la disposizione specifica qui sotto.
 - **Verifica del fatto principale**: serve **una fonte primaria verificabile** (annuncio, comunicato, documento, post dell'autore, dichiarazione diretta) oppure **due fonti indipendenti** attendibili. Più testate che riprendono la stessa fonte non sono fonti indipendenti. **Se il fatto principale non è confermato, l'articolo non è pronto.**
 - Verifica nomi, date (data dell'evento, non dell'articolo che lo riporta), orari con conversione in ora italiana, piattaforme, prezzi, numeri e citazioni.
 - **Dettagli secondari non verificabili** (statistiche di contorno, biografie non indispensabili, deduzioni, valutazioni come "nessun indie", dubbi su regolamenti): eliminali, mantenendo l'articolo accurato e completo. Non lasciarli nel testo con una nota.
 - Distingui fatti, dichiarazioni, opinioni e indiscrezioni. Le indiscrezioni non diventano annunci: "secondo...", fonte attribuita dal titolo o dal primo paragrafo, assenza di conferma ufficiale dichiarata. Sono sempre in **revisione umana** (§6).
 - Il materiale fornito direttamente da uno sviluppatore è fonte primaria, con attribuzione precisa. Non chiamarlo "intervista" se non esistono domande e risposte raccolte davvero.
+- **Interviste originali raccolte dalla redazione.** Il limite delle citazioni brevi resta valido per i materiali provenienti da fonti esterne. È ammessa la pubblicazione integrale delle domande poste e delle risposte raccolte direttamente da Soffia Cartuccia, solo alle seguenti condizioni:
+  - consenso scritto, verificabile e specifico dell'intervistato alla pubblicazione integrale, con evidenza conservata nel registro privato; traduzioni, estratti social e altri riutilizzi richiedono un perimetro di autorizzazione che li comprenda;
+  - conservazione della fonte originale e confronto documentato tra originale e versione destinata alla pubblicazione; domande, risposte e testo redazionale devono essere chiaramente distinguibili;
+  - fedeltà delle dichiarazioni: sono consentiti interventi di impaginazione non semantici; eventuali correzioni testuali devono essere tracciate e approvate da Gianmarco e, se riguardano le parole dell'intervistato, concordate con quest'ultimo. Vietati aggiunte, tagli fuorvianti e parafrasi presentate come citazioni;
+  - le traduzioni autorizzate mantengono significato, attribuzione, tono e grado di certezza delle dichiarazioni; gli estratti e le citazioni in evidenza riproducono fedelmente passaggi dell'intervista senza alterarne il contesto;
+  - distinzione tra dichiarazioni dell'intervistato e fatti verificati dalla redazione; eventuale supporto dell'IA alla preparazione delle risposte, se dichiarato e rilevante, è indicato con trasparenza;
+  - verifica dei diritti di terzi e degli aspetti relativi a dati personali, diffamazione e diritto d'autore; in caso di dubbio rilevante non risolto, sospendere la pubblicazione del contenuto interessato e sottoporlo a revisione;
+  - le interviste restano in **REVISIONE UMANA** (§6), fuori dal flusso automatico, e sono pubblicabili solo dopo i controlli previsti e l'autorizzazione esplicita di Gianmarco. Il consenso dell'intervistato non equivale all'approvazione editoriale.
 - Non inventare recensioni, prove dirette, interviste, esperienze o dichiarazioni personali di Gianmarco Buono.
 
 **Scrivi come una persona, non come un'IA** (regole della skill Humanizer):
@@ -88,12 +96,12 @@ Parti dalla **parola chiave principale**: la frase che un lettore italiano scriv
 - niente frasi di chiusura che ripetono o "commentano" il punto ("Il messaggio è chiaro", "Resta da vedere"), niente frasi a effetto di una riga;
 - niente aperture di lancio ("Va detto chiaramente:", "Ecco tutto quello che c'è da sapere") e niente gonfiature ("un momento storico", "dato impressionante");
 - niente elenchi di tre cose messi lì per ritmo;
-- niente lineette (— o –) nel testo: virgole, punti, due punti o parentesi;
+- niente lineette (— o –) nel testo: virgole, punti, due punti o parentesi. Fanno eccezione i titoli ufficiali delle opere, i nomi propri e le dichiarazioni originali riportate fedelmente; la regola resta invariata per la prosa redazionale;
 - negli elenchi puntati niente etichette in grassetto con i due punti;
 - verbi semplici ("è", "ha") invece di "rappresenta", "si configura come", "vanta";
 - frasi di lunghezza varia, qualche reazione da appassionato quando ci sta (senza inventare opinioni sui fatti).
 
-**Revisione finale con la skill Humanizer** (`anthropic-skills:humanizer`, modalità file) su ogni articolo e didascalia Instagram. Cambia solo la prosa: YAML, link, dati, numeri, date, nomi e citazioni restano identici. Poi ricontrolla che nessun fatto sia cambiato o sparito e che non siano stati aggiunti dettagli senza fonte. Se la skill non è disponibile, revisione manuale con le regole qui sopra, indicata nel riepilogo.
+**Revisione finale con la skill Humanizer** (`anthropic-skills:humanizer`, modalità file) su ogni articolo e didascalia Instagram. Cambia solo la prosa redazionale: YAML, link, dati, numeri, date, nomi e citazioni restano identici. Nelle interviste originali, domande e risposte sono escluse dalla riscrittura Humanizer; eventuali correzioni seguono la disposizione sulle interviste di questo paragrafo. Poi ricontrolla che nessun fatto sia cambiato o sparito e che non siano stati aggiunti dettagli senza fonte. Se la skill non è disponibile, revisione manuale con le regole qui sopra, indicata nel riepilogo.
 
 **Struttura flessibile**: apri con il fatto principale verificato, sottotitoli solo quando servono.
 
@@ -120,11 +128,26 @@ Gianmarco vuole immagini reali negli articoli, ma **solo se il permesso è verif
    Le voci nel registro tecnico le aggiunge solo una PR tecnica revisionata, dopo che la redazione ha verificato il permesso. Il documento del permesso resta nel registro privato del Progetto (`diritti/registro-autorizzazioni.md`).
 4. Rockstar Games / Take-Two: nessuna immagine finché non arriva un'autorizzazione scritta. La loro policy esclude la "digital publishing".
 
-**Mai**, anche se ufficiali e con i crediti, finché non sono nel registro: asset Steam, immagini delle pagine promozionali o degli store di editori e piattaforme, og:image di blog ufficiali. **Mai in nessun caso**: immagini di altre testate o di siti di fan, Google Immagini, Pinterest, social; foto di persone reali; immagini legate a tragedie o cronaca; leak; volantini o immagini non libere prese da Wikipedia; immagini generate con l'IA; artwork di un altro gioco della serie.
+**Mai**, anche se ufficiali e con i crediti, finché non sono nel registro: asset Steam, immagini delle pagine promozionali o degli store di editori e piattaforme, og:image di blog ufficiali. **Mai in nessun caso**: immagini di altre testate o di siti di fan, Google Immagini, Pinterest, social; foto di persone reali; immagini legate a tragedie o cronaca; leak; volantini o immagini non libere prese da Wikipedia; immagini generate con l'IA (salvo la sola eccezione documentale disciplinata qui sotto); artwork di un altro gioco della serie.
 
 **Immagini nel corpo degli articoli e delle traduzioni:** il registro tecnico di questa versione copre solo le copertine. Non inserire immagini Markdown, immagini HTML o poster video nei contenuti destinati al flusso automatico, anche quando il loro URL è nel registro. G11 richiede una revisione manuale dei diritti per questi casi; prima del merge manuale verificare permesso, ambito, licenza, attribuzione e condizioni. Un normale link a una fonte non è un'immagine incorporata.
 
-**Social e Instagram**: il registro non copre automaticamente i social. Nei caroselli e nelle storie usa una foto reale solo se la voce del registro comprende l'ambito `social`. Altrimenti usa le grafiche senza foto.
+**Eccezione documentale: opere direttamente oggetto di approfondimento.** Il divieto di immagini generate con l'IA per illustrare articoli, da chiunque siano prodotte, resta valido. È ammessa soltanto la riproduzione documentale di opere ufficiali realizzate con il contributo dell'IA, quando l'opera stessa è discussa nell'approfondimento (per esempio una tavola di fumetto o una carta descritta nell'intervista). Non è consentito generare nuove immagini artificiali per la redazione. Per ogni singolo asset devono ricorrere tutte le condizioni seguenti:
+
+1. **Pertinenza documentale:** l'opera è direttamente collegata al passaggio dell'articolo che la analizza o la descrive; non è decorazione, copertina, immagine di anteprima o riempimento.
+2. **Provenienza e titolare:** acquisire il materiale da una fonte ufficiale identificata e accertare chi può concederne l'uso; identificare il titolare e il suo ruolo. La provenienza ufficiale non basta a dimostrare la titolarità.
+3. **Autorizzazione verificabile:** consenso scritto per l'asset e gli usi specifici (sito, lingue, adattamenti ed eventuale promozione social), conservato nel registro privato; rispettare limiti, condizioni, durata ed eventuale embargo.
+4. **Diritti di terzi:** documentare la verifica ragionevolmente possibile di opere, personaggi, marchi e altri elementi protetti. Nessuna persona reale riconoscibile. L'assenza di somiglianze evidenti non garantisce l'originalità o la titolarità; se rimangono dubbi rilevanti, non usare l'asset.
+5. **Trasparenza:** indicare in didascalia la natura dell'opera, la provenienza ufficiale e il contributo dell'IA; distinguere ciò che è dichiarato dall'autore da ciò che è stato verificato.
+6. **Registrazione tecnica:** registrare l'asset esatto, il titolare, l'evidenza, gli ambiti e le lingue effettivamente autorizzati tramite PR tecnica revisionata. Per immagini nel corpo dell'articolo, la registrazione è necessaria ma non sostituisce la verifica manuale G11. I controlli delle copertine e i relativi campi YAML restano invariati; non attribuire l'ambito `anteprime` per ottenere una validazione non pertinente.
+7. **Crediti:** riportare l'attribuzione completa prevista dal permesso, anche nelle traduzioni e negli eventuali contenuti social autorizzati.
+8. **Revisione umana individuale:** Gianmarco approva ciascun asset, la sua collocazione e il suo uso; nessuna approvazione per categoria o in blocco. Documentare la decisione e verificare nuovamente le condizioni prima della pubblicazione.
+9. **Integrità:** mantenere le proporzioni originali e conservare firme, filigrane e crediti; consentiti solo adattamenti non sostanziali espressamente autorizzati che non ne compromettano il significato o la leggibilità.
+10. **Natura del materiale:** non presentare illustrazioni, concept art o altre opere documentali come screenshot o registrazioni di gameplay reale.
+
+L'eccezione riguarda esclusivamente il corpo di approfondimenti in revisione umana, comprese le traduzioni autorizzate, e non rende tali contenuti idonei al flusso automatico. Non autorizza l'uso come copertina o anteprima di condivisione, né modifica gli altri divieti del §5. In mancanza di una sola condizione, usare la soluzione tipografica o la copertina di categoria secondo le regole ordinarie. Nessun bypass o modifica del gate è implicito in questa disposizione.
+
+**Social e Instagram**: il registro non copre automaticamente i social. Nei caroselli e nelle storie usa una foto reale solo se la voce del registro comprende l'ambito `social`. Altrimenti usa le grafiche senza foto. Per gli asset ammessi dall'eccezione documentale è possibile soltanto un uso social documentale legato allo stesso approfondimento, con autorizzazione specifica, ambito `social` registrato, didascalia trasparente, crediti e approvazione umana separata del singolo utilizzo. Non è ammesso il riuso decorativo o in promozioni estranee all'approfondimento.
 
 **Campi**
 - Con immagine autorizzata: `immagine` (URL `https://`), facoltativa `immagine_riserva` (URL `https://`, anch'essa nel registro), `alt_immagine` (8-15 parole), `crediti_immagine` (titolare e fonte, come richiesto dal permesso), `autorizzazione_immagine` (id della voce del registro).
