@@ -1,6 +1,6 @@
 # Guida redazionale di Soffia Cartuccia
 
-Versione del 29/11/2026, allineata alle istruzioni di Gianmarco Buono e alla revisione di ChatGPT (gate editoriale, PR #29 e #37; regole sulle immagini approvate il 29/11/2026, controlli W1 e G11 della PR #102).
+Versione del 29/11/2026, allineata alle istruzioni di Gianmarco Buono e alla revisione di ChatGPT (gate editoriale, PR #29 e #37; regole sulle immagini approvate il 29/11/2026, controlli W1 e G11 della PR #102; eccezione per le fotografie ufficiali degli intervistati approvata da Gianmarco Buono il 15/12/2026).
 
 Questa guida è letta ogni mattina dall'attività delle 06:34 (ricerca e preparazione articoli) e dalla sincronizzazione delle 07:20. La copia valida è quella nel Progetto claude.ai "Sito blog gaming"; la copia `GUIDA-REDAZIONE.md` nel repository GitHub va tenuta identica tramite PR.
 
@@ -128,7 +128,7 @@ Gianmarco vuole immagini reali negli articoli, ma **solo se il permesso è verif
    Le voci nel registro tecnico le aggiunge solo una PR tecnica revisionata, dopo che la redazione ha verificato il permesso. Il documento del permesso resta nel registro privato del Progetto (`diritti/registro-autorizzazioni.md`).
 4. Rockstar Games / Take-Two: nessuna immagine finché non arriva un'autorizzazione scritta. La loro policy esclude la "digital publishing".
 
-**Mai**, anche se ufficiali e con i crediti, finché non sono nel registro: asset Steam, immagini delle pagine promozionali o degli store di editori e piattaforme, og:image di blog ufficiali. **Mai in nessun caso**: immagini di altre testate o di siti di fan, Google Immagini, Pinterest, social; foto di persone reali; immagini legate a tragedie o cronaca; leak; volantini o immagini non libere prese da Wikipedia; immagini generate con l'IA (salvo la sola eccezione documentale disciplinata qui sotto); artwork di un altro gioco della serie.
+**Mai**, anche se ufficiali e con i crediti, finché non sono nel registro: asset Steam, immagini delle pagine promozionali o degli store di editori e piattaforme, og:image di blog ufficiali. **Mai in nessun caso**: immagini di altre testate o di siti di fan, Google Immagini, Pinterest, social; foto di persone reali (salvo la sola eccezione per le fotografie ufficiali degli intervistati disciplinata qui sotto); immagini legate a tragedie o cronaca; leak; volantini o immagini non libere prese da Wikipedia; immagini generate con l'IA (salvo la sola eccezione documentale disciplinata qui sotto); artwork di un altro gioco della serie.
 
 **Immagini nel corpo degli articoli e delle traduzioni:** il registro tecnico di questa versione copre solo le copertine. Non inserire immagini Markdown, immagini HTML o poster video nei contenuti destinati al flusso automatico, anche quando il loro URL è nel registro. G11 richiede una revisione manuale dei diritti per questi casi; prima del merge manuale verificare permesso, ambito, licenza, attribuzione e condizioni. Un normale link a una fonte non è un'immagine incorporata.
 
@@ -147,7 +147,27 @@ Gianmarco vuole immagini reali negli articoli, ma **solo se il permesso è verif
 
 L'eccezione riguarda esclusivamente il corpo di approfondimenti in revisione umana, comprese le traduzioni autorizzate, e non rende tali contenuti idonei al flusso automatico. Non autorizza l'uso come copertina o anteprima di condivisione, né modifica gli altri divieti del §5. In mancanza di una sola condizione, usare la soluzione tipografica o la copertina di categoria secondo le regole ordinarie. Nessun bypass o modifica del gate è implicito in questa disposizione.
 
-**Social e Instagram**: il registro non copre automaticamente i social. Nei caroselli e nelle storie usa una foto reale solo se la voce del registro comprende l'ambito `social`. Altrimenti usa le grafiche senza foto. Per gli asset ammessi dall'eccezione documentale è possibile soltanto un uso social documentale legato allo stesso approfondimento, con autorizzazione specifica, ambito `social` registrato, didascalia trasparente, crediti e approvazione umana separata del singolo utilizzo. Non è ammesso il riuso decorativo o in promozioni estranee all'approfondimento.
+**Eccezione per le fotografie ufficiali degli intervistati.** È consentito utilizzare fotografie di persone reali esclusivamente nell'ambito delle interviste originali realizzate da Soffia Cartuccia (§4), quando risultano soddisfatte tutte le seguenti condizioni:
+
+1. La fotografia è stata fornita direttamente dall'intervistato o da un suo rappresentante autorizzato.
+2. È disponibile un'autorizzazione scritta e verificabile per gli specifici utilizzi editoriali.
+3. Sono verificati, per quanto ragionevolmente possibile, i diritti del fotografo e degli eventuali altri soggetti coinvolti.
+4. È acquisito il file originale e sono rispettati i crediti richiesti.
+5. Il materiale viene registrato nel registro privato e nel registro tecnico delle autorizzazioni.
+6. Gli ambiti di utilizzo, le lingue, le anteprime e gli eventuali contenuti promozionali rispettano il perimetro del consenso ricevuto.
+7. Non sono consentite alterazioni generative della fotografia.
+8. Ogni singolo utilizzo richiede revisione umana e approvazione del responsabile editoriale.
+
+L'eccezione non autorizza il reperimento di fotografie da social network, motori di ricerca o siti di terzi e non modifica gli altri divieti della guida redazionale.
+
+Come si applica con i controlli esistenti:
+- l'intervista resta in **REVISIONE UMANA** (§4 e §6) e fuori dal flusso automatico; l'eccezione non introduce bypass né modifiche al gate;
+- **come copertina**, la fotografia richiede una voce del registro tecnico con `stato: "attiva"`, gli URL esatti negli `asset`, gli ambiti `sito` e `anteprime` e tutte e nove le `lingue`, come ogni altra copertina (G11). Se il consenso non comprende le anteprime di condivisione o tutte le lingue, la fotografia non si usa come copertina: la voce non va registrata con ambiti o lingue più ampi di quelli autorizzati;
+- **nel corpo dell'articolo**, la registrazione è necessaria ma non sostituisce la verifica manuale G11, come per le altre immagini nel testo;
+- nelle traduzioni la fotografia compare solo se il consenso comprende quelle lingue. Le traduzioni ereditano la copertina dell'originale: con un consenso limitato ad alcune lingue la fotografia può stare solo nel corpo delle versioni autorizzate, mai come copertina;
+- sono ammessi soltanto ritaglio, ridimensionamento, compressione e rimozione dei metadati non necessari; restano vietati montaggi e ritocchi che ne cambino il significato.
+
+**Social e Instagram**: il registro non copre automaticamente i social. Nei caroselli e nelle storie usa una foto reale solo se la voce del registro comprende l'ambito `social`. Altrimenti usa le grafiche senza foto. La fotografia ufficiale di un intervistato si usa sui social solo se il consenso comprende la promozione dell'intervista sui canali di Soffia Cartuccia e la voce del registro riporta l'ambito `social`. Per gli asset ammessi dall'eccezione documentale è possibile soltanto un uso social documentale legato allo stesso approfondimento, con autorizzazione specifica, ambito `social` registrato, didascalia trasparente, crediti e approvazione umana separata del singolo utilizzo. Non è ammesso il riuso decorativo o in promozioni estranee all'approfondimento.
 
 **Campi**
 - Con immagine autorizzata: `immagine` (URL `https://`), facoltativa `immagine_riserva` (URL `https://`, anch'essa nel registro), `alt_immagine` (8-15 parole), `crediti_immagine` (titolare e fonte, come richiesto dal permesso), `autorizzazione_immagine` (id della voce del registro).
