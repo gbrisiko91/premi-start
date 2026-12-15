@@ -468,3 +468,27 @@ main { max-width: 78rem; margin: 0 auto; padding: 0 1rem 5rem; }
 .video-yt__play::after{content:"";position:absolute;left:29px;top:22px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent var(--testo)}
 .video-yt a:focus-visible{outline:3px solid var(--viola);outline-offset:-3px}
 .video-yt iframe{background:var(--notte)}
+
+/* SC-PANT-TECH-03 · Interviste originali (formato: intervista). Solo classi nuove con prefisso. */
+.intervista-indice { margin: 2.2rem 0; padding: 1rem 1.15rem 1.15rem; background: var(--pannello); border: 1px solid rgba(139,108,255,.35); border-radius: 14px; }
+.intervista-indice-titolo { font-family: var(--display); font-weight: 900; font-size: 1.1rem; margin: 0 0 .4rem; }
+.intervista-indice ol { list-style: none; margin: 0; padding: 0; }
+.intervista-indice > ol > li { margin: .8rem 0 0; }
+.intervista-indice ol ol { padding: .2rem 0 0 1.2rem; }
+.intervista-indice a { display: inline-block; padding: .15rem 0; text-decoration: none; }
+.intervista-indice a:hover, .intervista-indice a:focus-visible { text-decoration: underline; }
+.intervista-indice-parte { font-weight: 700; color: var(--testo); }
+.intervista-indice ol ol a { color: var(--tenue); font-size: .95rem; }
+.intervista-indice-num { color: var(--giallo); font-family: var(--display); font-weight: 800; font-variant-numeric: tabular-nums; margin-right: .35rem; }
+.testo h3.intervista-domanda { display: grid; grid-template-columns: auto 1fr; gap: .8rem; align-items: start; margin: 2.6rem 0 1.1rem; padding: 1rem 1rem 1rem .9rem; background: var(--pannello); border-left: 4px solid var(--viola); border-radius: 0 12px 12px 0; font-family: var(--lettura); font-stretch: 100%; font-style: normal; font-weight: 700; font-size: 1.05rem; line-height: 1.5; scroll-margin-top: 1rem; }
+.intervista-num { font-family: var(--display); font-weight: 900; color: var(--giallo); font-size: 1.25rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.testo h3.intervista-domanda:target { outline: 2px solid var(--giallo); outline-offset: 2px; }
+.testo h2[id^="sezione-"], .intervista-indice { scroll-margin-top: 1rem; }
+.intervista-torna { font-size: .85rem; margin: .3rem 0 0; }
+.intervista-citazione { margin: 2.4rem 0 0; padding: 1.3rem 0; border-top: 1px solid rgba(255,194,26,.45); border-bottom: 1px solid rgba(255,194,26,.45); }
+.testo .intervista-citazione blockquote { margin: 0; padding: 0; border: 0; font-style: normal; }
+.intervista-citazione blockquote p { margin: 0; font-family: var(--display); font-weight: 800; font-size: clamp(1.3rem, 4.6vw, 1.8rem); line-height: 1.25; }
+.intervista-citazione figcaption { color: var(--tenue); font-size: .85rem; margin-top: .6rem; }
+.immagine-testo.immagine-documento img { width: auto; max-width: 100%; height: auto; max-height: 36rem; object-fit: contain; display: block; margin: 0 auto; background: none; border-radius: 6px; }
+.immagine-testo.immagine-documento figcaption { font-family: var(--lettura); font-size: .85rem; line-height: 1.45; }
+.intervista-chiusura { margin: 3rem 0 1rem; text-align: center; font-family: var(--display); font-weight: 900; font-style: italic; font-size: clamp(1.5rem, 5vw, 2.2rem); line-height: 1.2; }

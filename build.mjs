@@ -24,6 +24,7 @@ import { QUIZ_ARCHIVIO_LABEL } from "./strumenti/quiz-archivio-label.mjs";
 import { GUIDE_RUBRICHE } from "./strumenti/guide-rubriche.mjs";
 import { META_RUBRICHE } from "./strumenti/meta-rubriche.mjs";
 import { localizzaLinkArticoli } from "./strumenti/localizza-link-articoli.mjs";
+import { strutturaIntervista } from "./strumenti/intervista.mjs";
 import { selezionaCarosello, urlImmagineSicuro, TESTI_CAROSELLO, FALLBACK_CAROSELLO, ROTAZIONE_MS } from "./strumenti/carosello-home.mjs";
 import { R, USCITE, SONDAGGI, NEWSLETTER } from "./rubriche.mjs";
 import { TESTI_NAV, renderNavigazione, tastoMenu, selezionaOriginali, pianoHome, ancoreHome, filtraAncore, selezionaRecensioni, selezionaRecensioneHome } from "./strumenti/navigazione.mjs";
@@ -130,7 +131,7 @@ function leggiOriginali() {
         titoloSeo: d.titolo_seo || "",
         aggiornato: d.aggiornato ? leggiDataFm(d.aggiornato) : null,
         minuti: minutiLettura(PRINCIPALE, content),
-        html: sanificaHtml(marked.parse(rimuoviNote(content)).replace(/<p>\s*<\/p>/g, "")),
+        html: strutturaIntervista(sanificaHtml(marked.parse(rimuoviNote(content)).replace(/<p>\s*<\/p>/g, "")), d, { lingua: PRINCIPALE, file }),
         url: P.articolo(PRINCIPALE, slug),
       };
     });
@@ -180,7 +181,7 @@ function leggiTraduzioni(originali) {
         tag: Array.isArray(d.tag) ? d.tag : base.tag,
         parolaChiave: d.parola_chiave || "",
         minuti: minutiLettura(l, content),
-        html: sanificaHtml(marked.parse(rimuoviNote(content)).replace(/<p>\s*<\/p>/g, "")),
+        html: strutturaIntervista(sanificaHtml(marked.parse(rimuoviNote(content)).replace(/<p>\s*<\/p>/g, "")), d, { lingua: l, file }),
         url: P.articolo(l, slug),
         originale: base,
       });
