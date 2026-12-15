@@ -265,7 +265,6 @@ test("hub recensioni: menu italiano, canonical, elenco autentico e sitemap", () 
     assert.ok(leggi(a.url.slice(1)+"index.html").includes('href="/recensioni/"'));
   }
   for (const l of CODICI.filter(l=>l!=="it")) assert.ok(!vociDi(leggi(l+"/index.html")).includes("/recensioni/"));
-  assert.ok(!vociDi(html).some(h=>h.includes("premi-start")));
 });
 
 // Revisione Claude 29/11 (PR #108): copertura in CI delle correzioni wide (i test browser non girano in CI).
@@ -283,4 +282,31 @@ test("Adaptive Wide Layout: articoli agganciati al menu e «Le ultime» in 3 o 6
   // 87rem = 3 × 28rem + 2 × 1,5rem di gap; 121,5rem = 6 × 19rem + 5 × 1,5rem (soglia minima delle card).
   for (const regola of ["container-type", "homepage-ultime { max-width", "main .articolo { margin-inline"]) assert.ok(!prima.includes(regola), `${regola} non deve agire sotto 1600px`);
   assert.equal((css.match(/@container/g) || []).length, 1, "un solo container query, legato al main del layout wide");
+});
+
+// 15/12/2026: riattivazione di «Premi Start – Come è cominciata davvero» decisa da Gianmarco Buono.
+test("Premi Start: pagina italiana, voce nel gruppo Rubriche, card in «Dalla redazione», episodio 00 invariato", () => {
+  const html = leggi("premi-start/index.html");
+  assert.match(html, /rel="canonical" href="https:\/\/soffiacartuccia\.it\/premi-start\/"/);
+  assert.match(html, /<h1[^>]*>Premi Start – Come è cominciata davvero<\/h1>/);
+  assert.ok(html.includes('href="/articoli/dragone7-official-creator-destiny-intervista/"'), "collega l'episodio 00");
+  assert.ok(html.includes("Episodio 00: Dragone7"));
+  assert.match(html, /href="\/premi-start\/" aria-current="page"/);
+  assert.ok(leggi("sitemap.xml").includes("https://soffiacartuccia.it/premi-start/"));
+  // Menu: solo italiano, dentro il gruppo Rubriche, con la propria icona.
+  const home = leggi("index.html");
+  const menu = menuDi(home);
+  const rubriche = menu.slice(menu.indexOf('id="menu-gruppo-rubriche"'), menu.indexOf('id="menu-gruppo-community"'));
+  assert.ok(rubriche.includes('href="/premi-start/"'), "voce nel gruppo Rubriche");
+  assert.ok(menu.includes('<symbol id="mi-premistart"'));
+  for (const l of CODICI.filter(l=>l!=="it")) assert.ok(!vociDi(leggi(l+"/index.html")).some(h=>h.includes("premi-start")), l);
+  // Homepage: nessun nuovo blocco principale, solo una card nella sezione «Dalla redazione».
+  assert.equal((home.match(/aria-labelledby="t-premi-start"/g)||[]).length, 0);
+  const redazione = home.slice(home.indexOf('class="blocco-novita home-redazione"'), home.indexOf("</section>", home.indexOf('class="blocco-novita home-redazione"')));
+  assert.ok(redazione.includes('href="/premi-start/"'), "card Premi Start in «Dalla redazione»");
+  assert.equal((home.match(/href="\/premi-start\/"/g)||[]).length, 4, "solo menu, card (titolo e link) e piè di pagina");
+  // L'intervista a Dragone7 resta all'URL originale e non viene modificata dalla rubrica.
+  const dragone = leggi("articoli/dragone7-official-creator-destiny-intervista/index.html");
+  assert.ok(!dragone.includes("Episodio 0"), "nessun testo aggiunto all'intervista originale");
+  for (const l of CODICI.filter(l=>l!=="it")) assert.ok(!fs.existsSync(path.join(DIST, l, "premi-start")), l);
 });

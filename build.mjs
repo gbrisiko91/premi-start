@@ -337,6 +337,8 @@ function vociMenu(l) {
   const u = U[l];
   const k = TESTI_NAV[l] || TESTI_NAV[PRINCIPALE];
   const sfondi = PAGINE_FISSE.find((p) => p.lingua === l && p.id === "sfondi");
+  // Premi Start esiste solo in italiano: la voce compare dove c'è la pagina della rubrica.
+  const premiStart = PAGINE_FISSE.find((p) => p.lingua === l && p.id === "premi-start");
   return [
     { id: "esplora", titolo: k.gruppi.esplora, voci: [
       { id: "home", etichetta: t.home, href: P.home(l), icona: "home" },
@@ -347,6 +349,7 @@ function vociMenu(l) {
     { id: "rubriche", titolo: k.gruppi.rubriche, voci: [
       l === PRINCIPALE && MENU_RECENSIONI ? { id: "recensioni", etichetta: "Recensioni", href: P.recensioni(), icona: "recensioni" } : null,
       { id: "indie", etichetta: u.indieTitle, href: P.indie(l), icona: "indie" },
+      premiStart ? { id: "premi-start", etichetta: premiStart.menu, href: premiStart.url, icona: "premistart" } : null,
       l === PRINCIPALE && MENU_SPECIALE_GTA6 ? { id: "gta6", etichetta: "Speciale GTA 6", href: P.specialeGta6(), icona: "gta6" } : null,
       { id: "digest", etichetta: u.digest, href: `${P.home(l)}#t-digest`, icona: "digest" },
       { id: "uscite", etichetta: R[l].uscite.nome, href: P.uscite(l), icona: "uscite" },
@@ -568,12 +571,16 @@ function home(l, articoli) {
   const scopertaIndie = resto.find(a => a.tag.includes("indie") && !mostrati.has(a.id));
   if (scopertaIndie) mostrati.add(scopertaIndie.id);
   const originali = selezionaOriginali(resto, mostrati);
+  const premiStart = PAGINE_FISSE.find((p) => p.lingua === l && p.id === "premi-start");
   for (const { a } of originali) mostrati.add(a.id);
   const copertinaCard = (a) => `<a class="redazione-copertina copertina" data-colore="${colore(a.categoria)}" data-arte="${varianteArte(a)}" href="${a.url}" tabindex="-1" aria-hidden="true"><span class="copertina-nome">${esc(nomeCat(l, a.categoria))}</span>${a.immagine ? img({ src: a.immagine, riserva: a.immagineRiserva, alt: "" }) : ""}</a>`;
   const cardArticolo = ({ etichetta, a, idTitolo = "", hub = null }) => `<article class="redazione-card" data-colore="${colore(a.categoria)}">${copertinaCard(a)}<div class="redazione-corpo"><p class="redazione-formato">${esc(etichetta)}</p><h3${idTitolo ? ` id="${idTitolo}"` : ""}><a href="${a.url}">${esc(a.titolo)}</a></h3>${a.sommario ? `<p>${esc(a.sommario)}</p>` : ""}${hub ? `<a class="intro-link" href="${hub[0]}">${esc(hub[1])} ↗</a>` : ""}</div></article>`;
   const cardRedazione = [
     scopertaIndie ? cardArticolo({ etichetta: u.indieTitle, a: scopertaIndie, idTitolo: "t-indie", hub: [P.indie(l), u.indieTitle] }) : "",
     ...originali.map(({ formato, a }) => cardArticolo({ etichetta: k.formati[formato], a })),
+    premiStart
+      ? `<article class="redazione-card redazione-speciale"><div class="redazione-corpo"><p class="redazione-formato">Rubrica / Premi Start</p><h3><a href="${premiStart.url}">Come è cominciata davvero</a></h3><p>Le storie dei creator gaming italiani raccontate con le loro parole. Si parte dall'episodio 00 con Dragone7.</p><a class="intro-link" href="${premiStart.url}">Scopri la rubrica ↗</a></div></article>`
+      : "",
     l === PRINCIPALE && articoli.some(a => !a.bozza && a.tag.includes("gta-6"))
       ? `<article class="redazione-card redazione-speciale"><div class="redazione-corpo"><p class="redazione-formato">Speciale / Grand Theft Auto VI</p><h3><a href="${P.specialeGta6()}">GTA 6: guide e aggiornamenti in un unico posto</a></h3><p>Uscita, guide e notizie verificate su GTA 6, con le fonti di ogni articolo.</p><a class="intro-link" href="${P.specialeGta6()}">Esplora lo speciale ↗</a></div></article>`
       : "",

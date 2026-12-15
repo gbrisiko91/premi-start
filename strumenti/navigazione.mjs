@@ -2,7 +2,8 @@
 // Modulo puro e testabile: nessun accesso a file, rete o orologio. Gli URL arrivano già calcolati da build.mjs,
 // così il menu può contenere soltanto percorsi che il build genera davvero (o ancore di sezioni della homepage).
 //
-// Premi Start resta sospesa e non compare nel menu. Recensioni ha un hub italiano condizionale.
+// Premi Start (riattivata il 15/12) compare nel gruppo Rubriche solo dove esiste la pagina della rubrica (oggi solo in italiano).
+// Recensioni ha un hub italiano condizionale.
 // Le recensioni, le prime impressioni e le interviste già pubblicate entrano nella homepage («Dalla redazione»)
 // tramite i tag editoriali esistenti. Proposta per un hub futuro in COLLABORAZIONE.md (Navigation Update).
 
@@ -32,6 +33,7 @@ export const ICONE_MENU = Object.freeze({
   sondaggio: "M3 21h18M6 17v-6M11 17V5M16 17V9",
   checkpoint: "M5 21V4M5 4h11l-2 4 2 4H5",
   sfondi: "M4 4h16v16H4zM4 16l5-5 4 4 2-2 5 5M15 8h.01",
+  premistart: "M3 6h18v12H3zM10 9v6l5-3z",
   newsletter: "M3 6h18v12H3zM3 7l9 7 9-7",
 });
 
