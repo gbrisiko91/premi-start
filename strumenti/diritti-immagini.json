@@ -18,5 +18,19 @@
       "/img/articoli/gbald/gbald-menu-principale.webp",
       "/img/articoli/gbald/gbald-selezione-difficolta.webp"
     ]
+  },
+  {
+    "id": "baldi-pantheon-documentale",
+    "stato": "attiva",
+    "titolare": "Gianluca Baldi (Archivista_Zero)",
+    "evidenza": "registro-privato:L-011",
+    "data": "2026-12-13",
+    "scadenza": null,
+    "ambiti": ["sito", "social"],
+    "lingue": ["it", "en", "de", "es", "no", "sv", "fi", "ja", "ru"],
+    "asset": [
+      "/img/articoli/pantheon/pantheon-carta-anubi.jpeg",
+      "/img/articoli/pantheon/pantheon-il-primo-crash-tavola-01.jpeg"
+    ]
   }
 ]
