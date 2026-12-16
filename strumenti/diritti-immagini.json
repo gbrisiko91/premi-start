@@ -32,5 +32,24 @@
       "/img/articoli/pantheon/pantheon-carta-anubi.jpeg",
       "/img/articoli/pantheon/pantheon-il-primo-crash-tavola-01.jpeg"
     ]
+  },
+  {
+    "id": "baldi-pantheon-social",
+    "stato": "attiva",
+    "titolare": "Gianluca Baldi (Archivista_Zero)",
+    "evidenza": "registro-privato:L-011",
+    "data": "2026-12-13",
+    "scadenza": null,
+    "ambiti": [
+      "social"
+    ],
+    "lingue": [
+      "it",
+      "en"
+    ],
+    "asset": [
+      "registro-privato:L-011/01_PANTHEON_LOGO.png",
+      "registro-privato:L-011/02_PANTHEON_AGORA.jpeg"
+    ]
   }
 ]
