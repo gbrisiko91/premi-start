@@ -12,7 +12,7 @@ Flusso quotidiano:
 
 1. **06:34, ricerca e preparazione** (solo nel Progetto privato): ogni articolo viene classificato in uno dei tre stati del §6 e salvato in `bozze/`. A fine lavoro viene scritto il segnale di completamento in `bozze/_stato/AAAA-MM-GG.md`.
 2. **07:20, sincronizzazione**: attende il segnale del giorno, porta su GitHub **solo gli articoli PRONTI** (più le traduzioni verificate) in una PR `contenuti/AAAA-MM-GG`. Non fa merge e non tocca `main`.
-3. **Rilascio**: Gianmarco è il responsabile editoriale e autorizza i rilasci; il merge può essere eseguito per suo conto da ChatGPT o da un assistente autorizzato, dopo aver controllato attendibilità e completezza editoriale, GitHub Actions, report del gate, anteprima Netlify sull'ultimo commit e assenza di conflitti con `main`.
+3. **Rilascio**: Gianmarco è il responsabile editoriale, autorizza i rilasci ed esegue personalmente il merge finché resta in vigore il protocollo J0-3 dell'11/12/2026, dopo aver controllato attendibilità e completezza editoriale, GitHub Actions, report del gate, anteprima Netlify sull'ultimo commit e assenza di conflitti con `main`.
 
 ### 0.1. Principi e percorsi proporzionati (SC-OPS-01)
 
@@ -26,12 +26,12 @@ Gli obiettivi sono da misurare, non garanzie; distinguere durata attiva, attese 
 
 ### 0.2. Flusso manuale rapido e responsabilità
 
-Il flusso programmato delle 06:34 e 07:20 resta operativo secondo i §§8-9. Per le notizie tempestive e gli altri contenuti gestiti su incarico diretto si può procedere senza attendere la finestra successiva, rispettando gli stessi criteri editoriali, i limiti delle PR, la riservatezza delle bozze e i controlli di rilascio:
+Il flusso programmato delle 06:34 e 07:20, quando attivo, segue i §§8-9. La riforma non riattiva le attività disattivate. Per le notizie tempestive e gli altri contenuti gestiti su incarico diretto si può procedere senza attendere la finestra successiva, rispettando gli stessi criteri editoriali, i limiti delle PR, la riservatezza delle bozze e i controlli di rilascio:
 
 1. **Preparazione editoriale (ChatGPT):** selezione, controllo delle fonti effettivamente aperte, stesura, classificazione §6, verifica di eventuali diritti o uso della copertina di categoria. Consegnare un pacchetto unico con testo, fonti, eventuali limiti e istruzioni tecniche. Non inventare punteggi, dati, prove o permessi.
 2. **Produzione (Claude):** in un solo incarico completare SEO, link interni, Humanizer e confronto dei fatti, formato, traduzioni disponibili e verificate, audit, test, build e gate; aprire la PR per i soli contenuti idonei. Rimediare autonomamente alle anomalie ordinarie prima della consegna, senza chiedere autorizzazioni per ogni correzione tecnica.
 3. **Verifica conclusiva (ChatGPT):** esaminare contenuto, evidenze delle fonti e delle verifiche, diff effettivo, esiti automatici, anteprima Netlify dell'ultimo commit e conflitti con main. Un'evidenza valida riferita alla stessa versione non deve essere ricostruita solo per duplicare il lavoro di un altro assistente. Se cambia il contenuto, ricontrollare le parti modificate e gli aspetti dipendenti; mantenere i controlli automatici richiesti sull'ultimo commit e ripetere quelli invalidati da modifiche o aggiornamenti della base. Un dubbio rilevante o un controllo obbligatorio mancante blocca il rilascio.
-4. **Rilascio (Gianmarco):** unica autorizzazione finale per i contenuti ordinari, anche per più articoli identificati nella stessa PR. Il merge avviene solo sul contenuto approvato e dopo i controlli del §0; cambiamenti sostanziali successivi richiedono nuova approvazione. Le decisioni specifiche obbligatorie dei §§4-6 restano necessarie. Nessuna autorizzazione implicita a spese, invii, nuovi impegni o deroghe.
+4. **Rilascio (Gianmarco):** unica autorizzazione finale per i contenuti ordinari, anche per più articoli identificati nella stessa PR. Il merge è eseguito da Gianmarco secondo il §0, solo sul contenuto approvato e dopo i controlli previsti; cambiamenti sostanziali successivi richiedono nuova approvazione. Le decisioni specifiche obbligatorie dei §§4-6 restano necessarie. Nessuna autorizzazione implicita a spese, invii, nuovi impegni o deroghe.
 
 Non bloccare un originale italiano pronto per l'assenza di traduzioni ancora in lavorazione: è possibile presentarlo per rilascio separato e aggiungere successivamente solo traduzioni verificate, mantenendo coerenza di slug, fonti, significato e autorizzazioni. Non inserire traduzioni incomplete. La promozione social non è un prerequisito del rilascio. Se manca un'immagine autorizzata, usare la copertina di categoria secondo il §5 senza attendere il materiale.
 
@@ -289,4 +289,4 @@ Il segnale è valido solo per la data indicata. Il campo `esecuzione` deve esser
 2. Porta su GitHub solo gli articoli che il segnale classifica come `pronto` e che rispettano ancora tutti i criteri del §6, più le traduzioni verificate degli articoli già pubblicati o di quelli pronti nella stessa PR.
 3. Esegue `npm run audit:editoriale`, `npm test`, i build e il gate diagnostico, e riporta gli esiti nella PR.
 4. Crea o aggiorna la PR `contenuti/AAAA-MM-GG`, senza merge e senza toccare `main`. Le modifiche a `rubriche.mjs` vanno in una PR separata.
-5. Il merge avviene per conto di Gianmarco dopo i controlli del §0. **Il verde dei test e del gate non certifica la verità delle notizie.** Per il flusso manuale si applica anche il §0.2; i riepiloghi sintetici non sostituiscono alcun controllo obbligatorio.
+5. Il merge è eseguito da Gianmarco dopo i controlli del §0, finché resta in vigore il protocollo J0-3. **Il verde dei test e del gate non certifica la verità delle notizie.** Per il flusso manuale si applica anche il §0.2; i riepiloghi sintetici non sostituiscono alcun controllo obbligatorio.
