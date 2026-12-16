@@ -41,7 +41,7 @@
     "data": "2026-12-10",
     "scadenza": null,
     "ambiti": ["sito", "social"],
-    "lingue": ["it", "en", "de", "es", "no", "sv", "fi", "ja", "ru"],
+    "lingue": ["it"],
     "asset": [
       "/img/articoli/bust-a-tank/bust-a-tank-gameplay-mappa-ghiacciata.webp",
       "/img/articoli/bust-a-tank/bust-a-tank-hangar-renault-ft.webp",
