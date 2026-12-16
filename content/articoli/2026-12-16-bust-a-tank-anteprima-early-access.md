@@ -45,7 +45,7 @@ Secondo la descrizione ufficiale su Google Play, i duelli online uno contro uno 
 
 Anche il terreno distruttibile contribuisce alla componente tattica: come spiegato dallo sviluppatore, i crateri lasciati dai colpi precedenti possono aiutare a correggere la mira.
 
-<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-gameplay-mappa-ghiacciata.webp" alt="Un Renault FT spara durante una partita Tank Ladder su una mappa ghiacciata di Bust-A-Tank" loading="lazy" decoding="async"><figcaption>Una partita Tank Ladder sulla mappa ghiacciata, con l'indicatore dell'alzo a sinistra. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-gameplay-mappa-ghiacciata.webp" width="720" height="1560" alt="Un Renault FT spara durante una partita Tank Ladder su una mappa ghiacciata di Bust-A-Tank" loading="lazy" decoding="async"><figcaption>Una partita Tank Ladder sulla mappa ghiacciata, con l'indicatore dell'alzo a sinistra. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 Il tutorial introduce le meccaniche in maniera semplice e intuitiva.
 
@@ -53,11 +53,11 @@ Il tutorial introduce le meccaniche in maniera semplice e intuitiva.
 
 L'hangar permette di consultare diversi carri armati, caratterizzati da valori di corazza, potenza di fuoco e carburante. È inoltre presente un arsenale con differenti tipologie di munizioni e uno spazio dedicato alla personalizzazione estetica dei veicoli.
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-hangar-renault-ft.webp" alt="Il Renault FT nell'hangar con i valori di corazza, potenza di fuoco e carburante" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-arsenale-munizioni.webp" alt="L'arsenale con proiettili perforanti ed esplosivi e altre munizioni ancora da sbloccare" loading="lazy" decoding="async"><figcaption>L'hangar e l'arsenale delle munizioni. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-hangar-renault-ft.webp" width="709" height="1536" alt="Il Renault FT nell'hangar con i valori di corazza, potenza di fuoco e carburante" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-arsenale-munizioni.webp" width="709" height="1536" alt="L'arsenale con proiettili perforanti ed esplosivi e altre munizioni ancora da sbloccare" loading="lazy" decoding="async"><figcaption>L'hangar e l'arsenale delle munizioni. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 Il gioco presenta missioni, un'area di allenamento, duelli PvP, classifiche competitive e la modalità Tank Ladder.
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-menu-pvp.webp" alt="Il menu PvP con duello classificato, classifiche mondiali, Tank Ladder e partite con amici" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-tank-ladder.webp" alt="Il menu Tank Ladder con la mappa Ice Floe Sea e la classifica giornaliera" loading="lazy" decoding="async"><figcaption>I menu PvP e Tank Ladder. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-menu-pvp.webp" width="709" height="1536" alt="Il menu PvP con duello classificato, classifiche mondiali, Tank Ladder e partite con amici" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-tank-ladder.webp" width="709" height="1536" alt="Il menu Tank Ladder con la mappa Ice Floe Sea e la classifica giornaliera" loading="lazy" decoding="async"><figcaption>I menu PvP e Tank Ladder. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 Nel corso della nostra prova abbiamo esplorato buona parte delle modalità disponibili, trovando meno coinvolgente la componente classificata. Si tratta soprattutto di una preferenza personale.
 
@@ -89,7 +89,7 @@ Bust-A-Tank include uno shop nel quale è possibile acquistare valuta virtuale a
 
 Nella versione provata, i pacchetti disponibili spaziavano da 2,99 euro a 119,99 euro. Sono inoltre presenti un sistema di vite con rigenerazione temporizzata e la possibilità di ottenere valuta guardando video pubblicitari premiati. La scheda Google Play segnala la presenza di annunci.
 
-<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-negozio.webp" alt="Lo shop di Bust-A-Tank con pacchetti di monete da 2,99 a 119,99 euro, vite e video premiati" loading="lazy" decoding="async"><figcaption>Lo shop nella versione provata. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-negozio.webp" width="709" height="1536" alt="Lo shop di Bust-A-Tank con pacchetti di monete da 2,99 a 119,99 euro, vite e video premiati" loading="lazy" decoding="async"><figcaption>Lo shop nella versione provata. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 Un elemento positivo emerso dalla nostra esperienza è la possibilità di progredire senza dover necessariamente acquistare potenziamenti.
 

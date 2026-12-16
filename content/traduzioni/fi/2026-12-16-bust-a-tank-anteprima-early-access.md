@@ -29,7 +29,7 @@ Google Playn virallisen kuvauksen mukaan kahden pelaajan verkkokaksintaistelut o
 
 Myös tuhoutuva maasto lisää taktiikkaa: kuten kehittäjä selittää, aiempien laukausten jättämät kraatterit voivat auttaa tähtäyksen korjaamisessa.
 
-<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-gameplay-mappa-ghiacciata.webp" alt="Renault FT ampuu Tank Ladder -ottelussa Bust-A-Tankin jäisellä kartalla" loading="lazy" decoding="async"><figcaption>Tank Ladder -ottelu jäisellä kartalla, vasemmalla korotuskulman mittari. Kuvakaappaus: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-gameplay-mappa-ghiacciata.webp" width="720" height="1560" alt="Renault FT ampuu Tank Ladder -ottelussa Bust-A-Tankin jäisellä kartalla" loading="lazy" decoding="async"><figcaption>Tank Ladder -ottelu jäisellä kartalla, vasemmalla korotuskulman mittari. Kuvakaappaus: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 Opetusosio esittelee mekaniikat yksinkertaisesti ja intuitiivisesti.
 
@@ -37,11 +37,11 @@ Opetusosio esittelee mekaniikat yksinkertaisesti ja intuitiivisesti.
 
 Hallissa voi tarkastella erilaisia panssarivaunuja, joilla on omat arvonsa panssaroinnille, tulivoimalle ja polttoaineelle. Lisäksi on asevarasto erilaisine ammustyyppeineen sekä osio ajoneuvojen ulkoasun muokkaamiseen.
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-hangar-renault-ft.webp" alt="Renault FT hallissa, näkyvissä panssarin, tulivoiman ja polttoaineen arvot" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-arsenale-munizioni.webp" alt="Asevarasto panssaria läpäisevine ja räjähtävine ammuksineen sekä vielä lukittuine ammuksineen" loading="lazy" decoding="async"><figcaption>Halli ja ammusvarasto. Kuvakaappaus: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-hangar-renault-ft.webp" width="709" height="1536" alt="Renault FT hallissa, näkyvissä panssarin, tulivoiman ja polttoaineen arvot" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-arsenale-munizioni.webp" width="709" height="1536" alt="Asevarasto panssaria läpäisevine ja räjähtävine ammuksineen sekä vielä lukittuine ammuksineen" loading="lazy" decoding="async"><figcaption>Halli ja ammusvarasto. Kuvakaappaus: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 Pelissä on tehtäviä, harjoittelualue, PvP-kaksintaisteluja, kilpailulliset tulostaulukot ja Tank Ladder -pelitila.
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-menu-pvp.webp" alt="PvP-valikko: rankattu kaksintaistelu, maailmanlistat, Tank Ladder ja pelit ystävien kanssa" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-tank-ladder.webp" alt="Tank Ladder -valikko, jossa Ice Floe Sea -kartta ja päivän tulostaulukko" loading="lazy" decoding="async"><figcaption>PvP- ja Tank Ladder -valikot. Kuvakaappaus: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-menu-pvp.webp" width="709" height="1536" alt="PvP-valikko: rankattu kaksintaistelu, maailmanlistat, Tank Ladder ja pelit ystävien kanssa" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-tank-ladder.webp" width="709" height="1536" alt="Tank Ladder -valikko, jossa Ice Floe Sea -kartta ja päivän tulostaulukko" loading="lazy" decoding="async"><figcaption>PvP- ja Tank Ladder -valikot. Kuvakaappaus: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 Kokeilun aikana tutustuimme suureen osaan pelitiloista, ja rankattu pelaaminen tuntui meistä vähemmän koukuttavalta. Kyse on lähinnä henkilökohtaisesta mieltymyksestä.
 
@@ -73,7 +73,7 @@ Bust-A-Tankissa on kauppa, josta voi ostaa virtuaalivaluuttaa mikromaksuilla.
 
 Kokeilemassamme versiossa paketit maksoivat 2,99 eurosta 119,99 euroon. Lisäksi pelissä on ajastetusti palautuva elämäjärjestelmä, ja valuuttaa voi ansaita katsomalla palkitsevia mainosvideoita. Google Playn sivun mukaan peli sisältää mainoksia.
 
-<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-negozio.webp" alt="Bust-A-Tankin kauppa: kultapaketit 2,99–119,99 euroa, elämät ja palkitsevat videot" loading="lazy" decoding="async"><figcaption>Kauppa kokeilemassamme versiossa. Kuvakaappaus: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-negozio.webp" width="709" height="1536" alt="Bust-A-Tankin kauppa: kultapaketit 2,99–119,99 euroa, elämät ja palkitsevat videot" loading="lazy" decoding="async"><figcaption>Kauppa kokeilemassamme versiossa. Kuvakaappaus: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 Myönteistä on, että kokemuksemme perusteella pelissä voi edetä ostamatta välttämättä parannuksia.
 

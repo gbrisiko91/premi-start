@@ -29,7 +29,7 @@ Google Playの公式説明によると、オンラインの1対1対戦はター�
 
 破壊できる地形も戦術性を高めている。開発者の説明では、前の砲撃で残ったクレーターが照準の修正に役立つという。
 
-<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-gameplay-mappa-ghiacciata.webp" alt="Bust-A-Tankの氷のマップで、Tank Ladderの対戦中に砲撃するルノーFT" loading="lazy" decoding="async"><figcaption>氷のマップでのTank Ladderの対戦。左側に仰角ゲージが見える。 スクリーンショット：Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-gameplay-mappa-ghiacciata.webp" width="720" height="1560" alt="Bust-A-Tankの氷のマップで、Tank Ladderの対戦中に砲撃するルノーFT" loading="lazy" decoding="async"><figcaption>氷のマップでのTank Ladderの対戦。左側に仰角ゲージが見える。 スクリーンショット：Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 チュートリアルは仕組みをシンプルかつ直感的に教えてくれる。
 
@@ -37,11 +37,11 @@ Google Playの公式説明によると、オンラインの1対1対戦はター�
 
 ハンガーでは、装甲、火力、燃料の値がそれぞれ異なる複数の戦車を確認できる。さまざまな種類の弾薬をそろえた武器庫や、車両の外観をカスタマイズするスペースも用意されている。
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-hangar-renault-ft.webp" alt="装甲、火力、燃料の値が表示されたハンガーのルノーFT" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-arsenale-munizioni.webp" alt="徹甲弾や榴弾、まだロックされた弾薬が並ぶ武器庫" loading="lazy" decoding="async"><figcaption>ハンガーと弾薬の武器庫。 スクリーンショット：Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-hangar-renault-ft.webp" width="709" height="1536" alt="装甲、火力、燃料の値が表示されたハンガーのルノーFT" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-arsenale-munizioni.webp" width="709" height="1536" alt="徹甲弾や榴弾、まだロックされた弾薬が並ぶ武器庫" loading="lazy" decoding="async"><figcaption>ハンガーと弾薬の武器庫。 スクリーンショット：Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 ゲームにはミッション、トレーニングエリア、PvP対戦、競技ランキング、そしてTank Ladderモードがある。
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-menu-pvp.webp" alt="ランク対戦、世界ランキング、Tank Ladder、フレンド対戦が並ぶPvPメニュー" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-tank-ladder.webp" alt="Ice Floe Seaマップとデイリーランキングが表示されたTank Ladderメニュー" loading="lazy" decoding="async"><figcaption>PvPとTank Ladderのメニュー。 スクリーンショット：Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-menu-pvp.webp" width="709" height="1536" alt="ランク対戦、世界ランキング、Tank Ladder、フレンド対戦が並ぶPvPメニュー" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-tank-ladder.webp" width="709" height="1536" alt="Ice Floe Seaマップとデイリーランキングが表示されたTank Ladderメニュー" loading="lazy" decoding="async"><figcaption>PvPとTank Ladderのメニュー。 スクリーンショット：Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 今回のプレイでは用意されたモードの大半を試したが、ランク戦はやや物足りなく感じた。これは主に個人的な好みの問題だ。
 
@@ -73,7 +73,7 @@ Bust-A-Tankには、マイクロトランザクションで仮想通貨を購入
 
 今回プレイしたバージョンでは、パックの価格は2.99ユーロから119.99ユーロまでだった。時間経過で回復するライフ制や、リワード広告動画を視聴して通貨を獲得する仕組みもある。Google Playのストアページには広告を含むと記載されている。
 
-<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-negozio.webp" alt="2.99ユーロから119.99ユーロのゴールドパック、ライフ、リワード動画が並ぶBust-A-Tankのショップ" loading="lazy" decoding="async"><figcaption>今回プレイしたバージョンのショップ。 スクリーンショット：Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-negozio.webp" width="709" height="1536" alt="2.99ユーロから119.99ユーロのゴールドパック、ライフ、リワード動画が並ぶBust-A-Tankのショップ" loading="lazy" decoding="async"><figcaption>今回プレイしたバージョンのショップ。 スクリーンショット：Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 良い点として、今回の体験では強化アイテムを必ずしも購入しなくても進行できた。
 

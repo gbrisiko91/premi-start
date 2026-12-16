@@ -29,7 +29,7 @@ According to the official Google Play description, the one-on-one online duels a
 
 The destructible terrain adds to the tactical side too: as the developer explained, the craters left by previous shots can help you correct your aim.
 
-<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-gameplay-mappa-ghiacciata.webp" alt="A Renault FT fires during a Tank Ladder match on an icy Bust-A-Tank map" loading="lazy" decoding="async"><figcaption>A Tank Ladder match on the icy map, with the elevation gauge on the left. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-gameplay-mappa-ghiacciata.webp" width="720" height="1560" alt="A Renault FT fires during a Tank Ladder match on an icy Bust-A-Tank map" loading="lazy" decoding="async"><figcaption>A Tank Ladder match on the icy map, with the elevation gauge on the left. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 The tutorial introduces the mechanics in a simple, intuitive way.
 
@@ -37,11 +37,11 @@ The tutorial introduces the mechanics in a simple, intuitive way.
 
 The hangar lets you browse several tanks, each with its own armour, firepower and fuel values. There is also an arsenal with different types of ammunition and a space for cosmetic vehicle customisation.
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-hangar-renault-ft.webp" alt="The Renault FT in the hangar with its armour, firepower and fuel values" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-arsenale-munizioni.webp" alt="The arsenal with armour-piercing and high-explosive shells and other ammunition still locked" loading="lazy" decoding="async"><figcaption>The hangar and the ammunition arsenal. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-hangar-renault-ft.webp" width="709" height="1536" alt="The Renault FT in the hangar with its armour, firepower and fuel values" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-arsenale-munizioni.webp" width="709" height="1536" alt="The arsenal with armour-piercing and high-explosive shells and other ammunition still locked" loading="lazy" decoding="async"><figcaption>The hangar and the ammunition arsenal. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 The game offers missions, a training area, PvP duels, competitive leaderboards and the Tank Ladder mode.
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-menu-pvp.webp" alt="The PvP menu with ranked duels, world rankings, Tank Ladder and matches with friends" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-tank-ladder.webp" alt="The Tank Ladder menu with the Ice Floe Sea map and the daily standings" loading="lazy" decoding="async"><figcaption>The PvP and Tank Ladder menus. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-menu-pvp.webp" width="709" height="1536" alt="The PvP menu with ranked duels, world rankings, Tank Ladder and matches with friends" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-tank-ladder.webp" width="709" height="1536" alt="The Tank Ladder menu with the Ice Floe Sea map and the daily standings" loading="lazy" decoding="async"><figcaption>The PvP and Tank Ladder menus. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 During our session we explored most of the available modes and found the ranked component less engaging. This is mostly a matter of personal preference.
 
@@ -73,7 +73,7 @@ Bust-A-Tank includes a shop where you can buy virtual currency through microtran
 
 In the version we played, the available packs ranged from €2.99 to €119.99. There is also a lives system with timed regeneration, and you can earn currency by watching rewarded video ads. The Google Play listing states that the game contains ads.
 
-<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-negozio.webp" alt="The Bust-A-Tank shop with gold packs from €2.99 to €119.99, lives and rewarded videos" loading="lazy" decoding="async"><figcaption>The shop in the version we played. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
+<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-negozio.webp" width="709" height="1536" alt="The Bust-A-Tank shop with gold packs from €2.99 to €119.99, lives and rewarded videos" loading="lazy" decoding="async"><figcaption>The shop in the version we played. Screenshot: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 On the positive side, our experience showed that you can progress without necessarily buying upgrades.
 
