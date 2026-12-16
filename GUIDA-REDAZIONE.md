@@ -1,6 +1,6 @@
 # Guida redazionale di Soffia Cartuccia
 
-Versione del 29/11/2026, allineata alle istruzioni di Gianmarco Buono e alla revisione di ChatGPT (gate editoriale, PR #29 e #37; regole sulle immagini approvate il 29/11/2026, controlli W1 e G11 della PR #102; eccezione per le fotografie ufficiali degli intervistati approvata da Gianmarco Buono il 15/12/2026).
+Versione del 16/12/2026 (SC-OPS-01, semplificazione operativa approvata da Gianmarco Buono), basata sulla versione del 29/11/2026, allineata alle istruzioni di Gianmarco Buono e alla revisione di ChatGPT (gate editoriale, PR #29 e #37; regole sulle immagini approvate il 29/11/2026, controlli W1 e G11 della PR #102; eccezione per le fotografie ufficiali degli intervistati approvata da Gianmarco Buono il 15/12/2026).
 
 Questa guida è letta ogni mattina dall'attività delle 06:34 (ricerca e preparazione articoli) e dalla sincronizzazione delle 07:20. La copia valida è quella nel Progetto claude.ai "Sito blog gaming"; la copia `GUIDA-REDAZIONE.md` nel repository GitHub va tenuta identica tramite PR.
 
@@ -12,7 +12,34 @@ Flusso quotidiano:
 
 1. **06:34, ricerca e preparazione** (solo nel Progetto privato): ogni articolo viene classificato in uno dei tre stati del §6 e salvato in `bozze/`. A fine lavoro viene scritto il segnale di completamento in `bozze/_stato/AAAA-MM-GG.md`.
 2. **07:20, sincronizzazione**: attende il segnale del giorno, porta su GitHub **solo gli articoli PRONTI** (più le traduzioni verificate) in una PR `contenuti/AAAA-MM-GG`. Non fa merge e non tocca `main`.
-3. **Rilascio**: Gianmarco è il responsabile editoriale e autorizza i rilasci; il merge può essere eseguito per suo conto da ChatGPT o da un assistente autorizzato, dopo aver controllato attendibilità e completezza editoriale, GitHub Actions, report del gate, anteprima Netlify sull'ultimo commit e assenza di conflitti con `main`.
+3. **Rilascio**: Gianmarco è il responsabile editoriale, autorizza i rilasci ed esegue personalmente il merge finché resta in vigore il protocollo J0-3 dell'11/12/2026, dopo aver controllato attendibilità e completezza editoriale, GitHub Actions, report del gate, anteprima Netlify sull'ultimo commit e assenza di conflitti con `main`.
+
+### 0.1. Principi e percorsi proporzionati (SC-OPS-01)
+
+Qualità, serietà, professionalità e sincerità sono inderogabili. La tempestività è parte della qualità giornalistica. Ridurre passaggi, attese e ripetizioni, mai il rigore delle verifiche. La durata non autorizza a pubblicare contenuti non verificati.
+
+- **FAST:** notizie brevi, ufficiali, non sensibili; obiettivo 20 minuti di lavoro attivo dalla presa in carico con fonti disponibili.
+- **STANDARD:** notizie ordinarie (45 minuti), presentazioni indie senza prova diretta (60 minuti), approfondimenti ordinari (24 ore come obiettivo di calendario quando il materiale è disponibile). Applicare il §6; un contenuto con dubbi sostanziali non diventa pronto per rispettare un tempo obiettivo.
+- **PREMIUM / revisione umana:** interviste, recensioni, prove dirette, indiscrezioni, rettifiche e gli altri casi del §6. Conservare tutti i consensi, i confronti con gli originali, le verifiche di diritti e le approvazioni specifiche previste. Per le interviste, obiettivo 48 ore dal materiale e dai permessi completi; per le recensioni, tempi subordinati alla prova effettiva. Nessuna scadenza prevale sul rigore.
+
+Gli obiettivi sono da misurare, non garanzie; distinguere durata attiva, attese esterne, attesa dell'approvazione e tempo totale fino al rilascio.
+
+### 0.2. Flusso manuale rapido e responsabilità
+
+Il flusso programmato delle 06:34 e 07:20, quando attivo, segue i §§8-9. La riforma non riattiva le attività disattivate. Per le notizie tempestive e gli altri contenuti gestiti su incarico diretto si può procedere senza attendere la finestra successiva, rispettando gli stessi criteri editoriali, i limiti delle PR, la riservatezza delle bozze e i controlli di rilascio:
+
+1. **Preparazione editoriale (ChatGPT):** selezione, controllo delle fonti effettivamente aperte, stesura, classificazione §6, verifica di eventuali diritti o uso della copertina di categoria. Consegnare un pacchetto unico con testo, fonti, eventuali limiti e istruzioni tecniche. Non inventare punteggi, dati, prove o permessi.
+2. **Produzione (Claude):** in un solo incarico completare SEO, link interni, Humanizer e confronto dei fatti, formato, traduzioni disponibili e verificate, audit, test, build e gate; aprire la PR per i soli contenuti idonei. Rimediare autonomamente alle anomalie ordinarie prima della consegna, senza chiedere autorizzazioni per ogni correzione tecnica.
+3. **Verifica conclusiva (ChatGPT):** esaminare contenuto, evidenze delle fonti e delle verifiche, diff effettivo, esiti automatici, anteprima Netlify dell'ultimo commit e conflitti con main. Un'evidenza valida riferita alla stessa versione non deve essere ricostruita solo per duplicare il lavoro di un altro assistente. Se cambia il contenuto, ricontrollare le parti modificate e gli aspetti dipendenti; mantenere i controlli automatici richiesti sull'ultimo commit e ripetere quelli invalidati da modifiche o aggiornamenti della base. Un dubbio rilevante o un controllo obbligatorio mancante blocca il rilascio.
+4. **Rilascio (Gianmarco):** unica autorizzazione finale per i contenuti ordinari, anche per più articoli identificati nella stessa PR. Il merge è eseguito da Gianmarco secondo il §0, solo sul contenuto approvato e dopo i controlli previsti; cambiamenti sostanziali successivi richiedono nuova approvazione. Le decisioni specifiche obbligatorie dei §§4-6 restano necessarie. Nessuna autorizzazione implicita a spese, invii, nuovi impegni o deroghe.
+
+Non bloccare un originale italiano pronto per l'assenza di traduzioni ancora in lavorazione: è possibile presentarlo per rilascio separato e aggiungere successivamente solo traduzioni verificate, mantenendo coerenza di slug, fonti, significato e autorizzazioni. Non inserire traduzioni incomplete. La promozione social non è un prerequisito del rilascio. Se manca un'immagine autorizzata, usare la copertina di categoria secondo il §5 senza attendere il materiale.
+
+Quando possibile raggruppare articoli ordinari compatibili entro i limiti del gate, senza ritardare una notizia tempestiva per completare un lotto. Non mescolare aggiornamenti tecnici con i contenuti. Non duplicare PR o articoli già in lavorazione, anche tra il flusso programmato e quello manuale.
+
+Riepilogo operativo breve nella PR o nella consegna: titolo/percorso, esito editoriale e fonti, diritti o copertina di categoria, traduzioni incluse o rinviate, audit/test/build/gate, anteprima e conflitti, eventuali anomalie o decisioni richieste. Indicare il commit controllato e, nel collaudo, durata attiva, durata totale/attese, interventi richiesti a Gianmarco ed errori rilevati. Nessun nuovo dossier per le normali pubblicazioni. Conservare comunque le evidenze e i registri obbligatori esistenti.
+
+Collaudo per cinque giorni dal primo utilizzo della guida allineata nel Progetto privato e su main, senza sospendere la produzione: raccogliere le misure nei riepiloghi esistenti e valutare tempi, errori e interventi umani. Nessun auto-merge o allentamento dei controlli è autorizzato dal collaudo.
 
 Il **gate editoriale** (`strumenti/gate-pubblicazione.mjs`) è diagnostico: segnala problemi ma non approva le notizie. L'auto-merge resta disattivato; la sua attivazione richiede cinque giorni di prove documentate, controlli di sicurezza e un'autorizzazione esplicita di Gianmarco.
 
@@ -262,4 +289,4 @@ Il segnale è valido solo per la data indicata. Il campo `esecuzione` deve esser
 2. Porta su GitHub solo gli articoli che il segnale classifica come `pronto` e che rispettano ancora tutti i criteri del §6, più le traduzioni verificate degli articoli già pubblicati o di quelli pronti nella stessa PR.
 3. Esegue `npm run audit:editoriale`, `npm test`, i build e il gate diagnostico, e riporta gli esiti nella PR.
 4. Crea o aggiorna la PR `contenuti/AAAA-MM-GG`, senza merge e senza toccare `main`. Le modifiche a `rubriche.mjs` vanno in una PR separata.
-5. Il merge avviene per conto di Gianmarco dopo i controlli del §0. **Il verde dei test e del gate non certifica la verità delle notizie.**
+5. Il merge è eseguito da Gianmarco dopo i controlli del §0, finché resta in vigore il protocollo J0-3. **Il verde dei test e del gate non certifica la verità delle notizie.** Per il flusso manuale si applica anche il §0.2; i riepiloghi sintetici non sostituiscono alcun controllo obbligatorio.
