@@ -29,19 +29,13 @@ slug: bust-a-tank-anteprima-early-access
 
 Разрушаемый ландшафт тоже добавляет тактики: как объясняет разработчик, воронки от предыдущих выстрелов помогают скорректировать прицел.
 
-<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-gameplay-mappa-ghiacciata.webp" width="720" height="1560" alt="Renault FT ведёт огонь в матче Tank Ladder на ледяной карте Bust-A-Tank" loading="lazy" decoding="async"><figcaption>Матч Tank Ladder на ледяной карте, слева шкала угла возвышения. Скриншот: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
-
 Обучение знакомит с механиками просто и понятно.
 
 ## Танки, боеприпасы и несколько режимов
 
 В ангаре можно посмотреть разные танки со своими показателями брони, огневой мощи и топлива. Есть также арсенал с разными типами боеприпасов и раздел для косметической настройки техники.
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-hangar-renault-ft.webp" width="709" height="1536" alt="Renault FT в ангаре с показателями брони, огневой мощи и топлива" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-arsenale-munizioni.webp" width="709" height="1536" alt="Арсенал с бронебойными и фугасными снарядами и другими пока закрытыми боеприпасами" loading="lazy" decoding="async"><figcaption>Ангар и арсенал боеприпасов. Скриншот: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
-
 В игре есть миссии, тренировочная зона, PvP-дуэли, соревновательные рейтинги и режим Tank Ladder.
-
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-menu-pvp.webp" width="709" height="1536" alt="Меню PvP с рейтинговой дуэлью, мировыми рейтингами, Tank Ladder и игрой с друзьями" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-tank-ladder.webp" width="709" height="1536" alt="Меню Tank Ladder с картой Ice Floe Sea и дневным рейтингом" loading="lazy" decoding="async"><figcaption>Меню PvP и Tank Ladder. Скриншот: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 За время теста мы опробовали большую часть доступных режимов, и рейтинговая часть увлекла нас меньше. Это скорее дело личного вкуса.
 
@@ -72,8 +66,6 @@ slug: bust-a-tank-anteprima-early-access
 В Bust-A-Tank есть магазин, где можно купить виртуальную валюту за реальные деньги.
 
 В опробованной версии наборы стоили от 2,99 до 119,99 евро. Также есть система жизней с восстановлением по таймеру и возможность получать валюту за просмотр рекламных роликов с наградой. На странице в Google Play указано, что игра содержит рекламу.
-
-<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-negozio.webp" width="709" height="1536" alt="Магазин Bust-A-Tank с наборами золота от 2,99 до 119,99 евро, жизнями и видео с наградой" loading="lazy" decoding="async"><figcaption>Магазин в опробованной версии. Скриншот: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 Из плюсов: по нашему опыту, продвигаться можно, не покупая улучшения в обязательном порядке.
 

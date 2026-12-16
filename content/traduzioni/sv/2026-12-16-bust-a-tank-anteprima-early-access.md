@@ -29,19 +29,13 @@ Enligt den officiella beskrivningen på Google Play är onlinedueller en mot en 
 
 Den förstörbara terrängen bidrar också till taktiken: som utvecklaren förklarar kan kratrarna från tidigare skott hjälpa dig att justera siktet.
 
-<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-gameplay-mappa-ghiacciata.webp" width="720" height="1560" alt="En Renault FT skjuter under en Tank Ladder-match på en iskarta i Bust-A-Tank" loading="lazy" decoding="async"><figcaption>En Tank Ladder-match på iskartan, med elevationsmätaren till vänster. Skärmbild: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
-
 Handledningen introducerar mekaniken på ett enkelt och intuitivt sätt.
 
 ## Stridsvagnar, ammunition och flera spellägen
 
 I hangaren kan du titta på olika stridsvagnar med egna värden för pansar, eldkraft och bränsle. Det finns också en arsenal med olika typer av ammunition och en del för kosmetisk anpassning av fordonen.
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-hangar-renault-ft.webp" width="709" height="1536" alt="Renault FT i hangaren med värdena för pansar, eldkraft och bränsle" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-arsenale-munizioni.webp" width="709" height="1536" alt="Arsenalen med pansarbrytande granater, sprenggranater och annan ammunition som fortfarande är låst" loading="lazy" decoding="async"><figcaption>Hangaren och ammunitionsarsenalen. Skärmbild: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
-
 Spelet har uppdrag, ett träningsområde, PvP-dueller, tävlingsinriktade topplistor och läget Tank Ladder.
-
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/bust-a-tank/bust-a-tank-menu-pvp.webp" width="709" height="1536" alt="PvP-menyn med rankad duell, världsrankning, Tank Ladder och matcher med vänner" loading="lazy" decoding="async"><img src="/img/articoli/bust-a-tank/bust-a-tank-tank-ladder.webp" width="709" height="1536" alt="Tank Ladder-menyn med kartan Ice Floe Sea och dagens topplista" loading="lazy" decoding="async"><figcaption>Menyerna PvP och Tank Ladder. Skärmbild: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 Under testet utforskade vi de flesta tillgängliga lägena och tyckte att rankat spel var mindre engagerande. Det är främst en fråga om personlig smak.
 
@@ -72,8 +66,6 @@ Vi delade våra iakttagelser med utvecklaren, som bekräftade att han vill under
 Bust-A-Tank har en butik där du kan köpa virtuell valuta via mikrotransaktioner.
 
 I versionen vi testade kostade paketen från 2,99 euro till 119,99 euro. Det finns också ett livssystem med tidsstyrd återhämtning och möjlighet att tjäna valuta genom att titta på belöningsannonser. Google Play-sidan anger att spelet innehåller annonser.
-
-<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/bust-a-tank/bust-a-tank-negozio.webp" width="709" height="1536" alt="Butiken i Bust-A-Tank med guldpaket från 2,99 till 119,99 euro, liv och belöningsvideor" loading="lazy" decoding="async"><figcaption>Butiken i versionen vi testade. Skärmbild: Soffia Cartuccia · Bust-A-Tank © Pagivo Games</figcaption></figure>
 
 Något positivt i vår upplevelse är att det går att komma framåt utan att behöva köpa uppgraderingar.
 
