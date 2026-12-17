@@ -46,7 +46,7 @@ Auf der Plattform MonTube lassen sich die Partien im Turm Aktion für Aktion ver
 
 Jay erklärte uns, dass die Replays der Turm-Runs über die Technologie Moncloud automatisch hochgeladen werden. Am 7. Dezember ließ sich dieser Upload nach seinen Angaben noch nicht abschalten.
 
-Der Einstieg ist kostenlos, im Desktop- oder Mobilbrowser, ohne Download und ohne Konto. Die offizielle Preisliste mit Stand vom 7. Dezember beschreibt außerdem einen optionalen Pass für einmalig 6,99 Pfund, mit unbegrenzten Runs im Turm und im Nuzlocke-Modus, Doppelkämpfen und zusätzlichen Speicherplätzen für Teams. Jay bestätigte uns, dass der Pass auch die Werbung entfernen soll. Den Bezahlvorgang haben wir nicht selbst überprüft, und auch wie häufig und wie störend die Werbung ist, haben wir nicht eingehend beurteilt.
+Der Einstieg ist kostenlos, im Desktop- oder Mobilbrowser, ohne Download und ohne Konto. Laut der offiziellen Preisliste mit Stand vom 7. Dezember umfasst die kostenlose Version unbegrenzte Open-Web-Kämpfe, drei Battle-Tower-Runs pro Tag und einen Nuzlocke-Run pro Woche. Dieselbe Preisliste beschreibt außerdem einen optionalen Pass für einmalig 6,99 Pfund, mit unbegrenzten Runs im Turm und im Nuzlocke-Modus, Doppelkämpfen und zusätzlichen Speicherplätzen für Teams. Jay bestätigte uns, dass der Pass auch die Werbung entfernen soll. Den Bezahlvorgang haben wir nicht selbst überprüft, und auch wie häufig und wie störend die Werbung ist, haben wir nicht eingehend beurteilt.
 
 ## Ein Universum, das über den Turm hinausgehen könnte
 

@@ -46,7 +46,7 @@ MonTube-alustalla voi seurata tornin pelikierroksia toiminto kerrallaan. Kyse ei
 
 Jay selitti meille, että tornikierrosten uusinnat ladataan automaattisesti palveluun Moncloud-tekniikan kautta. Hänen mukaansa latausta ei 7. joulukuuta vielä voinut poistaa käytöstä.
 
-Pelaamisen voi aloittaa ilmaiseksi tietokoneen tai mobiililaitteen selaimella ilman pelin lataamista tai tilin luomista. Virallisessa hinnastossa, joka on päivitetty 7. joulukuuta, kuvataan lisäksi valinnainen Pass, jonka kertahinta on 6,99 puntaa. Siihen kuuluvat rajattomat torni- ja Nuzlocke-kierrokset, parittaiset taistelut ja lisää tallennuspaikkoja joukkueille. Jay vahvisti meille, että Passin on tarkoitus myös poistaa mainokset. Emme ole itse tarkistaneet maksutapahtumaa emmekä arvioineet perusteellisesti mainosten määrää ja häiritsevyyttä.
+Pelaamisen voi aloittaa ilmaiseksi tietokoneen tai mobiililaitteen selaimella ilman pelin lataamista tai tilin luomista. Virallisen, 7. joulukuuta päivitetyn hinnaston mukaan ilmaisversioon kuuluvat rajattomat Open Web -taistelut, kolme Battle Tower -kierrosta päivässä ja yksi Nuzlocke-kierros viikossa. Samassa hinnastossa kuvataan lisäksi valinnainen Pass, jonka kertahinta on 6,99 puntaa. Siihen kuuluvat rajattomat torni- ja Nuzlocke-kierrokset, parittaiset taistelut ja lisää tallennuspaikkoja joukkueille. Jay vahvisti meille, että Passin on tarkoitus myös poistaa mainokset. Emme ole itse tarkistaneet maksutapahtumaa emmekä arvioineet perusteellisesti mainosten määrää ja häiritsevyyttä.
 
 ## Maailma, joka voi laajentua tornin ulkopuolelle
 

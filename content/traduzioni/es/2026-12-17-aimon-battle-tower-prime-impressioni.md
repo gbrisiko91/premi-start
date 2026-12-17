@@ -46,7 +46,7 @@ La plataforma MonTube permite seguir las partidas de la torre acción por acció
 
 Jay nos explicó que las repeticiones de las partidas de la torre se suben automáticamente mediante la tecnología Moncloud. A 7 de diciembre, según nos comunicó, todavía no era posible desactivar esa subida.
 
-Se puede empezar gratis, desde un navegador de escritorio o móvil, sin descargar el juego ni crear una cuenta. La lista de precios oficial, actualizada el 7 de diciembre, describe además un Pass opcional de 6,99 libras en un pago único, con partidas ilimitadas de la torre y de Nuzlocke, combates dobles y más espacios para guardar equipos. Jay nos confirmó que el Pass está pensado también para eliminar la publicidad. No hemos comprobado directamente el proceso de pago ni hemos valorado a fondo la frecuencia y lo invasivos que resultan los anuncios.
+Se puede empezar gratis, desde un navegador de escritorio o móvil, sin descargar el juego ni crear una cuenta. Según la lista de precios oficial, actualizada el 7 de diciembre, la versión gratuita incluye combates Open Web ilimitados, tres partidas de la Battle Tower al día y una partida de Nuzlocke a la semana. La misma lista describe además un Pass opcional de 6,99 libras en un pago único, con partidas ilimitadas de la torre y de Nuzlocke, combates dobles y más espacios para guardar equipos. Jay nos confirmó que el Pass está pensado también para eliminar la publicidad. No hemos comprobado directamente el proceso de pago ni hemos valorado a fondo la frecuencia y lo invasivos que resultan los anuncios.
 
 ## Un universo que podría ir más allá de la torre
 

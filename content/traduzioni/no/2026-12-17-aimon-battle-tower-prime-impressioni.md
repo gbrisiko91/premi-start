@@ -46,7 +46,7 @@ På plattformen MonTube kan man følge rundene i tårnet handling for handling. 
 
 Jay forklarte at reprisene av tårnrundene lastes opp automatisk gjennom teknologien Moncloud. Per 7. desember var det ifølge ham ennå ikke mulig å slå av denne opplastingen.
 
-Man kan begynne gratis, i nettleseren på datamaskin eller mobil, uten å laste ned spillet eller opprette en konto. Den offisielle prislisten, oppdatert 7. desember, beskriver også et valgfritt Pass til 6,99 pund som engangsbetaling, med ubegrensede runder i tårnet og Nuzlocke, dobbeltkamper og flere plasser til å lagre lag. Jay bekreftet at Passet også er ment å fjerne reklamen. Vi har ikke selv kontrollert betalingsløsningen, og vi har heller ikke vurdert grundig hvor hyppig og påtrengende reklamen er.
+Man kan begynne gratis, i nettleseren på datamaskin eller mobil, uten å laste ned spillet eller opprette en konto. Ifølge den offisielle prislisten, oppdatert 7. desember, omfatter gratisversjonen ubegrensede Open Web-kamper, tre Battle Tower-runder om dagen og én Nuzlocke-runde i uken. Den samme prislisten beskriver også et valgfritt Pass til 6,99 pund som engangsbetaling, med ubegrensede runder i tårnet og Nuzlocke, dobbeltkamper og flere plasser til å lagre lag. Jay bekreftet at Passet også er ment å fjerne reklamen. Vi har ikke selv kontrollert betalingsløsningen, og vi har heller ikke vurdert grundig hvor hyppig og påtrengende reklamen er.
 
 ## Et univers som kan strekke seg utover tårnet
 

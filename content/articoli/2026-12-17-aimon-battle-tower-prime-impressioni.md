@@ -66,7 +66,7 @@ La piattaforma MonTube permette di seguire le partite della torre azione dopo az
 
 Jay ci ha spiegato che i replay delle run della torre vengono caricati automaticamente attraverso la tecnologia Moncloud. Al 7 dicembre, secondo quanto ci ha comunicato, non era ancora possibile disattivare tale caricamento.
 
-Si può iniziare gratuitamente, da browser desktop o mobile, senza dover scaricare il gioco o creare un account. Il listino ufficiale aggiornato il 7 dicembre descrive inoltre un Pass facoltativo da 6,99 sterline una tantum, con run illimitate della torre e della Nuzlocke, combattimenti doppi e ulteriori slot per salvare le squadre. Jay ci ha confermato che il Pass è previsto anche per rimuovere la pubblicità. Non abbiamo verificato direttamente il checkout né valutato a fondo la frequenza e l'invasività degli annunci.
+Si può iniziare gratuitamente, da browser desktop o mobile, senza dover scaricare il gioco o creare un account. Secondo il listino ufficiale aggiornato il 7 dicembre, la versione gratuita comprende combattimenti Open Web illimitati, tre run della Battle Tower al giorno e una run Nuzlocke alla settimana. Lo stesso listino descrive inoltre un Pass facoltativo da 6,99 sterline una tantum, con run illimitate della torre e della Nuzlocke, combattimenti doppi e ulteriori slot per salvare le squadre. Jay ci ha confermato che il Pass è previsto anche per rimuovere la pubblicità. Non abbiamo verificato direttamente il checkout né valutato a fondo la frequenza e l'invasività degli annunci.
 
 ## Un universo che potrebbe andare oltre la torre
 

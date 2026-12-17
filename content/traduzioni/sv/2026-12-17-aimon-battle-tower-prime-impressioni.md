@@ -46,7 +46,7 @@ Plattformen MonTube gör det möjligt att följa rundorna i tornet handling för
 
 Jay förklarade för oss att repriserna av tornrundorna laddas upp automatiskt genom tekniken Moncloud. Den 7 december gick det enligt honom ännu inte att stänga av uppladdningen.
 
-Man kan börja gratis, i webbläsaren på dator eller mobil, utan att ladda ner spelet eller skapa ett konto. Den officiella prislistan, uppdaterad den 7 december, beskriver dessutom ett valfritt Pass för 6,99 pund som engångsbetalning, med obegränsade rundor i tornet och Nuzlocke, dubbelstrider och fler platser för att spara lag. Jay bekräftade att Passet också är tänkt att ta bort reklamen. Vi har inte själva kontrollerat betalningen och inte heller gjort någon djupare bedömning av hur ofta reklamen visas eller hur störande den är.
+Man kan börja gratis, i webbläsaren på dator eller mobil, utan att ladda ner spelet eller skapa ett konto. Enligt den officiella prislistan, uppdaterad den 7 december, ingår obegränsade Open Web-strider, tre Battle Tower-rundor om dagen och en Nuzlocke-runda i veckan i gratisversionen. Samma prislista beskriver dessutom ett valfritt Pass för 6,99 pund som engångsbetalning, med obegränsade rundor i tornet och Nuzlocke, dubbelstrider och fler platser för att spara lag. Jay bekräftade att Passet också är tänkt att ta bort reklamen. Vi har inte själva kontrollerat betalningen och inte heller gjort någon djupare bedömning av hur ofta reklamen visas eller hur störande den är.
 
 ## Ett universum som kan sträcka sig bortom tornet
 

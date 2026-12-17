@@ -46,7 +46,7 @@ The MonTube platform lets you follow tower runs action by action. These are not 
 
 Jay explained to us that replays of tower runs are uploaded automatically through the Moncloud technology. As of 7 December, according to what he told us, it was not yet possible to turn this upload off.
 
-You can start for free, from a desktop or mobile browser, without downloading the game or creating an account. The official price list, updated on 7 December, also describes an optional Pass costing a one-off £6.99, with unlimited tower and Nuzlocke runs, double battles and extra slots for saving teams. Jay confirmed to us that the Pass is also intended to remove advertising. We have not directly checked the checkout, nor assessed in depth how frequent or intrusive the ads are.
+You can start for free, from a desktop or mobile browser, without downloading the game or creating an account. According to the official price list, updated on 7 December, the free version includes unlimited Open Web battles, three Battle Tower runs a day and one Nuzlocke run a week. The same list also describes an optional Pass costing a one-off £6.99, with unlimited tower and Nuzlocke runs, double battles and extra slots for saving teams. Jay confirmed to us that the Pass is also intended to remove advertising. We have not directly checked the checkout, nor assessed in depth how frequent or intrusive the ads are.
 
 ## A universe that could go beyond the tower
 
