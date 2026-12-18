@@ -27,7 +27,7 @@ It should not be confused with the Premium Edition, which Epic sells separately 
 
 If you completed the free order before the deadline, the game is in your Epic library and stays there, even if you have not downloaded it yet. You also need a Ubisoft account to play, as the store page states. The game has voice acting in English, French, German, Spanish and Japanese.
 
-Since 18 December the [official Skull and Bones Deluxe Edition page](https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition) shows the full price again. The base game, without the Deluxe extras, is 90% off until 7 January 2027 at 16:00 UTC.
+Since 18 December the [official Skull and Bones Deluxe Edition page](https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition) shows that the Deluxe Edition is no longer free. When we checked the [Italian Epic store](https://store.epicgames.com/it/p/skull-and-bones) on 18 December, the base game, without the Deluxe extras, cost €2.99 with a 90% discount, valid until 7 January 2027 at 16:00 UTC. Prices in other countries may differ.
 
 ## Minimum PC requirements
 

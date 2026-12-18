@@ -27,7 +27,7 @@ Den ska inte förväxlas med Premium Edition, som Epic säljer separat och som d
 
 Den som slutförde den kostnadsfria beställningen före deadline har spelet i sitt Epic-bibliotek och får behålla det, även om det inte är nedladdat ännu. För att spela behövs också ett Ubisoft-konto, enligt butikssidan.
 
-Sedan 18 december visar den [officiella sidan för Skull and Bones Deluxe Edition](https://store.epicgames.com/sv/p/skull-and-bones--deluxe-edition) fullpris igen. Grundspelet, utan Deluxe-innehållet, är däremot nedsatt med 90 % till 7 januari 2027 kl. 17.00.
+Sedan 18 december visar den [officiella sidan för Skull and Bones Deluxe Edition](https://store.epicgames.com/sv/p/skull-and-bones--deluxe-edition) att Deluxe Edition inte längre är gratis. När vi kontrollerade den [italienska Epic-butiken](https://store.epicgames.com/it/p/skull-and-bones) den 18 december kostade grundspelet utan Deluxe-innehållet 2,99 € med 90 % rabatt, giltigt till 7 januari 2027 kl. 17.00 svensk tid. Priset kan skilja sig i andra länder.
 
 ## Minimikrav på pc
 

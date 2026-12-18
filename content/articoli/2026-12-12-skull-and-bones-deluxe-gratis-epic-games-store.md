@@ -17,6 +17,8 @@ verifica:
   controllata_il: 2026-12-18T11:30+01:00
   dubbi: []
 fonti:
+  - titolo: "Epic Games Store – Skull and Bones (gioco base, store italiano)"
+    url: "https://store.epicgames.com/it/p/skull-and-bones"
   - titolo: "Epic Games Store – Skull and Bones Deluxe Edition"
     url: "https://store.epicgames.com/it/p/skull-and-bones--deluxe-edition"
   - titolo: "Epic Games Store – Giochi gratuiti"
@@ -59,7 +61,7 @@ Non va confusa con la Premium Edition, che Epic vende a parte e che aggiunge ski
 
 Chi ha completato l'ordine gratuito prima della scadenza trova il gioco nella libreria Epic e lo può tenere, anche se non l'ha ancora scaricato. Per giocare serve un account Ubisoft, come indica la scheda. Il testo è in italiano, mentre il doppiaggio è disponibile in inglese, francese, tedesco, spagnolo e giapponese.
 
-Dal 18 dicembre la [pagina ufficiale di Skull and Bones Deluxe Edition](https://store.epicgames.com/it/p/skull-and-bones--deluxe-edition) mostra di nuovo il prezzo pieno. Il gioco base, senza i contenuti della Deluxe, è invece scontato del 90% fino al 7 gennaio 2027 alle 17:00 italiane.
+Dal 18 dicembre la [pagina ufficiale di Skull and Bones Deluxe Edition](https://store.epicgames.com/it/p/skull-and-bones--deluxe-edition) mostra che l'edizione Deluxe non è più gratuita. Al nostro controllo del 18 dicembre sullo [store italiano di Epic](https://store.epicgames.com/it/p/skull-and-bones), il gioco base, senza i contenuti della Deluxe, costava 2,99 € con lo sconto del 90%, valido fino al 7 gennaio 2027 alle 17:00 italiane.
 
 ## Requisiti minimi su PC
 

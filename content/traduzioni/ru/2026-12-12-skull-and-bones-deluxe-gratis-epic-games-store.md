@@ -27,7 +27,7 @@ slug: "skull-and-bones-deluxe-free-epic-games-store"
 
 Если вы оформили бесплатный заказ до окончания акции, игра осталась в библиотеке Epic, даже если вы её ещё не скачали. Для игры также нужен аккаунт Ubisoft, как указано на странице магазина.
 
-С 18 декабря [официальная страница Skull and Bones Deluxe Edition](https://store.epicgames.com/ru/p/skull-and-bones--deluxe-edition) снова показывает полную цену. Базовая игра без дополнений Deluxe при этом продаётся со скидкой 90% до 7 января 2027 года, 19:00 по Москве.
+С 18 декабря [официальная страница Skull and Bones Deluxe Edition](https://store.epicgames.com/ru/p/skull-and-bones--deluxe-edition) показывает, что Deluxe Edition больше не раздаётся бесплатно. При нашей проверке [итальянской версии магазина Epic](https://store.epicgames.com/it/p/skull-and-bones) 18 декабря базовая игра без дополнений Deluxe стоила 2,99 € со скидкой 90% до 7 января 2027 года, 19:00 по Москве. В других странах цена может отличаться.
 
 ## Минимальные требования для ПК
 
