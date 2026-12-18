@@ -1,13 +1,15 @@
 ---
-titolo: "Skull and Bones Deluxe Edition gratis i Epic Games Store til 17. desember"
-titolo_seo: "Skull and Bones gratis i Epic Games Store: slik får du det"
-sommario: "Skull and Bones Deluxe Edition er gratis på PC i Epic Games Store til 17. desember kl. 17.00 norsk tid. Hva den inneholder, hvordan du henter den og minstekrav."
+titolo: "Skull and Bones Deluxe Edition: gratistilbudet i Epic Games Store er over"
+titolo_seo: "Skull and Bones gratis i Epic: tilbudet er over"
+sommario: "Gratistilbudet på Skull and Bones Deluxe Edition i Epic Games Store gikk ut 17. desember kl. 17.00. Har du hentet det i tide, beholder du det for godt."
 slug: "skull-and-bones-deluxe-free-epic-games-store"
 ---
 
-**Epic Games Store** gir bort **Skull and Bones Deluxe Edition**, piratspillet fra **Ubisoft**, til alle som henter det på PC innen torsdag 17. desember 2026 kl. 17.00 norsk tid. Det er det første mysteriespillet i julesalget, som startet 10. desember.
+**Oppdatering 18. desember 2026:** kampanjen gikk ut 17. desember kl. 17.00 norsk tid. Skull and Bones Deluxe Edition er ikke lenger gratis i Epic Games Store.
 
-Når du har hentet spillet, blir det værende i biblioteket på kontoen, så dette er ikke en tidsbegrenset prøveversjon. Kampanjen gjelder Deluxe Edition og bare PC-versjonen for Windows, konsollene er ikke med. Ifølge Bricksub, som sjekker tilbudet land for land, og den russiske tilbudssiden Pepper.ru er gaven ikke tilgjengelig i Russland; den offisielle butikksiden oppgir ingen regionale begrensninger.
+**Epic Games Store** ga bort **Skull and Bones Deluxe Edition**, piratspillet fra **Ubisoft**, til alle som hentet det på PC innen torsdag 17. desember 2026 kl. 17.00 norsk tid. Det var det første mysteriespillet i julesalget, som startet 10. desember.
+
+Når du har hentet spillet, blir det værende i biblioteket på kontoen, så dette er ikke en tidsbegrenset prøveversjon. Kampanjen gjaldt Deluxe Edition og bare PC-versjonen for Windows, konsollene var ikke med. Ifølge Bricksub, som sjekker tilbudet land for land, og den russiske tilbudssiden Pepper.ru var gaven ikke tilgjengelig i Russland; den offisielle butikksiden oppgir ingen regionale begrensninger.
 
 ## Hva Deluxe Edition inneholder
 
@@ -21,15 +23,11 @@ Ifølge den offisielle butikksiden inneholder Deluxe Edition:
 
 Den må ikke forveksles med Premium Edition, som Epic selger separat, og som i tillegg har skins, en digital kunstbok og lydsporet.
 
-## Slik henter du Skull and Bones gratis
+## Hvis du hentet det i tide
 
-1. Logg inn på Epic Games-kontoen din, på nettsiden eller i launcheren.
-2. Åpne den [offisielle siden for Skull and Bones Deluxe Edition](https://store.epicgames.com/no/p/skull-and-bones--deluxe-edition) i Epic Games Store.
-3. Sjekk at prisen er null.
-4. Trykk på Hent og fullfør den gratis bestillingen.
-5. Sjekk at spillet vises i biblioteket.
+Fullførte du den gratis bestillingen før fristen, ligger spillet i Epic-biblioteket ditt og blir der, selv om du ikke har lastet det ned ennå. For å spille trenger du også en Ubisoft-konto, slik butikksiden oppgir.
 
-Du trenger ikke å laste det ned med en gang: det holder å fullføre bestillingen før fristen. For å spille trenger du også en Ubisoft-konto, slik butikksiden oppgir.
+Fra 18. desember viser den [offisielle siden for Skull and Bones Deluxe Edition](https://store.epicgames.com/no/p/skull-and-bones--deluxe-edition) full pris igjen. Grunnspillet, uten Deluxe-innholdet, er derimot 90 % billigere fram til 7. januar 2027 kl. 17.00.
 
 ## Minstekrav på PC
 
@@ -45,6 +43,6 @@ Anbefalte krav er Intel Core i7-8700K eller AMD Ryzen 5 3600, 16 GB RAM og et RT
 
 ## Epics julesalg
 
-Julesalget i Epic Games Store varer fra 10. desember 2026 til 7. januar 2027, med rabatter på opptil 75 % på utvalgte spill. Neste mysteriespill kommer 17. desember, når Skull and Bones utløper: Epic har ikke sagt hvilket det blir.
+Julesalget i Epic Games Store varer fra 10. desember 2026 til 7. januar 2027, med rabatter på utvalgte spill.
 
-Flere nyheter om PC-spill finner du i [PC-seksjonen vår](/categoria/pc/). Har du hentet det allerede?
+Flere nyheter om PC-spill finner du i [PC-seksjonen vår](/categoria/pc/). Rakk du å hente det i tide?

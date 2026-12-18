@@ -1,9 +1,10 @@
 ---
-titolo: "Skull and Bones Deluxe Edition gratis su Epic Games Store fino al 17 dicembre"
-titolo_seo: "Skull and Bones gratis su Epic Games Store: come riscattarlo"
-sommario: "Skull and Bones Deluxe Edition è gratis per PC su Epic Games Store fino al 17 dicembre alle 17:00. Cosa include, come riscattarlo e i requisiti minimi."
+titolo: "Skull and Bones Deluxe Edition: finita l'offerta gratis su Epic Games Store"
+titolo_seo: "Skull and Bones gratis su Epic: l'offerta è finita"
+sommario: "L'offerta gratis di Skull and Bones Deluxe Edition su Epic Games Store è finita il 17 dicembre alle 17:00. Chi l'ha riscattato in tempo lo tiene per sempre."
 parola_chiave: "skull and bones gratis"
 data: 2026-12-12
+aggiornato: 2026-12-18
 categoria: pc
 tag: [skull-and-bones, epic-games-store, giochi-gratis, ubisoft]
 viralita: 85
@@ -13,7 +14,7 @@ verifica:
   natura: ufficiale
   fonti_primarie: 3
   fonti_indipendenti: 6
-  controllata_il: 2026-12-12T09:00+01:00
+  controllata_il: 2026-12-18T11:30+01:00
   dubbi: []
 fonti:
   - titolo: "Epic Games Store – Skull and Bones Deluxe Edition"
@@ -36,9 +37,11 @@ fonti:
     url: "https://multiplayer.it/notizie/skull-and-bones-gioco-gratis-epic-games-store-10-dicembre-2026.html"
 ---
 
-**Epic Games Store** regala **Skull and Bones Deluxe Edition**, il gioco di pirati di **Ubisoft**, a chi lo riscatta su PC entro giovedì 17 dicembre 2026 alle 17:00 italiane (16:00 UTC). È il primo gioco misterioso delle offerte natalizie, partite il 10 dicembre.
+**Aggiornamento del 18 dicembre 2026:** la promozione è terminata il 17 dicembre alle 17:00 italiane. Skull and Bones Deluxe Edition non è più gratis su Epic Games Store.
 
-Una volta riscattato, il gioco resta nella libreria dell'account: non si tratta quindi di una prova a tempo. La promozione riguarda l'edizione Deluxe e solo la versione PC per Windows, le console sono escluse. Secondo Bricksub, che controlla l'offerta paese per paese, e il sito di offerte russo Pepper.ru, il regalo non è disponibile in Russia; la scheda ufficiale non indica limitazioni territoriali.
+**Epic Games Store** ha regalato **Skull and Bones Deluxe Edition**, il gioco di pirati di **Ubisoft**, a chi lo ha riscattato su PC entro giovedì 17 dicembre 2026 alle 17:00 italiane (16:00 UTC). Era il primo gioco misterioso delle offerte natalizie, partite il 10 dicembre.
+
+Una volta riscattato, il gioco resta nella libreria dell'account: non si tratta quindi di una prova a tempo. La promozione riguardava l'edizione Deluxe e solo la versione PC per Windows, le console sono escluse. Secondo Bricksub, che controlla l'offerta paese per paese, e il sito di offerte russo Pepper.ru, il regalo non era disponibile in Russia; la scheda ufficiale non indica limitazioni territoriali.
 
 ## Cosa include la Deluxe Edition
 
@@ -52,15 +55,11 @@ Attenzione a un dettaglio. Il Legendary Kingpin Boost si può attivare una sola 
 
 Non va confusa con la Premium Edition, che Epic vende a parte e che aggiunge skin, artbook digitale e colonna sonora.
 
-## Come riscattare Skull and Bones gratis
+## Chi l'ha riscattato in tempo
 
-1. Accedete al vostro account Epic Games, dal sito o dal launcher.
-2. Aprite la [pagina ufficiale di Skull and Bones Deluxe Edition](https://store.epicgames.com/it/p/skull-and-bones--deluxe-edition) su Epic Games Store.
-3. Controllate che il prezzo sia zero.
-4. Premete Ottieni e completate l'ordine gratuito.
-5. Verificate che il gioco compaia nella libreria.
+Chi ha completato l'ordine gratuito prima della scadenza trova il gioco nella libreria Epic e lo può tenere, anche se non l'ha ancora scaricato. Per giocare serve un account Ubisoft, come indica la scheda. Il testo è in italiano, mentre il doppiaggio è disponibile in inglese, francese, tedesco, spagnolo e giapponese.
 
-Non serve scaricarlo subito: per tenerlo basta completare l'ordine entro la scadenza. Per giocare serve anche un account Ubisoft, come indica la scheda. Il testo è in italiano, mentre il doppiaggio è disponibile in inglese, francese, tedesco, spagnolo e giapponese.
+Dal 18 dicembre la [pagina ufficiale di Skull and Bones Deluxe Edition](https://store.epicgames.com/it/p/skull-and-bones--deluxe-edition) mostra di nuovo il prezzo pieno. Il gioco base, senza i contenuti della Deluxe, è invece scontato del 90% fino al 7 gennaio 2027 alle 17:00 italiane.
 
 ## Requisiti minimi su PC
 
@@ -76,6 +75,6 @@ Per i requisiti consigliati servono un Intel Core i7-8700K o un AMD Ryzen 5 3600
 
 ## Le offerte natalizie di Epic
 
-I saldi natalizi di Epic Games Store vanno dal 10 dicembre 2026 al 7 gennaio 2027, con sconti fino al 75% su una selezione di giochi. Il prossimo gioco misterioso arriverà il 17 dicembre, quando scade Skull and Bones: Epic non ha detto quale sarà.
+I saldi natalizi di Epic Games Store vanno dal 10 dicembre 2026 al 7 gennaio 2027, con sconti su una selezione di giochi.
 
-Altre notizie sui giochi per computer sono nella nostra [sezione PC](/categoria/pc/). Lo avete già riscattato?
+Altre notizie sui giochi per computer sono nella nostra [sezione PC](/categoria/pc/). Siete riusciti a riscattarlo in tempo?

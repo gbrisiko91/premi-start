@@ -1,13 +1,15 @@
 ---
-titolo: "Skull and Bones Deluxe Edition gratis på Epic Games Store till 17 december"
-titolo_seo: "Skull and Bones gratis på Epic Games Store: så hämtar du det"
-sommario: "Skull and Bones Deluxe Edition är gratis på pc via Epic Games Store till 17 december kl. 17.00 svensk tid. Vad som ingår, hur du hämtar det och minimikrav."
+titolo: "Skull and Bones Deluxe Edition: gratiserbjudandet på Epic Games Store är slut"
+titolo_seo: "Skull and Bones gratis på Epic: erbjudandet är slut"
+sommario: "Gratiserbjudandet på Skull and Bones Deluxe Edition på Epic Games Store tog slut 17 december kl. 17.00. Den som hämtade det i tid får behålla det."
 slug: "skull-and-bones-deluxe-free-epic-games-store"
 ---
 
-**Epic Games Store** ger bort **Skull and Bones Deluxe Edition**, piratspelet från **Ubisoft**, till alla som hämtar det på pc senast torsdag 17 december 2026 kl. 17.00 svensk tid. Det är det första mysteriespelet i julrean, som började den 10 december.
+**Uppdatering 18 december 2026:** kampanjen tog slut den 17 december kl. 17.00 svensk tid. Skull and Bones Deluxe Edition är inte längre gratis på Epic Games Store.
 
-När spelet väl är hämtat stannar det i kontots bibliotek, så det är ingen tidsbegränsad provversion. Kampanjen gäller Deluxe Edition och bara pc-versionen för Windows, konsolerna ingår inte. Enligt Bricksub, som kontrollerar erbjudandet land för land, och den ryska erbjudandesajten Pepper.ru är gåvan inte tillgänglig i Ryssland; den officiella butikssidan anger inga regionala begränsningar.
+**Epic Games Store** gav bort **Skull and Bones Deluxe Edition**, piratspelet från **Ubisoft**, till alla som hämtade det på pc senast torsdag 17 december 2026 kl. 17.00 svensk tid. Det var det första mysteriespelet i julrean, som började den 10 december.
+
+När spelet väl är hämtat stannar det i kontots bibliotek, så det är ingen tidsbegränsad provversion. Kampanjen gällde Deluxe Edition och bara pc-versionen för Windows, konsolerna ingick inte. Enligt Bricksub, som kontrollerar erbjudandet land för land, och den ryska erbjudandesajten Pepper.ru var gåvan inte tillgänglig i Ryssland; den officiella butikssidan anger inga regionala begränsningar.
 
 ## Vad Deluxe Edition innehåller
 
@@ -21,15 +23,11 @@ En detalj är bra att känna till. Legendary Kingpin Boost kan bara aktiveras en
 
 Den ska inte förväxlas med Premium Edition, som Epic säljer separat och som dessutom har skins, en digital konstbok och soundtracket.
 
-## Så hämtar du Skull and Bones gratis
+## Om du hämtade det i tid
 
-1. Logga in på ditt Epic Games-konto, på webbplatsen eller i launchern.
-2. Öppna den [officiella sidan för Skull and Bones Deluxe Edition](https://store.epicgames.com/sv/p/skull-and-bones--deluxe-edition) på Epic Games Store.
-3. Kontrollera att priset är noll.
-4. Tryck på Hämta och slutför den kostnadsfria beställningen.
-5. Kontrollera att spelet syns i biblioteket.
+Den som slutförde den kostnadsfria beställningen före deadline har spelet i sitt Epic-bibliotek och får behålla det, även om det inte är nedladdat ännu. För att spela behövs också ett Ubisoft-konto, enligt butikssidan.
 
-Du behöver inte ladda ner det direkt: det räcker att slutföra beställningen före deadline. För att spela behövs också ett Ubisoft-konto, enligt butikssidan.
+Sedan 18 december visar den [officiella sidan för Skull and Bones Deluxe Edition](https://store.epicgames.com/sv/p/skull-and-bones--deluxe-edition) fullpris igen. Grundspelet, utan Deluxe-innehållet, är däremot nedsatt med 90 % till 7 januari 2027 kl. 17.00.
 
 ## Minimikrav på pc
 
@@ -45,6 +43,6 @@ De rekommenderade kraven är Intel Core i7-8700K eller AMD Ryzen 5 3600, 16 GB R
 
 ## Epics julrea
 
-Julrean på Epic Games Store pågår från 10 december 2026 till 7 januari 2027, med rabatter på upp till 75 % på utvalda spel. Nästa mysteriespel kommer den 17 december, när Skull and Bones löper ut: Epic har inte sagt vilket det blir.
+Julrean på Epic Games Store pågår från 10 december 2026 till 7 januari 2027, med rabatter på utvalda spel.
 
-Fler nyheter om pc-spel finns i vår [pc-sektion](/categoria/pc/). Har du redan hämtat det?
+Fler nyheter om pc-spel finns i vår [pc-sektion](/categoria/pc/). Hann du hämta det i tid?
