@@ -1,13 +1,15 @@
 ---
-titolo: "Skull and Bones Deluxe Edition ilmaiseksi Epicissä 17. joulukuuta asti"
-titolo_seo: "Skull and Bones ilmaiseksi Epicissä: näin lunastat sen"
-sommario: "Skull and Bones Deluxe Edition on ilmainen PC:lle Epic Games Storessa 17. joulukuuta klo 18.00 asti. Sisältö, lunastus ja vähimmäisvaatimukset."
+titolo: "Skull and Bones Deluxe Edition: ilmaistarjous Epic Games Storessa päättyi"
+titolo_seo: "Skull and Bones ilmaiseksi Epicissä: tarjous päättyi"
+sommario: "Skull and Bones Deluxe Editionin ilmaistarjous Epic Games Storessa päättyi 17. joulukuuta klo 18.00. Ajoissa lunastettu peli jää pysyvästi omaksi."
 slug: "skull-and-bones-deluxe-free-epic-games-store"
 ---
 
-**Epic Games Store** jakaa **Ubisoftin** merirosvopeliä **Skull and Bones Deluxe Edition** ilmaiseksi kaikille, jotka lunastavat sen PC:lle torstaihin 17. joulukuuta 2026 klo 18.00 mennessä Suomen aikaa. Se on joulualennusten ensimmäinen mysteeripeli, ja alennukset alkoivat 10. joulukuuta.
+**Päivitys 18.12.2026:** kampanja päättyi 17. joulukuuta klo 18.00 Suomen aikaa. Skull and Bones Deluxe Edition ei ole enää ilmainen Epic Games Storessa.
 
-Lunastettu peli jää tilin kirjastoon, joten kyse ei ole määräaikaisesta kokeiluversiosta. Tarjous koskee Deluxe Editionia ja vain Windows-PC:n versiota, konsolit eivät ole mukana. Tarjousta maittain seuraavan Bricksubin ja venäläisen tarjoussivuston Pepper.ru:n mukaan lahja ei ole saatavilla Venäjällä; virallisella kauppasivulla ei mainita alueellisia rajoituksia.
+**Epic Games Store** jakoi **Ubisoftin** merirosvopeliä **Skull and Bones Deluxe Edition** ilmaiseksi kaikille, jotka lunastivat sen PC:lle torstaihin 17. joulukuuta 2026 klo 18.00 mennessä Suomen aikaa. Se oli joulualennusten ensimmäinen mysteeripeli, ja alennukset alkoivat 10. joulukuuta.
+
+Lunastettu peli jää tilin kirjastoon, joten kyse ei ole määräaikaisesta kokeiluversiosta. Tarjous koski Deluxe Editionia ja vain Windows-PC:n versiota, konsolit eivät olleet mukana. Tarjousta maittain seuraavan Bricksubin ja venäläisen tarjoussivuston Pepper.ru:n mukaan lahja ei ollut saatavilla Venäjällä; virallisella kauppasivulla ei mainita alueellisia rajoituksia.
 
 ## Mitä Deluxe Edition sisältää
 
@@ -21,15 +23,11 @@ Yksi yksityiskohta kannattaa tietää. Legendary Kingpin Boostin voi aktivoida v
 
 Sitä ei pidä sekoittaa Premium Editioniin, jota Epic myy erikseen ja jossa on lisäksi ulkoasuja, digitaalinen taidekirja ja soundtrack.
 
-## Näin lunastat Skull and Bonesin ilmaiseksi
+## Jos lunastit pelin ajoissa
 
-1. Kirjaudu Epic Games -tilillesi verkkosivulla tai launcherissa.
-2. Avaa Epic Games Storessa [Skull and Bones Deluxe Editionin virallinen sivu](https://store.epicgames.com/fi/p/skull-and-bones--deluxe-edition).
-3. Tarkista, että hinta on nolla.
-4. Valitse Hanki ja viimeistele ilmainen tilaus.
-5. Tarkista, että peli näkyy kirjastossasi.
+Jos teit ilmaisen tilauksen ennen määräaikaa, peli on Epic-kirjastossasi ja jää sinne, vaikka et olisi vielä ladannut sitä. Pelaamiseen tarvitaan myös Ubisoft-tili, kuten kauppasivu kertoo.
 
-Peliä ei tarvitse ladata heti: riittää, että tilaus on tehty ennen määräaikaa. Pelaamiseen tarvitaan myös Ubisoft-tili, kuten kauppasivu kertoo.
+Joulukuun 18. päivästä lähtien [Skull and Bones Deluxe Editionin virallinen sivu](https://store.epicgames.com/fi/p/skull-and-bones--deluxe-edition) kertoo, ettei Deluxe Edition ole enää ilmainen. Kun tarkistimme [Epicin Italian kaupan](https://store.epicgames.com/it/p/skull-and-bones) 18. joulukuuta, peruspeli ilman Deluxe-sisältöjä maksoi 2,99 € 90 % alennuksella, joka on voimassa 7. tammikuuta 2027 klo 18.00 asti Suomen aikaa. Hinta voi olla eri muissa maissa.
 
 ## PC:n vähimmäisvaatimukset
 
@@ -45,6 +43,6 @@ Suositusvaatimuksiin kuuluvat Intel Core i7-8700K tai AMD Ryzen 5 3600, 16 Gt RA
 
 ## Epicin joulualennukset
 
-Epic Games Storen joulualennukset ovat voimassa 10. joulukuuta 2026 ja 7. tammikuuta 2027 välisenä aikana, ja valikoiduista peleistä saa jopa 75 % alennusta. Seuraava mysteeripeli tulee 17. joulukuuta, kun Skull and Bonesin tarjous päättyy: Epic ei ole kertonut, mikä se on.
+Epic Games Storen joulualennukset ovat voimassa 10. joulukuuta 2026 ja 7. tammikuuta 2027 välisenä aikana, ja valikoiduista peleistä saa alennusta.
 
-Lisää PC-pelien uutisia löytyy [PC-osiostamme](/categoria/pc/). Joko lunastit pelin?
+Lisää PC-pelien uutisia löytyy [PC-osiostamme](/categoria/pc/). Ehditkö lunastaa pelin ajoissa?
