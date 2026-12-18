@@ -13,18 +13,18 @@ verifica:
   natura: report
   fonti_primarie: 1
   fonti_indipendenti: 1
-  controllata_il: 2026-12-18T10:25+01:00
+  controllata_il: 2026-12-18T11:00+01:00
   dubbi: []
 fonti:
-  - titolo: "Mat Piscatella (Circana) su Bluesky – Risultati del mercato USA di novembre 2026, 17 dicembre 2026"
-    url: "https://bsky.app/profile/matpiscatella.bsky.social"
+  - titolo: "Circana – Top 10 video games, risultati di novembre 2026"
+    url: "https://www.circana.com/post/top-10-video-games"
   - titolo: "VGC – GTA 6 smashes US sales records, fuelling the games industry's biggest November on record"
     url: "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/"
 ---
 
 **Grand Theft Auto VI** ha fatto registrare il più grande lancio di sempre nel mercato videoludico degli Stati Uniti, calcolato sulle vendite in dollari. Lo dice il rapporto di **Circana** sul mese di novembre, pubblicato il 17 dicembre 2026.
 
-Il gioco di **Rockstar Games** è primo sia nella classifica di novembre sia in quella dell'anno. Secondo Circana è anche il titolo che ha incassato di più in assoluto su PS5 e su Xbox Series.
+Il gioco di **Rockstar Games** è primo sia nella classifica di novembre sia in quella dell'anno. Secondo Circana è anche il titolo che ha incassato di più in assoluto su PS5 e su Xbox Series nel mercato statunitense monitorato dalla società.
 
 ## GTA 6 e il record del mercato americano a novembre
 

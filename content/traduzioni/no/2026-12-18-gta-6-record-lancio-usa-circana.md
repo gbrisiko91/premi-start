@@ -7,7 +7,7 @@ slug: "gta-6-salgsrekord-usa-circana"
 
 **Grand Theft Auto VI** har hatt den største lanseringen noensinne i det amerikanske spillmarkedet, målt i salg i dollar. Det viser novemberrapporten fra **Circana**, publisert 17. desember 2026.
 
-Spillet fra **Rockstar Games** ligger øverst både på novemberlisten og på årslisten. Ifølge Circana er det også spillet som har solgt for mest noensinne på PS5 og på Xbox Series.
+Spillet fra **Rockstar Games** ligger øverst både på novemberlisten og på årslisten. Ifølge Circana er det også spillet som har solgt for mest noensinne på PS5 og på Xbox Series i det amerikanske markedet Circana følger.
 
 ## GTA 6 og rekordnovember i USA
 

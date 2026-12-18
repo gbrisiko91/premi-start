@@ -9,7 +9,7 @@ slug: "stranger-than-heaven-ilmainen-demo-ps5-xbox"
 
 ## Stranger Than Heaven -demo: mitä siinä on
 
-Demo kattaa pelin alun. Päähenkilö on Makoto Daito, ja tarina alkaa Kokurasta Fukuokan prefektuurista vuonna 1915. Se on ensimmäinen pelin viidestä kaupungista, joista jokainen sijoittuu eri aikakauteen: seuraavina ovat Kure 1929, Minami (Osaka) 1943, Atami 1951 ja Shinjuku 1965.
+Demo kattaa pelin alun. Päähenkilö on Makoto Daito, ja demossa pääsee tutkimaan Kokuraa Fukuokan prefektuurissa vuonna 1915. Se on ensimmäinen pelin viidestä japanilaisesta kaupungista, joista jokainen sijoittuu eri aikakauteen: seuraavina ovat Kure 1929, Minami (Osaka) 1943, Atami 1951 ja Shinjuku 1965.
 
 Taisteluissa Daiton kehon oikeaa ja vasenta puolta ohjataan erikseen: toisella kädellä torjutaan ja toisella vastataan. Lisäksi demossa on kykyjen ja aseiden kehittämistä, sivutarinoita, tehtäviä ja minipelejä.
 

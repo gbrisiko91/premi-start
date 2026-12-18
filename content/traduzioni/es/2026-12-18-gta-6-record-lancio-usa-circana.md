@@ -7,7 +7,7 @@ slug: "gta-6-record-ventas-estados-unidos-circana"
 
 **Grand Theft Auto VI** ha logrado el mayor lanzamiento de la historia del mercado de videojuegos de Estados Unidos, medido en ventas en dólares. Lo indica el informe de **Circana** sobre noviembre, publicado el 17 de diciembre de 2026.
 
-El juego de **Rockstar Games** es el número uno tanto en la lista de noviembre como en la del año. Según Circana, también es el título que más ha facturado de siempre en PS5 y en Xbox Series.
+El juego de **Rockstar Games** es el número uno tanto en la lista de noviembre como en la del año. Según Circana, también es el título que más ha facturado de siempre en PS5 y en Xbox Series dentro del mercado estadounidense que analiza Circana.
 
 ## GTA 6 y el récord del mercado estadounidense en noviembre
 

@@ -7,7 +7,7 @@ slug: "gta-6-us-sales-record-circana"
 
 **Grand Theft Auto VI**が、金額ベースで米国ゲーム市場史上最大のローンチを記録した。2026年12月17日に公開された**Circana**の11月レポートで明らかになった。
 
-**Rockstar Games**の同作は、11月の月間ランキングと年間ランキングの両方で1位。Circanaによると、PS5とXbox Seriesでも歴代で最も売上の大きいゲームになった。
+**Rockstar Games**の同作は、11月の月間ランキングと年間ランキングの両方で1位。Circanaによると、同社が調査する米国市場では、PS5とXbox Seriesでも歴代で最も売上の大きいゲームになった。
 
 ## GTA 6と米国市場の11月記録
 

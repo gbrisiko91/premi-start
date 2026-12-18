@@ -7,7 +7,7 @@ slug: "gta-6-us-verkaufsrekord-circana"
 
 **Grand Theft Auto VI** hat den größten Launch in der Geschichte des US-Videospielmarkts hingelegt, gemessen am Umsatz in Dollar. Das geht aus dem November-Bericht von **Circana** hervor, der am 17. Dezember 2026 erschienen ist.
 
-Das Spiel von **Rockstar Games** führt sowohl die November-Charts als auch die Jahrescharts an. Laut Circana ist es zudem das umsatzstärkste Spiel aller Zeiten auf PS5 und auf Xbox Series.
+Das Spiel von **Rockstar Games** führt sowohl die November-Charts als auch die Jahrescharts an. Laut Circana ist es zudem das umsatzstärkste Spiel aller Zeiten auf PS5 und auf Xbox Series im von Circana erfassten US-Markt.
 
 ## GTA 6 und der Novemberrekord des US-Markts
 

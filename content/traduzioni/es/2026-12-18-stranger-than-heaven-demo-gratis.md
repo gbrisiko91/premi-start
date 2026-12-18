@@ -9,7 +9,7 @@ slug: "stranger-than-heaven-demo-gratis-ps5-xbox"
 
 ## Stranger Than Heaven demo: qué contiene
 
-La demo cubre el comienzo del juego. El protagonista es Makoto Daito y la historia empieza en Kokura, en la prefectura de Fukuoka, en 1915. Es la primera de las cinco ciudades del juego, cada una en una época distinta: después llegan Kure en 1929, Minami (Osaka) en 1943, Atami en 1951 y Shinjuku en 1965.
+La demo cubre el comienzo del juego. El protagonista es Makoto Daito y la demo permite explorar Kokura, en la prefectura de Fukuoka, en 1915. Es la primera de las cinco ciudades japonesas del juego, cada una en una época distinta: después llegan Kure en 1929, Minami (Osaka) en 1943, Atami en 1951 y Shinjuku en 1965.
 
 En el combate se controlan por separado el lado derecho y el izquierdo del cuerpo de Daito: con una mano se bloquea y con la otra se contraataca. También hay mejoras de habilidades y armas, historias secundarias, misiones y minijuegos.
 

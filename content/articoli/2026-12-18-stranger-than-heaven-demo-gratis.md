@@ -1,7 +1,7 @@
 ---
 titolo: "Stranger Than Heaven, disponibile la demo gratis su PS5 e Xbox"
 titolo_seo: "Stranger Than Heaven: demo gratis su PS5 e Xbox"
-sommario: "La demo gratuita di Stranger Than Heaven è uscita su PS5 e Xbox Series X|S: si gioca a Kokura nel 1915 e i salvataggi passano al gioco completo."
+sommario: "La demo gratuita di Stranger Than Heaven è uscita su PS5 e Xbox Series X|S: si esplora Kokura nel 1915 e i salvataggi passano al gioco completo."
 parola_chiave: "stranger than heaven demo"
 data: 2026-12-18
 categoria: console
@@ -30,7 +30,7 @@ fonti:
 
 ## Stranger Than Heaven demo: cosa contiene
 
-La demo copre l'inizio del gioco. Il protagonista è Makoto Daito e la storia parte a Kokura, nella prefettura di Fukuoka, nel 1915. È la prima delle cinque città del gioco, ognuna in un'epoca diversa: seguono Kure nel 1929, Minami (Osaka) nel 1943, Atami nel 1951 e Shinjuku nel 1965.
+La demo copre l'inizio del gioco. Il protagonista è Makoto Daito e la demo permette di esplorare Kokura, nella prefettura di Fukuoka, nel 1915. È la prima delle cinque città giapponesi del gioco, ognuna in un'epoca diversa: seguono Kure nel 1929, Minami (Osaka) nel 1943, Atami nel 1951 e Shinjuku nel 1965.
 
 Nel combattimento si controllano separatamente il lato destro e il lato sinistro del corpo di Daito: con una mano si para, con l'altra si contrattacca. Ci sono anche il potenziamento di abilità e armi, storie secondarie, missioni e minigiochi.
 

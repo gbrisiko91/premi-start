@@ -7,7 +7,7 @@ slug: "gta-6-myyntiennatys-yhdysvallat-circana"
 
 **Grand Theft Auto VI** on tehnyt Yhdysvaltain pelimarkkinoiden historian suurimman julkaisun dollarimääräisellä myynnillä mitattuna. Asia käy ilmi **Circanan** marraskuun raportista, joka julkaistiin 17. joulukuuta 2026.
 
-**Rockstar Gamesin** peli on ykkönen sekä marraskuun että koko vuoden listalla. Circanan mukaan se on myös kaikkien aikojen eniten myynyt peli PS5:llä ja Xbox Seriesillä.
+**Rockstar Gamesin** peli on ykkönen sekä marraskuun että koko vuoden listalla. Circanan mukaan se on myös Yhdysvaltain markkinoilla kaikkien aikojen eniten myynyt peli PS5:llä ja Xbox Seriesillä.
 
 ## GTA 6 ja Yhdysvaltain marraskuun ennätys
 

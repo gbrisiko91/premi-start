@@ -9,7 +9,7 @@ slug: "stranger-than-heaven-gratisdemo-ps5-xbox"
 
 ## Stranger Than Heaven-demo: det här ingår
 
-Demot täcker spelets början. Huvudpersonen heter Makoto Daito, och berättelsen börjar i Kokura i Fukuoka prefektur år 1915. Det är den första av spelets fem städer, var och en i en egen epok: sedan följer Kure 1929, Minami (Osaka) 1943, Atami 1951 och Shinjuku 1965.
+Demot täcker spelets början. Huvudpersonen heter Makoto Daito, och demot låter dig utforska Kokura i Fukuoka prefektur år 1915. Det är den första av spelets fem japanska städer, var och en i en egen epok: sedan följer Kure 1929, Minami (Osaka) 1943, Atami 1951 och Shinjuku 1965.
 
 I striderna styr du höger och vänster sida av Daitos kropp var för sig: med ena handen blockerar du, med den andra kontrar du. Dessutom finns uppgradering av förmågor och vapen, sidohistorier, uppdrag och minispel.
 

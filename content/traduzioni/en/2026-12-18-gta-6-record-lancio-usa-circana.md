@@ -7,7 +7,7 @@ slug: "gta-6-us-sales-record-circana"
 
 **Grand Theft Auto VI** has had the biggest launch ever in the US video game market, measured by dollar sales. That is according to **Circana**'s November report, published on 17 December 2026.
 
-The **Rockstar Games** title is number one in both the November and the year-to-date charts. Circana says it is also the best-selling game ever in dollar terms on PS5 and on Xbox Series.
+The **Rockstar Games** title is number one in both the November and the year-to-date charts. Circana says it is also the best-selling game ever in dollar terms on PS5 and on Xbox Series in the US market Circana tracks.
 
 ## GTA 6 and the US market's November record
 
