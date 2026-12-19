@@ -3,8 +3,6 @@ titolo: "Nintendo Direct по фильму о Zelda пройдёт 22 декаб
 titolo_seo: "Nintendo Direct по фильму Zelda: дата и время"
 sommario: "Nintendo 22 декабря в 17:00 по Москве покажет Direct, посвящённый только фильму The Legend of Zelda, с новыми кадрами. Информации об играх не будет."
 slug: "nintendo-direct-film-zelda-22-dekabrya"
-alt_immagine: "Официальный логотип фильма The Legend of Zelda на чёрном фоне"
-crediti_immagine: "Изображение: Nintendo, официальный сайт фильма The Legend of Zelda"
 ---
 
 **Nintendo** анонсировала **Nintendo Direct**, полностью посвящённый фильму **The Legend of Zelda**. Трансляция пройдёт во **вторник, 22 декабря 2026 года, в 17:00 по московскому времени**.

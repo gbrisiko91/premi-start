@@ -8,19 +8,18 @@ categoria: console
 tag: [nintendo-direct, the-legend-of-zelda, nintendo, film]
 viralita: 82
 bozza: false
-immagine: "https://assets.nintendo.com/image/upload/f_jpg/q_auto/b_black,c_pad,w_1600,h_900/Nintendo%20Direct/urG4hp5vl9f6faQM/logo_RGB"
-alt_immagine: "Logo ufficiale del film The Legend of Zelda su sfondo nero"
-crediti_immagine: "Immagine: Nintendo, sito ufficiale del film The Legend of Zelda"
 verifica:
   stato: verificata
   natura: ufficiale
-  fonti_primarie: 2
+  fonti_primarie: 3
   fonti_indipendenti: 2
   controllata_il: 2026-12-19T09:10+01:00
   dubbi: []
 fonti:
   - titolo: "Nintendo – The Legend of Zelda (Movie) Direct 12.22.2026"
     url: "https://www.nintendo.com/zelda-movie/index.html"
+  - titolo: "Nintendo Italia – The Legend of Zelda, pagina ufficiale del film (al cinema dal 30/04/2027)"
+    url: "https://www.nintendo.com/it-it/Altro/The-Legend-of-Zelda-3186349.html"
   - titolo: "Nintendo – The Legend of Zelda, pagina ufficiale del film (uscita 30/04/2027)"
     url: "https://www.nintendo.com/us/movies/the-legend-of-zelda/"
   - titolo: "Multiplayer.it – Il film di The Legend of Zelda ha un titolo e un logo ufficiale"

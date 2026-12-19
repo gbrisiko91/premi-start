@@ -3,8 +3,6 @@ titolo: "У 007 First Light будет официальное продолжен
 titolo_seo: "007 First Light: продолжение официально анонсировано"
 sommario: "IO Interactive и Amazon MGM Studios подтвердили продолжение 007 First Light. Продажи первой игры превысили 5 млн копий; названия и даты выхода сиквела пока нет."
 slug: "007-first-light-prodolzhenie-anonsirovano"
-alt_immagine: "Логотип 007 с логотипами IO Interactive и Amazon MGM Studios, официальное изображение анонса продолжения"
-crediti_immagine: "Изображение: IO Interactive / Amazon MGM Studios, официальный анонс от 18.12.2026"
 ---
 
 **IO Interactive** и **Amazon MGM Studios** 18 декабря 2026 года объявили, что в разработке находится продолжение **007 First Light**. Датская студия будет разрабатывать и издавать новое приключение Джеймса Бонда в сотрудничестве с Amazon MGM Studios.

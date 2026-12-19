@@ -3,8 +3,6 @@ titolo: "ゼルダの伝説の映画に特化したNintendo Directが12月22日�
 titolo_seo: "ゼルダ映画のNintendo Direct、日時が決定"
 sommario: "任天堂は12月22日23時から、映画『ゼルダの伝説』だけを扱うNintendo Directを放送します。映画の新映像を紹介し、ゲームの情報はありません。"
 slug: "nintendo-direct-zelda-movie-22-december"
-alt_immagine: "黒背景の映画『ゼルダの伝説』公式ロゴ"
-crediti_immagine: "画像：任天堂、映画『ゼルダの伝説』公式サイト"
 ---
 
 **任天堂**は、映画『**ゼルダの伝説**』だけを扱う**Nintendo Direct**の放送を発表した。放送は**2026年12月22日（火）23時**（日本時間）から。

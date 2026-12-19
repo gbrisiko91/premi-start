@@ -3,8 +3,6 @@ titolo: "007 First Light is getting an official sequel: James Bond will return"
 titolo_seo: "007 First Light sequel officially announced"
 sommario: "IO Interactive and Amazon MGM Studios confirm a sequel to 007 First Light. The first game has passed 5 million copies; the sequel has no title or date yet."
 slug: "007-first-light-sequel-announced"
-alt_immagine: "007 logo with the IO Interactive and Amazon MGM Studios marks, official image from the sequel announcement"
-crediti_immagine: "Image: IO Interactive / Amazon MGM Studios, official announcement of 18/12/2026"
 ---
 
 **IO Interactive** and **Amazon MGM Studios** announced on 18 December 2026 that a sequel to **007 First Light** is in development. The Danish studio will develop and publish James Bond's next adventure in collaboration with Amazon MGM Studios.

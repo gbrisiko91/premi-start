@@ -3,8 +3,6 @@ titolo: "007 First Light saa virallisen jatko-osan: James Bond palaa"
 titolo_seo: "007 First Light: jatko-osa virallisesti julkistettu"
 sommario: "IO Interactive ja Amazon MGM Studios vahvistavat 007 First Lightin jatko-osan. Ensimmäinen peli on ylittänyt 5 miljoonaa kappaletta; nimeä ja päivää ei vielä ole."
 slug: "007-first-light-jatko-osa-julkistettu"
-alt_immagine: "007-logo sekä IO Interactiven ja Amazon MGM Studiosin merkit, jatko-osan julkistuksen virallinen kuva"
-crediti_immagine: "Kuva: IO Interactive / Amazon MGM Studios, virallinen tiedote 18.12.2026"
 ---
 
 **IO Interactive** ja **Amazon MGM Studios** kertoivat 18. joulukuuta 2026, että **007 First Lightin** jatko-osa on kehityksessä. Tanskalainen studio kehittää ja julkaisee James Bondin uuden seikkailun yhteistyössä Amazon MGM Studiosin kanssa.

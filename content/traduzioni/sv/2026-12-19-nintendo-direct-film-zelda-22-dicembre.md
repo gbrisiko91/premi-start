@@ -3,8 +3,6 @@ titolo: "Nintendo Direct om Zelda-filmen 22 december: tid och vad du kan vänta 
 titolo_seo: "Nintendo Direct om Zelda-filmen: datum och tid"
 sommario: "Nintendo sänder den 22 december kl. 15.00 en Direct som bara handlar om filmen The Legend of Zelda, med nya scener. Ingen information om spel utlovas."
 slug: "nintendo-direct-zelda-filmen-22-december"
-alt_immagine: "Officiell logotyp för filmen The Legend of Zelda på svart bakgrund"
-crediti_immagine: "Bild: Nintendo, officiell webbplats för filmen The Legend of Zelda"
 ---
 
 **Nintendo** har tillkännagett en **Nintendo Direct** som enbart handlar om filmen **The Legend of Zelda**. Den sänds **tisdag 22 december 2026 kl. 15.00** svensk tid.

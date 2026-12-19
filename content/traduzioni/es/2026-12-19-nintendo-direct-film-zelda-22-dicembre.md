@@ -3,8 +3,6 @@ titolo: "Nintendo Direct de la película de Zelda el 22 de diciembre: hora y qu�
 titolo_seo: "Nintendo Direct de la película de Zelda: fecha y hora"
 sommario: "Nintendo emitirá el 22 de diciembre a las 15:00 un Direct dedicado solo a la película de The Legend of Zelda, con nuevas escenas. No habrá información de juegos."
 slug: "nintendo-direct-pelicula-zelda-22-diciembre"
-alt_immagine: "Logo oficial de la película The Legend of Zelda sobre fondo negro"
-crediti_immagine: "Imagen: Nintendo, web oficial de la película The Legend of Zelda"
 ---
 
 **Nintendo** ha anunciado un **Nintendo Direct** dedicado exclusivamente a la película **The Legend of Zelda**. Se emitirá el **martes 22 de diciembre de 2026 a las 15:00**, hora peninsular española.
