@@ -14,11 +14,15 @@ In den 90 Minuten mit dem Puzzlespiel von **SWRS** hatte ich Spaß. Und einer de
 
 Jeder freie Stein, den man antippt, landet in einer Leiste mit sieben Feldern. Sobald drei gleiche darin liegen, verschwinden sie und machen Platz. Ziel ist es, den Tisch zu leeren, bevor die Leiste voll ist.
 
+<figure class="immagine-testo immagine-video"><video src="/media/glass-atelier/glass-atelier-tutorial.mp4" poster="/media/glass-atelier/glass-atelier-tutorial-poster.webp" controls preload="none" playsinline width="608" height="1318" aria-label="Das Tutorial: Drei gleiche Steine in der Leiste verschwinden"></video><figcaption>Das Tutorial: Drei gleiche Steine in der Leiste verschwinden. Gameplay-Video mit Originalton: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio; laut dem Studio wurde bei der visuellen Gestaltung generative KI eingesetzt.</figcaption></figure>
+
 In Level 12 hatte ich nur noch ein freies Feld. In der Leiste lagen bereits zwei Steine mit Bergen und zwei mit Kirschen. Ein Stein mit einer hellblauen Welle verdeckte teilweise die beiden, die mir für die Trios fehlten. Um die Welle wegzunehmen, hätte ich den letzten Platz belegt.
 
 <figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/glass-atelier/glass-atelier-livello-12.webp" width="720" height="1560" alt="Level 12 von Glass Atelier: Mahjong mit fast voller Leiste aus Steinen" loading="lazy" decoding="async"><figcaption>Level 12: nur noch ein freies Feld, und die hellblaue Welle liegt auf den Steinen, die mir fehlten. Gameplay-Aufnahme: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio; laut dem Studio wurde bei der visuellen Gestaltung generative KI eingesetzt.</figcaption></figure>
 
 Ich habe den Bonus genutzt, der der Leiste ein Feld hinzufügt. Danach konnte ich die Welle entfernen und zwei Trios hintereinander abschließen, zuerst die Berge und dann die Kirschen.
+
+<figure class="immagine-testo immagine-video"><video src="/media/glass-atelier/glass-atelier-livello-12.mp4" poster="/media/glass-atelier/glass-atelier-livello-12-poster.webp" controls preload="none" playsinline width="608" height="1318" aria-label="Level 12: Ich nutze den Bonus, der der Leiste ein Feld hinzufügt"></video><figcaption>Level 12: Ich nutze den Bonus, der der Leiste ein Feld hinzufügt. Gameplay-Video mit Originalton: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio; laut dem Studio wurde bei der visuellen Gestaltung generative KI eingesetzt.</figcaption></figure>
 
 Insgesamt fand ich das Spiel einfach. Ich hatte Zeit, mich an die Kombinationen zu gewöhnen. Dann wurden die Tische innerhalb weniger Levels voller, und ich konnte Hilfen schon vor Beginn einer Partie auswählen. Vielleicht wirkte das Spiel deshalb bisher nicht eintönig auf mich.
 
@@ -26,9 +30,11 @@ Insgesamt fand ich das Spiel einfach. Ich hatte Zeit, mich an die Kombinationen 
 
 In jedem Level kann man bis zu drei Sterne verdienen, genug für ein Glasstück. Für das erste der zwanzig Fenster, das mit dem Reiher, braucht man zwölf Stücke.
 
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-inizio.webp" width="709" height="1536" alt="Das Reiherfenster noch in Schwarz-Weiß, bevor das erste Stück eingesetzt ist" loading="lazy" decoding="async"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-completata.webp" width="720" height="1560" alt="Das fertige Reiherfenster, farbiges Licht fällt auf die Dielen des Ateliers" loading="lazy" decoding="async"><figcaption>Das Reiherfenster vor dem ersten Glasstück und nach dem zwölften. Gameplay-Aufnahmen: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio; laut dem Studio wurde bei der visuellen Gestaltung generative KI eingesetzt.</figcaption></figure>
+
 Als ich nach dem zwölften Level das letzte eingesetzt hatte, verschwanden die Schaltflächen für einige Sekunden vom Bildschirm. Das Licht fiel durch das Fenster und färbte sogar die Dielen des Ateliers.
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-inizio.webp" width="709" height="1536" alt="Das Reiherfenster noch in Schwarz-Weiß, bevor das erste Stück eingesetzt ist" loading="lazy" decoding="async"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-completata.webp" width="720" height="1560" alt="Das fertige Reiherfenster, farbiges Licht fällt auf die Dielen des Ateliers" loading="lazy" decoding="async"><figcaption>Das Reiherfenster vor dem ersten Glasstück und nach dem zwölften. Gameplay-Aufnahmen: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio; laut dem Studio wurde bei der visuellen Gestaltung generative KI eingesetzt.</figcaption></figure>
+<figure class="immagine-testo immagine-video"><video src="/media/glass-atelier/glass-atelier-vetrata-completata.mp4" poster="/media/glass-atelier/glass-atelier-vetrata-completata-poster.webp" controls preload="none" playsinline width="608" height="1318" aria-label="Das letzte Stück vervollständigt das Reiherfenster"></video><figcaption>Das letzte Stück vervollständigt das Reiherfenster. Gameplay-Video mit Originalton: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio; laut dem Studio wurde bei der visuellen Gestaltung generative KI eingesetzt.</figcaption></figure>
 
 Die Grafik hat mir gefallen, und Musik und Soundeffekte passten für mich zur Atmosphäre des Ateliers. Auf meinem Smartphone lief das Spiel flüssig, und während des Tests bin ich auf keine Fehler gestoßen. Menüs und Tutorial-Anleitungen waren auf Italienisch.
 

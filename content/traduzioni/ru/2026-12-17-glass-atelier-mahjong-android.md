@@ -14,11 +14,15 @@ slug: "glass-atelier-mahjong-android"
 
 Каждая свободная плитка, которую вы нажимаете, попадает в панель с семью ячейками. Как только набираются три одинаковые, они исчезают и освобождают место. Цель в том, чтобы очистить стол, пока панель не заполнилась.
 
+<figure class="immagine-testo immagine-video"><video src="/media/glass-atelier/glass-atelier-tutorial.mp4" poster="/media/glass-atelier/glass-atelier-tutorial-poster.webp" controls preload="none" playsinline width="608" height="1318" aria-label="Обучение: три одинаковые плитки в панели исчезают"></video><figcaption>Обучение: три одинаковые плитки в панели исчезают. Видео игрового процесса с оригинальным звуком: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio; студия сообщает, что использовала генеративный ИИ при создании визуального оформления.</figcaption></figure>
+
 На 12-м уровне у меня осталась всего одна свободная ячейка. В панели уже лежали две плитки с горами и две с вишнями. Плитка с голубой волной частично закрывала те две, которых не хватало для троек. Чтобы убрать волну, мне пришлось бы занять последнее место.
 
 <figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/glass-atelier/glass-atelier-livello-12.webp" width="720" height="1560" alt="12-й уровень Glass Atelier: Mahjong, панель плиток почти заполнена" loading="lazy" decoding="async"><figcaption>12-й уровень: осталась одна свободная ячейка, а голубая волна лежит на нужных мне плитках. Снимок экрана из игры: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio; студия сообщает, что использовала генеративный ИИ при создании визуального оформления.</figcaption></figure>
 
 Я воспользовался бонусом, который добавляет в панель ещё одну ячейку. После этого я смог убрать волну и собрать две тройки подряд, сначала горы, потом вишни.
+
+<figure class="immagine-testo immagine-video"><video src="/media/glass-atelier/glass-atelier-livello-12.mp4" poster="/media/glass-atelier/glass-atelier-livello-12-poster.webp" controls preload="none" playsinline width="608" height="1318" aria-label="12-й уровень: использую бонус, который добавляет в панель ещё одну ячейку"></video><figcaption>12-й уровень: использую бонус, который добавляет в панель ещё одну ячейку. Видео игрового процесса с оригинальным звуком: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio; студия сообщает, что использовала генеративный ИИ при создании визуального оформления.</figcaption></figure>
 
 В целом игра показалась мне простой. У меня было время освоиться с сочетаниями. Затем, за несколько уровней, столы стали плотнее, и я мог выбирать помощь ещё до начала партии. Возможно, поэтому игра пока не показалась мне однообразной.
 
@@ -26,9 +30,11 @@ slug: "glass-atelier-mahjong-android"
 
 На каждом уровне можно заработать до трёх звёзд, и этого хватает, чтобы вставить один кусочек стекла. Для первого из двадцати витражей, с цаплей, нужно двенадцать кусочков.
 
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-inizio.webp" width="709" height="1536" alt="Витраж с цаплей ещё чёрно-белый, до того как вставлен первый кусочек" loading="lazy" decoding="async"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-completata.webp" width="720" height="1560" alt="Готовый витраж с цаплей и цветной свет на полу мастерской" loading="lazy" decoding="async"><figcaption>Витраж с цаплей до первого кусочка стекла и после двенадцатого. Снимки экрана из игры: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio; студия сообщает, что использовала генеративный ИИ при создании визуального оформления.</figcaption></figure>
+
 Когда после двенадцатого уровня я вставил последний, кнопки на несколько секунд исчезли с экрана. Свет проходил сквозь витраж и окрашивал даже половицы мастерской.
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-inizio.webp" width="709" height="1536" alt="Витраж с цаплей ещё чёрно-белый, до того как вставлен первый кусочек" loading="lazy" decoding="async"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-completata.webp" width="720" height="1560" alt="Готовый витраж с цаплей и цветной свет на полу мастерской" loading="lazy" decoding="async"><figcaption>Витраж с цаплей до первого кусочка стекла и после двенадцатого. Снимки экрана из игры: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio; студия сообщает, что использовала генеративный ИИ при создании визуального оформления.</figcaption></figure>
+<figure class="immagine-testo immagine-video"><video src="/media/glass-atelier/glass-atelier-vetrata-completata.mp4" poster="/media/glass-atelier/glass-atelier-vetrata-completata-poster.webp" controls preload="none" playsinline width="608" height="1318" aria-label="Последний кусочек завершает витраж с цаплей"></video><figcaption>Последний кусочек завершает витраж с цаплей. Видео игрового процесса с оригинальным звуком: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio; студия сообщает, что использовала генеративный ИИ при создании визуального оформления.</figcaption></figure>
 
 Графика мне понравилась, а музыка и звуковые эффекты, на мой взгляд, подходили к атмосфере мастерской. На моём смартфоне игра работала плавно, и во время теста я не столкнулся с ошибками. Меню и инструкции обучения были на итальянском языке.
 

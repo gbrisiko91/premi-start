@@ -14,11 +14,15 @@ I de 90 minuttene med puslespillet fra **SWRS** hadde jeg det gøy. Og en av gru
 
 Hver ledige brikke du trykker på, havner i en linje med sju ruter. Så snart du har samlet tre like, forsvinner de og frigjør plass. Målet er å rydde bordet før linjen blir full.
 
+<figure class="immagine-testo immagine-video"><video src="/media/glass-atelier/glass-atelier-tutorial.mp4" poster="/media/glass-atelier/glass-atelier-tutorial-poster.webp" controls preload="none" playsinline width="608" height="1318" aria-label="Opplæringen: tre like brikker i linjen forsvinner"></video><figcaption>Opplæringen: tre like brikker i linjen forsvinner. Spillvideo med originallyd: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio, som opplyser at det har brukt generativ KI i den visuelle utformingen.</figcaption></figure>
+
 På nivå 12 satt jeg igjen med én ledig rute. I linjen hadde jeg allerede to brikker med fjell og to med kirsebær. En brikke med en lyseblå bølge dekket delvis de to jeg manglet for å fullføre trioene. Å flytte bølgen ville ha tatt den siste plassen.
 
 <figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/glass-atelier/glass-atelier-livello-12.webp" width="720" height="1560" alt="Nivå 12 i Glass Atelier: Mahjong med linjen av brikker nesten full" loading="lazy" decoding="async"><figcaption>Nivå 12: bare én ledig rute og den lyseblå bølgen over brikkene jeg manglet. Skjermbilde fra spillet: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio, som opplyser at det har brukt generativ KI i den visuelle utformingen.</figcaption></figure>
 
 Jeg brukte bonusen som gir linjen én ekstra rute. Da kunne jeg fjerne bølgen og fullføre to trioer på rad, først fjellene og så kirsebærene.
+
+<figure class="immagine-testo immagine-video"><video src="/media/glass-atelier/glass-atelier-livello-12.mp4" poster="/media/glass-atelier/glass-atelier-livello-12-poster.webp" controls preload="none" playsinline width="608" height="1318" aria-label="Nivå 12: jeg bruker bonusen som gir linjen én ekstra rute"></video><figcaption>Nivå 12: jeg bruker bonusen som gir linjen én ekstra rute. Spillvideo med originallyd: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio, som opplyser at det har brukt generativ KI i den visuelle utformingen.</figcaption></figure>
 
 Alt i alt syntes jeg spillet var enkelt. Jeg fikk tid til å bli vant til kombinasjonene. Så, i løpet av noen få nivåer, ble bordene fullere, og jeg kunne velge hjelpemidler før partiet i det hele tatt begynte. Kanskje er det derfor spillet ikke har virket repetitivt på meg så langt.
 
@@ -26,9 +30,11 @@ Alt i alt syntes jeg spillet var enkelt. Jeg fikk tid til å bli vant til kombin
 
 På hvert nivå kan du tjene opptil tre stjerner, nok til å sette inn én glassbit. Det første av de tjue vinduene, hegren, krever tolv biter.
 
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-inizio.webp" width="709" height="1536" alt="Hegrevinduet fortsatt i svart-hvitt, før den første biten er satt inn" loading="lazy" decoding="async"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-completata.webp" width="720" height="1560" alt="Det ferdige hegrevinduet, med farget lys som faller på gulvet i atelieret" loading="lazy" decoding="async"><figcaption>Hegrevinduet før den første glassbiten og etter den tolvte. Skjermbilder fra spillet: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio, som opplyser at det har brukt generativ KI i den visuelle utformingen.</figcaption></figure>
+
 Da jeg satte inn den siste, etter det tolvte nivået, forsvant knappene fra skjermen i noen sekunder. Lyset falt gjennom vinduet og farget til og med gulvplankene i atelieret.
 
-<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-inizio.webp" width="709" height="1536" alt="Hegrevinduet fortsatt i svart-hvitt, før den første biten er satt inn" loading="lazy" decoding="async"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-completata.webp" width="720" height="1560" alt="Det ferdige hegrevinduet, med farget lys som faller på gulvet i atelieret" loading="lazy" decoding="async"><figcaption>Hegrevinduet før den første glassbiten og etter den tolvte. Skjermbilder fra spillet: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio, som opplyser at det har brukt generativ KI i den visuelle utformingen.</figcaption></figure>
+<figure class="immagine-testo immagine-video"><video src="/media/glass-atelier/glass-atelier-vetrata-completata.mp4" poster="/media/glass-atelier/glass-atelier-vetrata-completata-poster.webp" controls preload="none" playsinline width="608" height="1318" aria-label="Den siste biten fullfører hegrevinduet"></video><figcaption>Den siste biten fullfører hegrevinduet. Spillvideo med originallyd: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio, som opplyser at det har brukt generativ KI i den visuelle utformingen.</figcaption></figure>
 
 Grafikken likte jeg, og jeg syntes musikken og lydeffektene passet til stemningen i atelieret. På smarttelefonen min gikk spillet jevnt, og jeg støtte ikke på feil under testen. Menyene og instruksjonene i opplæringen var på italiensk.
 
