@@ -90,5 +90,28 @@
       "/media/glass-atelier/glass-atelier-vetrata-completata.mp4",
       "/media/glass-atelier/glass-atelier-vetrata-completata-poster.webp"
     ]
+  },
+  {
+    "id": "adalute-visualhacker",
+    "stato": "attiva",
+    "titolare": "David Bailey / AdaluteGames",
+    "evidenza": "registro-privato:L-014",
+    "data": "2026-12-19",
+    "scadenza": null,
+    "ambiti": ["sito", "anteprime", "social"],
+    "lingue": ["it", "en", "de", "es", "no", "sv", "fi", "ja", "ru"],
+    "asset": [
+      "https://soffiacartuccia.it/img/articoli/visualhacker/visualhacker-menu-principale.webp",
+      "https://soffiacartuccia.it/img/articoli/visualhacker/visualhacker-menu-principale.jpg",
+      "/img/articoli/visualhacker/visualhacker-tutorial-hacking.webp",
+      "/img/articoli/visualhacker/visualhacker-appartamento-protagonista.webp",
+      "/img/articoli/visualhacker/visualhacker-computer-hackerabile.webp",
+      "/media/visualhacker/visualhacker-gameplay-01.mp4",
+      "/media/visualhacker/visualhacker-gameplay-01-poster.webp",
+      "/media/visualhacker/visualhacker-gameplay-02.mp4",
+      "/media/visualhacker/visualhacker-gameplay-02-poster.webp",
+      "/media/visualhacker/visualhacker-trailer-muto.mp4",
+      "/media/visualhacker/visualhacker-trailer-muto-poster.webp"
+    ]
   }
 ]
