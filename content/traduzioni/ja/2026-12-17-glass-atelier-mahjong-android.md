@@ -16,6 +16,8 @@ Androidで**Glass Atelier: Mahjong**を9レベル遊んだ時点で、スイレ�
 
 レベル12では、空きマスがひとつしか残っていなかった。バーにはすでに山のタイルが2枚、サクランボのタイルが2枚あった。青い波のタイルが、3枚そろえるのに足りない2枚を一部ふさいでいた。波を動かせば、最後のマスが埋まってしまう。
 
+<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/glass-atelier/glass-atelier-livello-12.webp" width="720" height="1560" alt="タイルのバーがほぼ埋まったGlass Atelier: Mahjongのレベル12" loading="lazy" decoding="async"><figcaption>レベル12：空きマスは残りひとつ。足りない2枚の上に青い波のタイルが重なっている。ゲーム画面のキャプチャ：Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio。同スタジオはビジュアルデザインに生成AIを使用したと説明している。</figcaption></figure>
+
 そこで、バーにマスをひとつ追加するブースターを使った。これで波を取り除き、まず山、次にサクランボと、3枚そろいを2回続けて消すことができた。
 
 全体として、ゲームはシンプルだと感じた。組み合わせに慣れる時間は十分にあった。その後、数レベルのうちにテーブルが混み合うようになり、プレイを始める前からサポートアイテムを選べるようになった。今のところ単調に感じないのは、そのせいかもしれない。
@@ -25,6 +27,8 @@ Androidで**Glass Atelier: Mahjong**を9レベル遊んだ時点で、スイレ�
 各レベルでは最大で星3つを獲得でき、それでガラスのピースを1枚はめ込める。20枚あるステンドグラスのうち最初の1枚、サギの絵には12枚のピースが必要だ。
 
 12レベル目を終えて最後のピースをはめると、数秒間ボタンが画面から消えた。光がステンドグラスを通り抜け、アトリエの床板まで色づかせた。
+
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-inizio.webp" width="709" height="1536" alt="最初のピースをはめる前の、まだ白黒のサギのステンドグラス" loading="lazy" decoding="async"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-completata.webp" width="720" height="1560" alt="完成したサギのステンドグラスと、アトリエの床に差し込む色とりどりの光" loading="lazy" decoding="async"><figcaption>最初のガラスのピースをはめる前と、12枚目をはめた後のサギのステンドグラス。ゲーム画面のキャプチャ：Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio。同スタジオはビジュアルデザインに生成AIを使用したと説明している。</figcaption></figure>
 
 グラフィックは気に入ったし、音楽と効果音もアトリエの雰囲気に合っていると感じた。私のスマートフォンでは動作は滑らかで、プレイ中にバグには遭遇しなかった。メニューとチュートリアルの説明はイタリア語で表示された。
 

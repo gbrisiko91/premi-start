@@ -16,6 +16,8 @@ Varje fri bricka du trycker på hamnar i en rad med sju rutor. Så fort du har s
 
 På nivå 12 hade jag bara en ledig ruta kvar. I raden låg redan två brickor med berg och två med körsbär. En bricka med en ljusblå våg täckte delvis de två jag behövde för att fullborda trioerna. Att flytta vågen skulle ha tagit den sista platsen.
 
+<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/glass-atelier/glass-atelier-livello-12.webp" width="720" height="1560" alt="Nivå 12 i Glass Atelier: Mahjong med raden av brickor nästan full" loading="lazy" decoding="async"><figcaption>Nivå 12: bara en ledig ruta och den ljusblå vågen över brickorna jag saknade. Skärmbild från spelet: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio, som uppger att det har använt generativ AI i den visuella formgivningen.</figcaption></figure>
+
 Jag använde bonusen som ger raden en extra ruta. Då kunde jag ta bort vågen och klara två trior i rad, först bergen och sedan körsbären.
 
 Överlag tyckte jag att spelet var enkelt. Jag fick tid att vänja mig vid kombinationerna. Sedan, inom några nivåer, blev borden mer fyllda och jag kunde välja hjälpmedel redan innan omgången började. Kanske är det därför spelet inte har känts repetitivt för mig hittills.
@@ -25,6 +27,8 @@ Jag använde bonusen som ger raden en extra ruta. Då kunde jag ta bort vågen o
 På varje nivå kan du tjäna upp till tre stjärnor, precis nog för att sätta in en glasbit. Det första av de tjugo fönstren, hägern, kräver tolv bitar.
 
 När jag satte in den sista, efter den tolfte nivån, försvann knapparna från skärmen i några sekunder. Ljuset föll genom fönstret och färgade till och med golvplankorna i ateljén.
+
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-inizio.webp" width="709" height="1536" alt="Hägerfönstret fortfarande i svartvitt, innan den första biten är insatt" loading="lazy" decoding="async"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-completata.webp" width="720" height="1560" alt="Det färdiga hägerfönstret, med färgat ljus som faller på ateljégolvet" loading="lazy" decoding="async"><figcaption>Hägerfönstret före den första glasbiten och efter den tolfte. Skärmbilder från spelet: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio, som uppger att det har använt generativ AI i den visuella formgivningen.</figcaption></figure>
 
 Jag gillade grafiken och tyckte att musiken och ljudeffekterna passade ateljéns stämning. På min smartphone flöt spelet på bra och jag stötte inte på några buggar under testet. Menyerna och instruktionerna i handledningen var på italienska.
 

@@ -3,17 +3,17 @@ titolo: "Glass Atelier: Mahjong, ancora una partita per finire la vetrata"
 titolo_seo: "Glass Atelier: Mahjong, prime impressioni su Android"
 sommario: "Ho provato Glass Atelier: Mahjong per 90 minuti su Android. Fra tris di tessere e vetrate da colorare, ecco a chi consiglierei il puzzle di SWRS."
 parola_chiave: "glass atelier mahjong"
-data: 2026-12-17
+data: 2026-12-19
 categoria: industria
 tag: [glass-atelier-mahjong, swrs, indie, giochi-mobile, prime-impressioni]
 bozza: false
 verifica:
   stato: verificata
   natura: recensione
-  revisione_umana: "Prime impressioni in prima persona di Gianmarco Buono dopo 90 minuti su Android, testo della prova approvato il 17/12/2026. Winter Update, lingue, iOS e uso dell'IA attribuiti a SWRS Studio (comunicazione del 17/12/2026) e confrontati con la scheda Google Play il 18/12/2026; approvazione umana obbligatoria."
+  revisione_umana: "Prime impressioni in prima persona di Gianmarco Buono dopo 90 minuti su Android, testo della prova approvato il 17/12/2026. Winter Update, lingue, iOS e uso dell'IA attribuiti a SWRS Studio (comunicazione del 17/12/2026) e confrontati con la scheda Google Play il 18/12/2026. Tre catture documentali nel corpo approvate singolarmente da Gianmarco il 19/12/2026 (eccezione documentale §5, voce swrs-glass-atelier); approvazione umana obbligatoria."
   fonti_primarie: 2
   fonti_indipendenti: 0
-  controllata_il: 2026-12-18T19:20+01:00
+  controllata_il: 2026-12-19T18:40+01:00
   dubbi: []
 fonti:
   - titolo: "Glass Atelier: Mahjong su Google Play, scheda ufficiale di SWRS"
@@ -32,6 +32,8 @@ Ogni tessera libera che tocchi finisce in una barra con sette caselle. Appena ne
 
 Al livello 12 mi sono ritrovato con una sola casella libera. Nella barra avevo già due tessere con le montagne e due con le ciliegie. Una tessera con un’onda azzurra copriva in parte le due che mi mancavano per completare i tris. Per spostare l’onda avrei occupato l’ultimo posto.
 
+<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/glass-atelier/glass-atelier-livello-12.webp" width="720" height="1560" alt="Il livello 12 di Glass Atelier: Mahjong con la barra quasi piena di tessere" loading="lazy" decoding="async"><figcaption>Il livello 12: una sola casella libera e l’onda azzurra sopra le tessere che mi mancavano. Cattura di gameplay: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio, che dichiara di aver usato l’IA generativa nella progettazione visiva.</figcaption></figure>
+
 Ho sfruttato il bonus che aggiunge una casella alla barra. A quel punto ho potuto togliere l’onda e chiudere due tris di fila, prima con le montagne e poi con le ciliegie.
 
 Nel complesso ho trovato il gioco semplice. Ho avuto il tempo di prendere confidenza con gli abbinamenti. Poi, nel giro di pochi livelli, i tavoli si sono fatti più affollati e ho potuto scegliere gli aiuti prima ancora di cominciare la partita. Forse è per questo che finora il gioco non mi è sembrato ripetitivo.
@@ -41,6 +43,8 @@ Nel complesso ho trovato il gioco semplice. Ho avuto il tempo di prendere confid
 Con ogni livello si possono guadagnare fino a tre stelle, quanto basta per inserire un pezzo di vetro. Per la prima delle venti vetrate, quella dell’airone, servono dodici pezzi.
 
 Quando ho sistemato l’ultimo, dopo il dodicesimo livello, i pulsanti sono spariti dallo schermo per qualche secondo. La luce filtrava attraverso la vetrata e colorava persino le assi del pavimento dell’atelier.
+
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-inizio.webp" width="709" height="1536" alt="La vetrata dell’airone ancora in bianco e nero, prima di inserire il primo pezzo" loading="lazy" decoding="async"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-completata.webp" width="720" height="1560" alt="La vetrata dell’airone completata, con la luce colorata sul pavimento dell’atelier" loading="lazy" decoding="async"><figcaption>La vetrata dell’airone prima del primo pezzo di vetro e dopo il dodicesimo. Catture di gameplay: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio, che dichiara di aver usato l’IA generativa nella progettazione visiva.</figcaption></figure>
 
 La grafica mi è piaciuta e ho trovato la musica e gli effetti sonori adatti all’atmosfera dell’atelier. Sul mio smartphone il gioco è stato fluido e durante la prova non ho riscontrato bug. I menu e le istruzioni del tutorial erano in italiano.
 

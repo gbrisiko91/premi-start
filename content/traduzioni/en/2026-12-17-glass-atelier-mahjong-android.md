@@ -16,6 +16,8 @@ Every free tile you tap goes into a bar with seven slots. As soon as you collect
 
 On level 12 I was left with a single free slot. In the bar I already had two tiles with mountains and two with cherries. A tile with a blue wave partly covered the two I needed to complete the triples. Moving the wave would have taken up the last slot.
 
+<figure class="immagine-testo immagine-ritratto"><img src="/img/articoli/glass-atelier/glass-atelier-livello-12.webp" width="720" height="1560" alt="Level 12 of Glass Atelier: Mahjong with the tile bar almost full" loading="lazy" decoding="async"><figcaption>Level 12: one free slot left and the blue wave sitting on the tiles I still needed. Gameplay capture: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio, which states that it used generative AI in its visual design.</figcaption></figure>
+
 I used the booster that adds a slot to the bar. At that point I could remove the wave and clear two triples in a row, first the mountains and then the cherries.
 
 Overall I found the game simple. I had time to get comfortable with the matches. Then, within a few levels, the tables became more crowded and I could choose helpers before even starting a round. Maybe that is why the game has not felt repetitive to me so far.
@@ -25,6 +27,8 @@ Overall I found the game simple. I had time to get comfortable with the matches.
 Each level can earn you up to three stars, which is enough to place one piece of glass. The first of the twenty windows, the heron, needs twelve pieces.
 
 When I placed the last one, after the twelfth level, the buttons disappeared from the screen for a few seconds. Light filtered through the window and even coloured the floorboards of the atelier.
+
+<figure class="immagine-testo immagine-coppia"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-inizio.webp" width="709" height="1536" alt="The heron window still in black and white, before the first piece is placed" loading="lazy" decoding="async"><img src="/img/articoli/glass-atelier/glass-atelier-vetrata-airone-completata.webp" width="720" height="1560" alt="The finished heron window, with coloured light falling on the atelier floor" loading="lazy" decoding="async"><figcaption>The heron window before the first piece of glass and after the twelfth. Gameplay captures: Soffia Cartuccia · Glass Atelier: Mahjong © SWRS Studio, which states that it used generative AI in its visual design.</figcaption></figure>
 
 I liked the graphics, and I found the music and sound effects suited to the atmosphere of the atelier. On my smartphone the game ran smoothly and I did not run into any bugs during the session. The menus and the tutorial instructions were in Italian.
 
