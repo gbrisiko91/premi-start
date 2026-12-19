@@ -3,6 +3,8 @@ titolo: "PS Plus desember 2026: Tony Hawk's Pro Skater 3+4, Dragon Ball og Amnes
 titolo_seo: "PS Plus desember 2026: månedens gratisspill"
 sommario: "PS Plus desember 2026: fra 1. desember kan abonnenter laste ned Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 og Amnesia: The Bunker til 4. januar."
 slug: "ps-plus-desember-2026-spill"
+alt_immagine: "Offisielt reklamebilde for Tony Hawk's Pro Skater 3 + 4"
+crediti_immagine: "Bilde: Activision via Steam"
 ---
 
 Sony har kunngjort månedens spill i **PlayStation Plus** for desember 2026: **Tony Hawk's Pro Skater 3+4**, **Dragon Ball Xenoverse 2** og Amnesia: The Bunker. Kunngjøringen kom i går, 25. november, klokken 17.30 italiensk tid på PlayStation Blog. De tre spillene kan legges til i biblioteket fra tirsdag 1. desember til mandag 4. januar, med alle abonnementsnivåer (Essential, Extra eller Premium).

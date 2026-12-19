@@ -3,6 +3,8 @@ titolo: "PS Plus 2026年12月：Tony Hawk's Pro Skater 3+4、Dragon Ball、Amnes
 titolo_seo: "PS Plus 2026年12月のフリープレイ：今月の無料ゲーム"
 sommario: "PS Plus 2026年12月：Tony Hawk's Pro Skater 3+4、Dragon Ball Xenoverse 2、Amnesia: The Bunkerが登場"
 slug: "ps-plus-december-2026-games"
+alt_immagine: "Tony Hawk's Pro Skater 3 + 4の公式プロモーション画像"
+crediti_immagine: "画像：Activision（Steam）"
 ---
 
 Sonyが2026年12月の**PlayStation Plus**フリープレイを発表した。**Tony Hawk's Pro Skater 3+4**、**Dragon Ball Xenoverse 2**、そしてAmnesia: The Bunkerの3本だ。発表は昨日11月25日、イタリア時間17時30分にPlayStation Blogで行われた。3タイトルは12月1日（火）から1月4日（月）まで、どのプラン（Essential、Extra、Premium）でもライブラリに追加できる。

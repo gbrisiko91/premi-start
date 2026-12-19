@@ -8,6 +8,10 @@ categoria: industria
 tag: [exoprimal, capcom, server, giochi-online]
 viralita: 62
 bozza: false
+immagine: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1286320/header.jpg?t=1795568630"
+immagine_riserva: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1286320/capsule_616x353.jpg"
+alt_immagine: "Immagine promozionale ufficiale di Exoprimal dalla pagina Steam di Capcom"
+crediti_immagine: "Immagine: Capcom via Steam"
 verifica:
   stato: verificata
   natura: ufficiale

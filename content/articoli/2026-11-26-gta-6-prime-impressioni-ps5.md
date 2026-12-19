@@ -7,6 +7,10 @@ data: 2026-11-26
 categoria: console
 tag: [gta-6, rockstar-games, ps5, gameplay, prime-impressioni]
 bozza: false
+immagine: "https://www.rockstargames.com/VI/_next/static/media/poster_full.0az_iud2g3y4j.jpg?akim=1&imdensity=1&imwidth=3840"
+immagine_riserva: "https://www.rockstargames.com/VI/_next/static/media/meta.0t8ty~nlmxq2s.jpg?yvw8ZozOI7a7Kz1war9qe"
+alt_immagine: "Poster ufficiale di Grand Theft Auto VI"
+crediti_immagine: "Immagine: Rockstar Games, sito ufficiale di GTA VI"
 verifica:
   stato: verificata
   natura: recensione

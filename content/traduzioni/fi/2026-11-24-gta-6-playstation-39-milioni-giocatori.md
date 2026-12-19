@@ -3,6 +3,8 @@ titolo: "GTA 6:lla 39 miljoonaa pelaajaa PS5:llä: Sonyn kaikkien aikojen suurin
 titolo_seo: "GTA 6 PS5:llä: 39 miljoonaa pelaajaa julkaisussa"
 sommario: "GTA 6 ylittää PS5:llä 39 miljoonaa yksittäistä pelaajaa 19.-22. marraskuuta: Sonylle se on PlayStationin historian suurin julkaisu, 683 miljoonaa tuntia."
 slug: "gta-6-ps5-39-miljoonaa-pelaajaa"
+alt_immagine: "Grand Theft Auto VI:n virallinen juliste"
+crediti_immagine: "Kuva: Rockstar Games, GTA VI:n virallinen sivusto"
 ---
 
 **GTA 6** keräsi **PlayStation 5:llä** yli 39 miljoonaa yksittäistä pelaajaa neljän ensimmäisen päivän aikana. Asiasta kertoi **Sony Interactive Entertainment** [PlayStation Blogin](https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/) kirjoituksessa, joka julkaistiin Italian aikaa yöllä 23. ja 24. marraskuuta välillä: Sonylle kyseessä on PlayStationin historian suurin julkaisu kolmen vuosikymmenen ja viiden konsolisukupolven ajalta.

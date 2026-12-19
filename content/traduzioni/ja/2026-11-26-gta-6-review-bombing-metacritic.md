@@ -3,6 +3,8 @@ titolo: "GTA 6をめぐりMetacriticでレビュー爆撃、SoulCaliburや時の
 titolo_seo: "GTA 6のレビュー爆撃がMetacriticで拡大、名作も被害に"
 sommario: "GTA 6のMetacriticスコアは批評家99、ユーザー5.7。レビュー爆撃は今やSoulCaliburや時のオカリナなどの名作にもゼロ点として飛び火している。"
 slug: "gta-6-review-bombing-metacritic-soulcalibur-ocarina"
+alt_immagine: "Grand Theft Auto VIの公式ポスター"
+crediti_immagine: "画像：Rockstar Games、GTA VI公式サイト"
 ---
 
 **Metacritic**で**GTA 6**をめぐる点数争いが名作にまで広がっている。ここ数日、Dreamcast版**SoulCalibur**やThe Legend of Zelda: Ocarina of Timeといった人気作に、ゲームとはまったく関係のないゼロ点や一行レビューが殺到しているのだ。この現象は11月22日から23日にかけてXで注目され、Time Extension、TheGamer、Notebookcheckが報じた。
