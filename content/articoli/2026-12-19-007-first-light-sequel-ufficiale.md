@@ -8,6 +8,9 @@ categoria: console
 tag: [007-first-light, io-interactive, james-bond, amazon-mgm-studios]
 viralita: 84
 bozza: false
+immagine: "https://cms.ioi.dk/media/42go2mm4/sequel_announcementlogo_1500.jpg?quality=78&hmac=2727fa78acbd18e659a3f4ce93ccfe4e816070aff9b3bbfd24692d0c6e4b486b"
+alt_immagine: "Logo 007 con i marchi di IO Interactive e Amazon MGM Studios, immagine ufficiale dell'annuncio del sequel"
+crediti_immagine: "Immagine: IO Interactive / Amazon MGM Studios, comunicato ufficiale del 18/12/2026"
 verifica:
   stato: verificata
   natura: ufficiale
