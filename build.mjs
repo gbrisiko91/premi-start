@@ -25,6 +25,7 @@ import { GUIDE_RUBRICHE } from "./strumenti/guide-rubriche.mjs";
 import { META_RUBRICHE } from "./strumenti/meta-rubriche.mjs";
 import { localizzaLinkArticoli } from "./strumenti/localizza-link-articoli.mjs";
 import { strutturaIntervista } from "./strumenti/intervista.mjs";
+import { srcLocale } from "./strumenti/url-immagini.mjs";
 import { selezionaCarosello, urlImmagineSicuro, TESTI_CAROSELLO, FALLBACK_CAROSELLO, ROTAZIONE_MS } from "./strumenti/carosello-home.mjs";
 import { R, USCITE, SONDAGGI, NEWSLETTER } from "./rubriche.mjs";
 import { TESTI_NAV, renderNavigazione, tastoMenu, selezionaOriginali, pianoHome, ancoreHome, filtraAncore, selezionaRecensioni, selezionaRecensioneHome } from "./strumenti/navigazione.mjs";
@@ -218,6 +219,8 @@ function leggiPagine() {
 // Se l'immagine principale non si carica, si prova quella di riserva; se manca anche quella, resta la copertina colorata.
 const QUANDO_ERRORE = `if(this.dataset.riserva){this.src=this.dataset.riserva;this.dataset.riserva=''}else{(this.closest('figure')||this).remove()}`;
 function img({ src, riserva = "", alt = "", lazy = true, priorita = false, classe = "" }) {
+  src = srcLocale(src, config.url);
+  riserva = srcLocale(riserva, config.url);
   return `<img${classe ? ` class="${classe}"` : ""} src="${esc(src)}"${riserva ? ` data-riserva="${esc(riserva)}"` : ""} alt="${esc(alt)}" loading="${lazy ? "lazy" : "eager"}"${priorita ? ' fetchpriority="high"' : ""} decoding="async" referrerpolicy="no-referrer" onerror="${QUANDO_ERRORE}">`;
 }
 // Immagini nel testo: ![testo alternativo](url "crediti") diventa una figura con didascalia
