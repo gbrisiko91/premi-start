@@ -277,6 +277,8 @@ main { max-width: 78rem; margin: 0 auto; padding: 0 1rem 5rem; }
 .immagine-testo.immagine-coppia img { width: 48%; max-width: 16rem; height: auto; max-height: none; object-fit: contain; }
 .immagine-testo.immagine-coppia figcaption { flex-basis: 100%; }
 .immagine-testo.immagine-video video { display: block; width: 100%; max-width: 22rem; height: auto; margin: 0 auto; border-radius: 14px; }
+/* Video orizzontali (16:9) a tutta larghezza del testo, senza ritagli (SC-VH-01) */
+.immagine-testo.immagine-video-orizzontale video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin: 0 auto; border-radius: 14px; background: var(--notte); }
 .briciole { display: flex; gap: .5rem; font-family: var(--display); font-weight: 600; font-size: .85rem; color: var(--tenue); margin-bottom: 1rem; }
 .briciole a { text-decoration: none; }
 .briciole a:hover { color: var(--testo); text-decoration: underline; }
