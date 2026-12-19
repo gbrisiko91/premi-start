@@ -14,13 +14,15 @@ crediti_immagine: "Immagine: Nintendo, sito ufficiale del film The Legend of Zel
 verifica:
   stato: verificata
   natura: ufficiale
-  fonti_primarie: 1
+  fonti_primarie: 2
   fonti_indipendenti: 2
   controllata_il: 2026-12-19T09:10+01:00
   dubbi: []
 fonti:
   - titolo: "Nintendo – The Legend of Zelda (Movie) Direct 12.22.2026"
     url: "https://www.nintendo.com/zelda-movie/index.html"
+  - titolo: "Nintendo – The Legend of Zelda, pagina ufficiale del film (uscita 30/04/2027)"
+    url: "https://www.nintendo.com/us/movies/the-legend-of-zelda/"
   - titolo: "Multiplayer.it – Il film di The Legend of Zelda ha un titolo e un logo ufficiale"
     url: "https://multiplayer.it/notizie/film-the-legend-of-zelda-titolo-logo-ufficiale-dettagli-shigeru-miyamoto.html"
   - titolo: "UPI – Zelda 40th anniversary Nintendo Direct"
