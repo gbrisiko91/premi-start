@@ -8,6 +8,9 @@ categoria: console
 tag: [nintendo-direct, the-legend-of-zelda, nintendo, film]
 viralita: 82
 bozza: false
+immagine: "https://assets.nintendo.com/image/upload/f_jpg/q_auto/b_black,c_pad,w_1600,h_900/Nintendo%20Direct/urG4hp5vl9f6faQM/logo_RGB"
+alt_immagine: "Logo ufficiale del film The Legend of Zelda su sfondo nero"
+crediti_immagine: "Immagine: Nintendo, sito ufficiale del film The Legend of Zelda"
 verifica:
   stato: verificata
   natura: ufficiale

@@ -3,6 +3,8 @@ titolo: "PS6: Sony hat keine Eile, die PS5 liegt schon bei 100 Millionen Konsole
 titolo_seo: "PS6: Sony hat keine Eile, sagt CEO Totoki"
 sommario: "Sony-CEO Hiroki Totoki sagt, mit 100 Millionen PS5 müsse der Generationswechsel nicht forciert werden. Das ist keine PS6-Ankündigung, kein Termin, kein Preis."
 slug: "ps6-sony-keine-eile-ps5-100-millionen"
+alt_immagine: "Die PS5-Konsole mit dem DualSense-Controller auf dem offiziellen PlayStation-Bild"
+crediti_immagine: "Bild: Sony Interactive Entertainment, playstation.com"
 ---
 
 **Hiroki Totoki**, Präsident und CEO der **Sony Group**, sagte, Sony sei nicht in der Lage, den Wechsel zur nächsten Konsolengeneration mit Nachdruck vorantreiben zu müssen. Das erklärte er in einem Videointerview mit Yasuo Nakane, Analyst bei Mizuho Securities, das am 26. November aufgezeichnet und von Sony am 17. Dezember 2026 im Bereich für Investoren veröffentlicht wurde.

@@ -3,6 +3,8 @@ titolo: "『007 First Light』の正式な続編が決定、ジェームズ・�
 titolo_seo: "007 First Lightの続編を正式発表"
 sommario: "IO InteractiveとAmazon MGM Studiosが『007 First Light』の続編を正式に発表。1作目は販売本数500万本を突破しましたが、続編のタイトルや発売日は未定です。"
 slug: "007-first-light-sequel-announced"
+alt_immagine: "IO InteractiveとAmazon MGM Studiosのロゴが入った007ロゴ、続編発表の公式画像"
+crediti_immagine: "画像：IO Interactive / Amazon MGM Studios、2026年12月18日の公式発表"
 ---
 
 **IO Interactive**と**Amazon MGM Studios**は2026年12月18日、**『007 First Light』**の続編を開発中だと発表した。デンマークのスタジオであるIO Interactiveが、Amazon MGM Studiosと協力してジェームズ・ボンドの新たな冒険を開発・販売する。
