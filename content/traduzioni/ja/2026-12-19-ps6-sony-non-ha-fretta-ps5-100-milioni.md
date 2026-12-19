@@ -3,6 +3,8 @@ titolo: "PS6、ソニーは急がない　PS5は販売台数1億台に到達"
 titolo_seo: "PS6、ソニーは急がない　十時社長の発言"
 sommario: "ソニーグループの十時裕樹社長は、PS5が1億台に達した今、世代交代を強く推し進める必要はないと述べました。PS6の発表や発売日、価格の話ではありません。"
 slug: "ps6-sony-no-hurry-ps5-100-million"
+alt_immagine: "PlayStation公式画像のPS5本体とDualSenseコントローラー"
+crediti_immagine: "画像：Sony Interactive Entertainment、playstation.com"
 ---
 
 **ソニーグループ**の社長CEO、**十時裕樹**氏は、ソニーは次世代機への移行を強く推し進めなければならない状況にはないと語った。みずほ証券のアナリスト、中根康夫氏との対談動画の中での発言で、動画は11月26日に収録され、2026年12月17日にソニーの投資家向けページで公開された。

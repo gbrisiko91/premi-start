@@ -3,6 +3,8 @@ titolo: "PS6: Sonylla ei ole kiire, kun PS5 on myynyt 100 miljoonaa konsolia"
 titolo_seo: "PS6: Sonylla ei ole kiire, sanoo toimitusjohtaja"
 sommario: "Sonyn toimitusjohtaja Hiroki Totoki sanoo, ettei sukupolven vaihdosta tarvitse kiirehtiä PS5:n 100 miljoonan myynnin jälkeen. Se ei ole PS6:n julkistus."
 slug: "ps6-sonylla-ei-kiire-ps5-100-miljoonaa"
+alt_immagine: "PS5-konsoli ja DualSense-ohjain PlayStationin virallisessa kuvassa"
+crediti_immagine: "Kuva: Sony Interactive Entertainment, playstation.com"
 ---
 
 **Sony Groupin** toimitusjohtaja **Hiroki Totoki** sanoi, ettei Sony ole tilanteessa, jossa sen pitäisi voimakkaasti vauhdittaa siirtymää seuraavaan konsolisukupolveen. Hän kertoi tästä videohaastattelussa Mizuho Securitiesin analyytikon Yasuo Nakanen kanssa. Haastattelu tallennettiin 26. marraskuuta, ja Sony julkaisi sen sijoittajasivuillaan 17. joulukuuta 2026.

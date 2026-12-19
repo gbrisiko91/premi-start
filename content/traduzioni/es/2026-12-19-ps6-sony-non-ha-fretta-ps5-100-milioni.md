@@ -3,6 +3,8 @@ titolo: "PS6: Sony no tiene prisa y PS5 alcanza los 100 millones de consolas ven
 titolo_seo: "PS6: Sony no tiene prisa, según su CEO Totoki"
 sommario: "El CEO de Sony, Hiroki Totoki, dice que con PS5 en 100 millones no hace falta forzar el cambio de generación. No es un anuncio de PS6, fechas ni precios."
 slug: "ps6-sony-no-tiene-prisa-ps5-100-millones"
+alt_immagine: "La consola PS5 con el mando DualSense en la imagen oficial de PlayStation"
+crediti_immagine: "Imagen: Sony Interactive Entertainment, playstation.com"
 ---
 
 **Hiroki Totoki**, presidente y CEO de **Sony Group**, dijo que Sony no está en una situación en la que deba impulsar con fuerza el paso a la siguiente generación de consolas. Lo explicó en una entrevista en vídeo con Yasuo Nakane, analista de Mizuho Securities, grabada el 26 de noviembre y publicada por Sony el 17 de diciembre de 2026 en su sección para inversores.

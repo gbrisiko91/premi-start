@@ -3,6 +3,8 @@ titolo: "PS6: Sony har ingen brådska när PS5 når 100 miljoner sålda konsoler
 titolo_seo: "PS6: Sony har ingen brådska, säger vd Totoki"
 sommario: "Sonys vd Hiroki Totoki säger att med PS5 på 100 miljoner behöver generationsskiftet inte drivas på. Det är inget PS6-besked, varken datum eller pris."
 slug: "ps6-sony-ingen-bradska-ps5-100-miljoner"
+alt_immagine: "PS5-konsolen med DualSense-handkontrollen på PlayStations officiella bild"
+crediti_immagine: "Bild: Sony Interactive Entertainment, playstation.com"
 ---
 
 **Hiroki Totoki**, ordförande och vd för **Sony Group**, sa att Sony inte är i ett läge där företaget måste driva på övergången till nästa konsolgeneration. Det förklarade han i en videointervju med Yasuo Nakane, analytiker på Mizuho Securities, som spelades in den 26 november och publicerades av Sony den 17 december 2026 på investerarsidorna.
