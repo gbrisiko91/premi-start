@@ -69,5 +69,20 @@
       "/img/articoli/bust-a-tank/bust-a-tank-tank-ladder.webp",
       "/img/articoli/bust-a-tank/bust-a-tank-negozio.webp"
     ]
+  },
+  {
+    "id": "swrs-glass-atelier",
+    "stato": "attiva",
+    "titolare": "SWRS UG (haftungsbeschränkt), SWRS Studio",
+    "evidenza": "registro-privato:L-013",
+    "data": "2026-12-17",
+    "scadenza": null,
+    "ambiti": ["sito", "social"],
+    "lingue": ["it", "en", "de", "es", "no", "sv", "fi", "ja", "ru"],
+    "asset": [
+      "/img/articoli/glass-atelier/glass-atelier-livello-12.webp",
+      "/img/articoli/glass-atelier/glass-atelier-vetrata-airone-inizio.webp",
+      "/img/articoli/glass-atelier/glass-atelier-vetrata-airone-completata.webp"
+    ]
   }
 ]
