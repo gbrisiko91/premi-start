@@ -3,6 +3,8 @@ titolo: "007 First Light får en offisiell oppfølger: James Bond kommer tilbake
 titolo_seo: "007 First Light: oppfølger offisielt kunngjort"
 sommario: "IO Interactive og Amazon MGM Studios bekrefter en oppfølger til 007 First Light. Det første spillet har passert 5 millioner eksemplarer; tittel og dato mangler ennå."
 slug: "007-first-light-oppfolger-kunngjort"
+alt_immagine: "007-logo med merkene til IO Interactive og Amazon MGM Studios, offisielt bilde fra kunngjøringen av oppfølgeren"
+crediti_immagine: "Bilde: IO Interactive / Amazon MGM Studios, offisiell kunngjøring 18.12.2026"
 ---
 
 **IO Interactive** og **Amazon MGM Studios** kunngjorde 18. desember 2026 at en oppfølger til **007 First Light** er under utvikling. Det danske studioet skal utvikle og utgi det nye James Bond-eventyret i samarbeid med Amazon MGM Studios.
