@@ -3,6 +3,8 @@ titolo: "PS6: Sony is in no hurry, with PS5 already at 100 million consoles sold
 titolo_seo: "PS6: Sony is in no hurry, says CEO Totoki"
 sommario: "Sony CEO Hiroki Totoki says that with PS5 at 100 million consoles there is no need to push the generational shift. It is not a PS6 announcement, date or price."
 slug: "ps6-sony-no-hurry-ps5-100-million"
+alt_immagine: "The PS5 console with the DualSense controller in PlayStation's official image"
+crediti_immagine: "Image: Sony Interactive Entertainment, playstation.com"
 ---
 
 **Hiroki Totoki**, president and CEO of **Sony Group**, said Sony is not in a position where it needs to push hard for the move to the next console generation. He explained this in a video interview with Yasuo Nakane, an analyst at Mizuho Securities, recorded on 26 November and published by Sony on 17 December 2026 in its investor relations section.
