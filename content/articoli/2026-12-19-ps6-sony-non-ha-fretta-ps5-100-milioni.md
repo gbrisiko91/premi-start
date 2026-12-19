@@ -8,10 +8,6 @@ categoria: industria
 tag: [ps6, ps5, sony, playstation]
 viralita: 86
 bozza: false
-immagine: "https://gmedia.playstation.com/is/image/SIEPDC/ps5-product-thumbnail-01-en-14sep21?$facebook$"
-immagine_riserva: "https://gmedia.playstation.com/is/image/SIEPDC/ps5-overview-evergreen-hero-desktop-video-thumb-01-en-16oct25?$1600px$"
-alt_immagine: "La console PS5 con il controller DualSense nell'immagine ufficiale di PlayStation"
-crediti_immagine: "Immagine: Sony Interactive Entertainment, playstation.com"
 verifica:
   stato: verificata
   natura: ufficiale
