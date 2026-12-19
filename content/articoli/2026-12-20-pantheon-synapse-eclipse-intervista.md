@@ -43,10 +43,10 @@ intervista:
 verifica:
   stato: verificata
   natura: intervista
-  fonti_primarie: 4
+  fonti_primarie: 5
   fonti_indipendenti: 0
   controllata_il: 2026-12-15T21:00+01:00
-  revisione_umana: "Intervista originale integrale: consenso del 14/12/2026 e autorizzazioni L-011; registrazione tecnica attiva, formato intervista integrato, approvazione individuale delle due immagini acquisita in chat. Quattro fonti primarie nel controllo originario: tre riferimenti pubblici elencati e PDF originale privato. Bozza privata con data candidata 20/12/2026: prima del rilascio verificare accessibilità delle fonti, esito Kickstarter, revisione manuale G11 sul build reale, resa desktop/mobile e autorizzazione finale. Nessuna candidatura automatica."
+  revisione_umana: "Intervista originale integrale: consenso del 14/12/2026 e autorizzazioni L-011; registrazione tecnica attiva, formato intervista integrato, approvazione individuale delle due immagini acquisita in chat. Quattro fonti primarie nel controllo originario: tre riferimenti pubblici elencati e PDF originale privato. Data candidata 20/12/2026. Aggiornamento del 19/12/2026: quinta fonte primaria, pagina ufficiale Kickstarter, verificata a campagna conclusa. Gianmarco ha approvato la nota nelle nove lingue con gli adattamenti editoriali e confermato G11 per i due asset documentali L-011 nei rispettivi inserimenti, sulla base del collaudo privato. La prova mobile è in emulazione e il build privato ha usato dipendenze in parte sostitutive. Prima del rilascio restano il controllo delle fonti, la verifica sul build effettivo e su telefono reale e l’autorizzazione finale. Nessuna candidatura automatica."
   dubbi: []
 fonti:
   - titolo: "PANTHEON Synapse Eclipse, sito ufficiale"
@@ -55,6 +55,8 @@ fonti:
     url: "https://archivista-zero.itch.io/pantheon-il-primo-crash"
   - titolo: "Archivista_Zero, profilo itch.io"
     url: "https://archivista-zero.itch.io/"
+  - titolo: "PANTHEON Synapse Eclipse, campagna Kickstarter ufficiale"
+    url: "https://www.kickstarter.com/projects/pantheon-eclipse/pantheon-synapse-eclipse"
 ---
 
 *Dai fumetti dell’infanzia alle notti dedicate allo sviluppo: Gianluca Baldi racconta le origini di PANTHEON, il rapporto con la famiglia e le sfide di creare un mondo narrativo con il supporto dell’intelligenza artificiale.*
