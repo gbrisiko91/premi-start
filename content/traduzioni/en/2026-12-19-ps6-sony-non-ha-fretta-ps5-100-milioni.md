@@ -1,5 +1,5 @@
 ---
-titolo: "PS6: Sony is in no hurry as PS5 reaches 100 million consoles sold"
+titolo: "PS6: Sony is in no hurry, with PS5 already at 100 million consoles sold"
 titolo_seo: "PS6: Sony is in no hurry, says CEO Totoki"
 sommario: "Sony CEO Hiroki Totoki says that with PS5 at 100 million consoles there is no need to push the generational shift. It is not a PS6 announcement, date or price."
 slug: "ps6-sony-no-hurry-ps5-100-million"
@@ -21,7 +21,7 @@ The stated goal is to keep growing console sales while holding on to that level 
 
 The interview also covered the cost of memory. Nakane expects the next fiscal year to be the toughest for NAND and DRAM prices and availability. Totoki replied that PlayStation and cameras are the most exposed divisions.
 
-Sony has already secured the memory it needs for next year, so it does not expect shortages to block launches. The open question is how much it will cost and how much it will weigh on margins, including when setting prices for customers.
+Sony has reached agreements to secure a certain amount of the memory planned for the next fiscal year, not necessarily all of what it needs, and does not expect shortages to block launches. The open question is how much it will cost and how much it will weigh on margins, including when setting prices for customers.
 
 ## What doesn't change for PS6
 

@@ -1,5 +1,5 @@
 ---
-titolo: "PS6: Sony har ikke hastverk, PS5 når 100 millioner solgte konsoller"
+titolo: "PS6: Sony har ikke hastverk, PS5 er allerede på 100 millioner konsoller"
 titolo_seo: "PS6: Sony har ikke hastverk, sier sjef Totoki"
 sommario: "Sony-sjef Hiroki Totoki sier at med PS5 på 100 millioner trenger ikke generasjonsskiftet å presses fram. Det er ingen PS6-kunngjøring, dato eller pris."
 slug: "ps6-sony-ikke-hastverk-ps5-100-millioner"
@@ -21,7 +21,7 @@ Målet er å fortsette å øke konsollsalget og samtidig beholde det engasjement
 
 Intervjuet handlet også om minnekostnader. Nakane venter at neste regnskapsår blir det vanskeligste for pris og tilgang på NAND og DRAM. Totoki svarte at PlayStation og kameraer er de mest utsatte divisjonene.
 
-Sony har allerede sikret seg minnet selskapet trenger neste år, så det venter ikke at mangel stopper lanseringer. Det åpne spørsmålet er hva det vil koste og hvor mye det vil tynge marginene, også når prisene til kundene skal settes.
+Sony har inngått avtaler for å sikre seg en viss mengde av minnet som er planlagt for neste regnskapsår, ikke nødvendigvis hele behovet, og venter ikke at mangel stopper lanseringer. Det åpne spørsmålet er hva det vil koste og hvor mye det vil tynge marginene, også når prisene til kundene skal settes.
 
 ## Dette endrer seg ikke for PS6
 

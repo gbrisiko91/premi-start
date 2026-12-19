@@ -1,5 +1,5 @@
 ---
-titolo: "PS6: Sony har ingen brådska när PS5 når 100 miljoner sålda konsoler"
+titolo: "PS6: Sony har ingen brådska, PS5 ligger redan på 100 miljoner konsoler"
 titolo_seo: "PS6: Sony har ingen brådska, säger vd Totoki"
 sommario: "Sonys vd Hiroki Totoki säger att med PS5 på 100 miljoner behöver generationsskiftet inte drivas på. Det är inget PS6-besked, varken datum eller pris."
 slug: "ps6-sony-ingen-bradska-ps5-100-miljoner"
@@ -21,7 +21,7 @@ Målet är att fortsätta öka konsolförsäljningen och samtidigt behålla enga
 
 Intervjun handlade också om minneskostnader. Nakane räknar med att nästa räkenskapsår blir det svåraste för pris och tillgång på NAND och DRAM. Totoki svarade att PlayStation och kameror är de mest utsatta divisionerna.
 
-Sony har redan säkrat det minne som behövs nästa år och räknar därför inte med att bristen stoppar lanseringar. Den öppna frågan är vad det kommer att kosta och hur mycket det tynger marginalerna, även när priserna till kunderna sätts.
+Sony har slutit avtal för att säkra en viss mängd av det minne som planeras för nästa räkenskapsår, inte nödvändigtvis hela behovet, och räknar inte med att bristen stoppar lanseringar. Den öppna frågan är vad det kommer att kosta och hur mycket det tynger marginalerna, även när priserna till kunderna sätts.
 
 ## Det här ändras inte för PS6
 

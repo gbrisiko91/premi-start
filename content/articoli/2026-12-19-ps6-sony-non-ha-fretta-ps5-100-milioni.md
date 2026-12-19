@@ -1,5 +1,5 @@
 ---
-titolo: "PS6, Sony non ha fretta: PS5 raggiunge i 100 milioni di console vendute"
+titolo: "PS6, Sony non ha fretta: PS5 è già a 100 milioni di console vendute"
 titolo_seo: "PS6, Sony non ha fretta: cosa ha detto Totoki"
 sommario: "Il CEO di Sony Hiroki Totoki dice che con PS5 a 100 milioni di console non serve spingere il cambio di generazione. Non è un annuncio su PS6, date o prezzi."
 parola_chiave: "ps6 sony"
@@ -17,7 +17,7 @@ verifica:
   natura: ufficiale
   fonti_primarie: 1
   fonti_indipendenti: 2
-  controllata_il: 2026-12-19T10:00+01:00
+  controllata_il: 2026-12-19T10:15+01:00
   dubbi: []
 fonti:
   - titolo: "Sony – CEO Hiroki Totoki on Sony Group's Growth: A Conversation with Yasuo Nakane of Mizuho Securities"
@@ -42,7 +42,7 @@ L'obiettivo indicato è far crescere ancora le vendite di console mantenendo que
 
 Nell'intervista si è parlato anche del costo delle memorie. Nakane prevede che il prossimo anno fiscale sarà il più difficile per prezzi e disponibilità di NAND e DRAM. Totoki ha risposto che PlayStation e fotocamere sono le divisioni più esposte.
 
-Sony si è già assicurata le quantità di memoria che le servono per il prossimo anno, quindi non si aspetta che la carenza blocchi i lanci. La questione aperta è quanto le costerà e quanto peserà sui margini, anche nella scelta dei prezzi per i clienti.
+Sony ha raggiunto accordi per assicurarsi una certa quantità delle memorie previste per il prossimo esercizio fiscale, non necessariamente l'intero fabbisogno, e non si aspetta che la carenza blocchi i lanci. La questione aperta è quanto le costerà e quanto peserà sui margini, anche nella scelta dei prezzi per i clienti.
 
 ## Cosa non cambia per PS6
 

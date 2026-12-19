@@ -1,5 +1,5 @@
 ---
-titolo: "PS6: Sonylla ei ole kiire, kun PS5 on myynyt 100 miljoonaa konsolia"
+titolo: "PS6: Sonylla ei ole kiire, PS5 on jo myynyt 100 miljoonaa konsolia"
 titolo_seo: "PS6: Sonylla ei ole kiire, sanoo toimitusjohtaja"
 sommario: "Sonyn toimitusjohtaja Hiroki Totoki sanoo, ettei sukupolven vaihdosta tarvitse kiirehtiä PS5:n 100 miljoonan myynnin jälkeen. Se ei ole PS6:n julkistus."
 slug: "ps6-sonylla-ei-kiire-ps5-100-miljoonaa"
@@ -21,7 +21,7 @@ Tavoitteena on kasvattaa konsolimyyntiä edelleen ja pitää samalla käyttöast
 
 Haastattelussa puhuttiin myös muistin hinnasta. Nakane arvioi, että seuraava tilikausi on vaikein NAND- ja DRAM-muistin hintojen ja saatavuuden osalta. Totoki vastasi, että PlayStation ja kamerat ovat alttiimmat liiketoiminnot.
 
-Sony on jo varmistanut ensi vuoden muistitarpeensa, joten se ei odota pulan estävän julkaisuja. Avoin kysymys on, paljonko se maksaa ja kuinka paljon se painaa katteita, myös asiakashintoja asetettaessa.
+Sony on tehnyt sopimuksia varmistaakseen tietyn määrän seuraavalle tilikaudelle suunnitellusta muistista, ei välttämättä koko tarvetta, eikä se odota pulan estävän julkaisuja. Avoin kysymys on, paljonko se maksaa ja kuinka paljon se painaa katteita, myös asiakashintoja asetettaessa.
 
 ## Mikä ei muutu PS6:n osalta
 

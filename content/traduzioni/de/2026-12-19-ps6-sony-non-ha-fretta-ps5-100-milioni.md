@@ -1,5 +1,5 @@
 ---
-titolo: "PS6: Sony hat keine Eile, PS5 erreicht 100 Millionen verkaufte Konsolen"
+titolo: "PS6: Sony hat keine Eile, die PS5 liegt schon bei 100 Millionen Konsolen"
 titolo_seo: "PS6: Sony hat keine Eile, sagt CEO Totoki"
 sommario: "Sony-CEO Hiroki Totoki sagt, mit 100 Millionen PS5 müsse der Generationswechsel nicht forciert werden. Das ist keine PS6-Ankündigung, kein Termin, kein Preis."
 slug: "ps6-sony-keine-eile-ps5-100-millionen"
@@ -21,7 +21,7 @@ Das genannte Ziel ist, die Konsolenverkäufe weiter zu steigern und dieses Nivea
 
 Im Interview ging es auch um die Speicherkosten. Nakane erwartet, dass das nächste Geschäftsjahr bei Preisen und Verfügbarkeit von NAND und DRAM das schwierigste wird. Totoki antwortete, dass PlayStation und Kameras die am stärksten betroffenen Sparten seien.
 
-Sony hat sich den Speicher für das nächste Jahr bereits gesichert und erwartet daher nicht, dass Engpässe Markteinführungen verhindern. Offen ist, wie viel das kostet und wie stark es auf die Margen drückt, auch bei der Preisgestaltung für die Kunden.
+Sony hat Vereinbarungen getroffen, um sich eine bestimmte Menge des für das nächste Geschäftsjahr geplanten Speichers zu sichern, nicht unbedingt den gesamten Bedarf, und erwartet nicht, dass Engpässe Markteinführungen verhindern. Offen ist, wie viel das kostet und wie stark es auf die Margen drückt, auch bei der Preisgestaltung für die Kunden.
 
 ## Was sich für die PS6 nicht ändert
 
