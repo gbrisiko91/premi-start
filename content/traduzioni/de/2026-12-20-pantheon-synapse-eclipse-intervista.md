@@ -309,6 +309,8 @@ Gianluca hat Soffia Cartuccia angeboten, eine weiter fortgeschrittene Version de
 
 Offen bleiben auch die Fragen zur Veröffentlichung der Romane, zur Produktion der Boxen und zur wirtschaftlichen Tragfähigkeit. Im Interview vom 12. Dezember hat der Autor den Ausgang der Kickstarter-Kampagne nicht vorweggenommen; eine mögliche Indiegogo-Kampagne hat noch kein bestätigtes Datum. Was die künstliche Intelligenz betrifft, räumt Baldi ein, dass seine eigenen redaktionellen Prüfungen allein weder die Originalität der Inhalte noch das Fehlen von Rechtsverletzungen garantieren. Diese Unterscheidung ist wichtig, um das Projekt über die Zeit zu bewerten.
 
+*Anmerkung der Redaktion, 19. Dezember 2026.* Die Kickstarter-Kampagne für PANTHEON Synapse Eclipse ist zu Ende gegangen, ohne ihr Finanzierungsziel zu erreichen. Auf der offiziellen Seite werden 0 € an zugesagten Beiträgen bei einem Ziel von 6.000 € und 0 Unterstützende angegeben. Dieses Ergebnis betrifft die Kampagne und entscheidet für sich genommen nicht über die Zukunft des Projekts. [Offizielle Kickstarter-Quelle](https://www.kickstarter.com/projects/pantheon-eclipse/pantheon-synapse-eclipse).
+
 Die Größe von PANTHEON wird sich nur an dem messen lassen, was tatsächlich umgesetzt wird. Für Gianluca hat eines seiner persönlichsten Ziele aber schon eine klare Gestalt: zu sehen, wie seine Kinder einen seiner Romane lesen oder die virtuelle Welt betreten, die er gerade aufbaut. Er stellt sich vor, dass sie in diesem Moment denken könnten:
 
 „Das hat Papa gebaut.“
