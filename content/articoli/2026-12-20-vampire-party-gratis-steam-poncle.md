@@ -1,9 +1,10 @@
 ---
-titolo: "Vampire Party è gratis su Steam fino alle 17:00: il party game di poncle"
-titolo_seo: "Vampire Party gratis su Steam fino al 20 dicembre"
-sommario: "Il nuovo party game degli autori di Vampire Survivors si riscatta gratis su Steam fino alle 17:00 di oggi, 20 dicembre, e resta in libreria. Poi costerà 1,69 €."
+titolo: "Vampire Party: finita l'offerta gratis su Steam, ora costa 1,69 €"
+titolo_seo: "Vampire Party gratis su Steam: l'offerta è finita"
+sommario: "L'offerta gratis di Vampire Party su Steam è finita il 20 dicembre alle 17:00. Chi l'ha riscattato in tempo lo tiene, ora il party game di poncle costa 1,69 €."
 parola_chiave: "vampire party gratis steam"
 data: 2026-12-20
+aggiornato: 2026-12-20
 categoria: pc
 tag: [vampire-party, poncle, vampire-survivors, steam, giochi-gratis]
 viralita: 82
@@ -17,7 +18,7 @@ verifica:
   natura: ufficiale
   fonti_primarie: 2
   fonti_indipendenti: 3
-  controllata_il: 2026-12-20T09:55+01:00
+  controllata_il: 2026-12-20T17:05+01:00
   dubbi: []
 fonti:
   - titolo: "Steam – Vampire Party (store italiano)"
@@ -32,17 +33,13 @@ fonti:
     url: "https://www.everyeye.it/notizie/vampire-party-brawler-vampire-survivors-gratis-steam-sbrigati-scaricarlo-917550.html"
 ---
 
-**poncle**, lo studio di **Vampire Survivors**, ha pubblicato a sorpresa il 18 dicembre **Vampire Party**, un party game per PC. Fino alle **17:00 di oggi, domenica 20 dicembre 2026**, si può aggiungere gratis all'account Steam e tenerlo per sempre. Dopo la scadenza costerà **1,69 €**.
+**Aggiornamento del 20 dicembre 2026:** la promozione è terminata alle 17:00 italiane. Vampire Party non è più gratis su Steam.
 
-Sulla scheda italiana di Steam la scadenza compare come «20 dic, ore 8:00»: è l'ora del Pacifico, che corrisponde alle 17:00 italiane, come indicano anche le testate che hanno ripreso la notizia.
+**poncle**, lo studio di **Vampire Survivors**, ha pubblicato a sorpresa il 18 dicembre **Vampire Party**, un party game per PC. Fino alle **17:00 del 20 dicembre 2026** si poteva aggiungere gratis all'account Steam e tenerlo per sempre. Ora costa **1,69 €**.
 
-## Come riscattare Vampire Party
+## Chi l'ha riscattato in tempo
 
-1. Apri la [pagina di Vampire Party su Steam](https://store.steampowered.com/app/5711280/).
-2. Accedi con il tuo account.
-3. Premi **Aggiungi all'account** prima delle 17:00.
-
-Il gioco resta nella libreria anche se non lo scarichi subito. Al nostro controllo delle 9:55 la promozione era attiva, con il prezzo pieno di 1,69 € scontato del 100%.
+Chi ha premuto «Aggiungi all'account» prima della scadenza trova il gioco nella libreria Steam e lo può tenere, anche se non l'ha ancora scaricato. La [pagina di Vampire Party su Steam](https://store.steampowered.com/app/5711280/) ora mostra il prezzo pieno.
 
 ## Che gioco è
 

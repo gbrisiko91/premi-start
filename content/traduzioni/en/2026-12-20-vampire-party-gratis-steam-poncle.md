@@ -1,22 +1,20 @@
 ---
-titolo: "Vampire Party is free on Steam until 16:00 UTC: poncle's new party game"
-titolo_seo: "Vampire Party free on Steam until 20 December"
-sommario: "The new party game from the Vampire Survivors team is free to keep on Steam until 16:00 UTC today, 20 December. After that it costs €1.69 or $1.99."
+titolo: "Vampire Party: the free Steam offer has ended, now €1.69"
+titolo_seo: "Vampire Party free on Steam: the offer has ended"
+sommario: "The free Vampire Party offer on Steam ended on 20 December at 16:00 UTC. If you claimed poncle's party game in time, it is yours to keep; it now costs €1.69 or $1.99."
 parola_chiave: "vampire party free steam"
 slug: "vampire-party-free-steam-poncle"
 alt_immagine: "Four Vampire Party characters on a grassy arena at the start of a match"
 crediti_immagine: "Image: poncle, official screenshot from the Vampire Party Steam page"
 ---
 
-**poncle**, the studio behind **Vampire Survivors**, released **Vampire Party**, a party game for PC, without warning on 18 December. Until **16:00 UTC today, Sunday 20 December 2026** (8:00 PT, 17:00 in Italy), you can add it to your Steam account for free and keep it. After the deadline it will cost **€1.69** on the euro store and **$1.99** in the US.
+**Update, 20 December 2026:** the promotion ended at 16:00 UTC. Vampire Party is no longer free on Steam.
 
-## How to claim Vampire Party
+**poncle**, the studio behind **Vampire Survivors**, released **Vampire Party**, a party game for PC, without warning on 18 December. Until **16:00 UTC on 20 December 2026** you could add it to your Steam account for free and keep it. It now costs **€1.69** on the euro store and **$1.99** in the US.
 
-1. Open the [Vampire Party page on Steam](https://store.steampowered.com/app/5711280/).
-2. Sign in to your account.
-3. Press **Add to Account** before the deadline.
+## If you claimed it in time
 
-The game stays in your library even if you do not download it straight away. When we checked at 08:55 UTC the offer was live, with the full price discounted by 100%.
+If you pressed Add to Account before the deadline, the game is in your Steam library and stays there, even if you have not downloaded it yet. The [Vampire Party page on Steam](https://store.steampowered.com/app/5711280/) now shows the full price.
 
 ## What kind of game it is
 
