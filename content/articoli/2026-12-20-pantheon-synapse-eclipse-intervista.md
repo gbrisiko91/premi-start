@@ -6,7 +6,7 @@ parola_chiave: "pantheon synapse eclipse"
 data: "2026-12-20"
 categoria: industria
 tag: [pantheon-synapse-eclipse, intervista, indie, sviluppatori-italiani, graphic-novel]
-bozza: true
+bozza: false
 formato: intervista
 intervista:
   intervistato: "Gianluca Baldi"
@@ -46,7 +46,7 @@ verifica:
   fonti_primarie: 5
   fonti_indipendenti: 0
   controllata_il: 2026-12-15T21:00+01:00
-  revisione_umana: "Intervista originale integrale: consenso del 14/12/2026 e autorizzazioni L-011; registrazione tecnica attiva, formato intervista integrato, approvazione individuale delle due immagini acquisita in chat. Quattro fonti primarie nel controllo originario: tre riferimenti pubblici elencati e PDF originale privato. Data candidata 20/12/2026. Aggiornamento del 19/12/2026: quinta fonte primaria, pagina ufficiale Kickstarter, verificata a campagna conclusa. Gianmarco ha approvato la nota nelle nove lingue con gli adattamenti editoriali e confermato G11 per i due asset documentali L-011 nei rispettivi inserimenti, sulla base del collaudo privato. La prova mobile è in emulazione e il build privato ha usato dipendenze in parte sostitutive. Prima del rilascio restano il controllo delle fonti, la verifica sul build effettivo e su telefono reale e l’autorizzazione finale. Nessuna candidatura automatica."
+  revisione_umana: "Intervista originale integrale: consenso del 14/12/2026 e autorizzazioni L-011; registrazione tecnica attiva, formato intervista integrato, approvazione individuale delle due immagini acquisita in chat. Quattro fonti primarie nel controllo originario: tre riferimenti pubblici elencati e PDF originale privato. Data candidata 20/12/2026. Aggiornamento del 19/12/2026: quinta fonte primaria, pagina ufficiale Kickstarter, verificata a campagna conclusa. Gianmarco ha approvato la nota nelle nove lingue con gli adattamenti editoriali e confermato G11 per i due asset documentali L-011 nei rispettivi inserimenti, sulla base del collaudo privato. La prova mobile è in emulazione e il build privato ha usato dipendenze in parte sostitutive. Il 20/12/2026 l’intervistato ha confermato per iscritto di aver letto l’anteprima integrale e di non avere correzioni da segnalare; Gianmarco ha autorizzato il rilascio manuale. Test e anteprima del commit finale da controllare prima del merge. La prova su telefono fisico non è documentata. Nessuna candidatura automatica."
   dubbi: []
 fonti:
   - titolo: "PANTHEON Synapse Eclipse, sito ufficiale"
