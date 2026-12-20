@@ -113,5 +113,30 @@
       "/media/visualhacker/visualhacker-trailer-muto.mp4",
       "/media/visualhacker/visualhacker-trailer-muto-poster.webp"
     ]
+  },
+  {
+    "id": "mennillo-pirates-black-sails-social",
+    "stato": "attiva",
+    "titolare": "Giancarlo Mennillo",
+    "evidenza": "registro-privato:L-004",
+    "data": "2026-12-20",
+    "scadenza": null,
+    "ambiti": [
+      "social"
+    ],
+    "lingue": [
+      "it"
+    ],
+    "asset": [
+      "/media/pirates-black-sails/copertina.jpg",
+      "/media/pirates-black-sails/menu-principale.jpg",
+      "/media/pirates-black-sails/pumpkin-phantom.jpg",
+      "/media/pirates-black-sails/megalodonte-poster.jpg",
+      "/media/pirates-black-sails/megalodonte.mp4",
+      "/media/pirates-black-sails/nebbia-pioggia-poster.jpg",
+      "/media/pirates-black-sails/nebbia-pioggia.mp4",
+      "/media/pirates-black-sails/ricompensa-giornaliera-poster.jpg",
+      "/media/pirates-black-sails/ricompensa-giornaliera.mp4"
+    ]
   }
 ]
