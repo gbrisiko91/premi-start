@@ -1,0 +1,37 @@
+---
+titolo: "Vampire Party er gratis på Steam til klokken 17: poncles nye festspill"
+titolo_seo: "Vampire Party gratis på Steam til 20. desember"
+sommario: "Det nye festspillet fra skaperne av Vampire Survivors er gratis å beholde på Steam til klokken 17.00 i dag, 20. desember. Deretter koster det 1,69 euro."
+parola_chiave: "vampire party gratis steam"
+slug: "vampire-party-gratis-steam-poncle"
+alt_immagine: "Fire figurer fra Vampire Party på en gressarena i starten av en kamp"
+crediti_immagine: "Bilde: poncle, offisielt skjermbilde fra Steam-siden til Vampire Party"
+---
+
+**poncle**, studioet bak **Vampire Survivors**, slapp **Vampire Party**, et festspill for PC, uten forvarsel 18. desember. Fram til **klokken 17.00 norsk tid i dag, søndag 20. desember 2026** (16.00 UTC), kan du legge det gratis til Steam-kontoen og beholde det. Etter fristen koster det **1,69 euro** i eurobutikken; prisen i norske kroner kan variere.
+
+## Slik henter du Vampire Party
+
+1. Åpne [siden til Vampire Party på Steam](https://store.steampowered.com/app/5711280/).
+2. Logg inn på kontoen din.
+3. Trykk **Legg til på kontoen** før klokken 17.
+
+Spillet blir liggende i biblioteket selv om du ikke laster det ned med en gang. Da vi sjekket klokken 9.55, var tilbudet aktivt, med full pris satt ned med 100 prosent.
+
+## Hva slags spill er det?
+
+Vampire Party er inspirert av festspill for fire spillere fra 90-tallet. poncle forklarer reglene med sin vanlige humor: grip en stein, et missil eller et spesialvåpen og kast det på noen andre. Om nødvendig kan du kaste de andre spillerne også.
+
+**Opptil fire** kan spille på samme skjerm eller på nett, mot hverandre eller sammen, og det finnes også **solo** mot datamaskinen. To kan dele tastatur; resten trenger kontroller. Det er ingen chat i spillet. Blant figurene er kjente fjes fra serien, som Antonio, Imelda og Gennaro, i low poly-3D.
+
+Ifølge poncle tar det **2–3 timer** å prøve alt innholdet, og studioet beskriver det som et lett tidsfordriv med venner. Gematsu skriver at et lite internt team laget det som et sideprosjekt for å avslutte feiringen av studioets femårsjubileum.
+
+## Språk og krav
+
+Grensesnittet er **bare på engelsk**. Spillet kjører på Windows og krever lite: 64-biters Windows 10, 4 GB RAM, et skjermkort som GTX 750 Ti og 2 GB ledig plass.
+
+På Steam selges det også i pakke med Vampire Survivors.
+
+## Flere gratisspill
+
+I desember ga også Epic Games Store bort et spill: [Skull and Bones Deluxe Edition](/articoli/skull-and-bones-deluxe-gratis-epic-games-store/), et tilbud som nå er over.

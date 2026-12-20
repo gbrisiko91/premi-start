@@ -1,0 +1,37 @@
+---
+titolo: "Vampire Party is free on Steam until 16:00 UTC: poncle's new party game"
+titolo_seo: "Vampire Party free on Steam until 20 December"
+sommario: "The new party game from the Vampire Survivors team is free to keep on Steam until 16:00 UTC today, 20 December. After that it costs €1.69 or $1.99."
+parola_chiave: "vampire party free steam"
+slug: "vampire-party-free-steam-poncle"
+alt_immagine: "Four Vampire Party characters on a grassy arena at the start of a match"
+crediti_immagine: "Image: poncle, official screenshot from the Vampire Party Steam page"
+---
+
+**poncle**, the studio behind **Vampire Survivors**, released **Vampire Party**, a party game for PC, without warning on 18 December. Until **16:00 UTC today, Sunday 20 December 2026** (8:00 PT, 17:00 in Italy), you can add it to your Steam account for free and keep it. After the deadline it will cost **€1.69** on the euro store and **$1.99** in the US.
+
+## How to claim Vampire Party
+
+1. Open the [Vampire Party page on Steam](https://store.steampowered.com/app/5711280/).
+2. Sign in to your account.
+3. Press **Add to Account** before the deadline.
+
+The game stays in your library even if you do not download it straight away. When we checked at 08:55 UTC the offer was live, with the full price discounted by 100%.
+
+## What kind of game it is
+
+Vampire Party is inspired by the four-player party games of the '90s. In poncle's usual tongue-in-cheek style, the rules are simple: grab a rock, a missile or a special weapon and throw it at someone else. If needed, you can throw the other players too.
+
+Up to **four players** can play on one screen or online, competitively or co-operatively, and there is also a **solo** mode against the CPU. Two people can share a keyboard; anyone else needs a controller. There is no in-game chat. The roster includes familiar faces from the series, such as Antonio, Imelda and Gennaro, in low-poly 3D.
+
+According to poncle, trying all the content takes **2-3 hours**, and the studio pitches it as a light game to play with friends. Gematsu reports that a small internal team made it as a side project to close the studio's fifth-anniversary celebrations.
+
+## Language and requirements
+
+The interface is **English only**. The game runs on Windows and asks for little: 64-bit Windows 10, 4 GB of RAM, a graphics card like a GTX 750 Ti and 2 GB of free space.
+
+Steam also sells it in a bundle with Vampire Survivors.
+
+## More free games
+
+In December the Epic Games Store also gave away a game: [Skull and Bones Deluxe Edition](/articoli/skull-and-bones-deluxe-gratis-epic-games-store/), an offer that has now ended.
