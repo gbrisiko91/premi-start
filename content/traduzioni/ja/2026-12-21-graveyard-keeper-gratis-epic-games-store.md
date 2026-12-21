@@ -8,7 +8,7 @@ alt_immagine: "『Graveyard Keeper』のキーアート。シャベルを掲げ�
 crediti_immagine: "画像：Lazy Bear Games / tinyBuild、Epic Gamesストアの公式キーアート"
 ---
 
-Epic Gamesストアで、本日の無料ゲームとして**『Graveyard Keeper』**が配布されている。**日本時間2026年12月22日（火）1時まで**に受け取れば、PC版を無料でライブラリに追加し、そのまま保持できる。
+Epic Gamesストアで、本日の無料ゲームとして『**Graveyard Keeper**』が配布されている。**日本時間2026年12月22日（火）1時まで**に受け取れば、PC版を無料でライブラリに追加し、そのまま保持できる。
 
 Epicのストアページではセール終了が16:00 UTCと表示されており、これは日本時間で翌22日1時にあたる。対象は**Windows版の本編のみ**で、DLCは引き続き有料だ。
 
@@ -22,7 +22,7 @@ Epicのストアページではセール終了が16:00 UTCと表示されてお�
 
 ## 本編とDLC
 
-無料なのは**『Graveyard Keeper』本編のみ**。Epic Gamesストアでは**Game of Crone**、**Better Save Soul**、**Stranger Sins**の3つの拡張が別売りされている。公式サイトではLast Journey Editionに4つのDLCがまとめられているとしているが、4つ目のBreaking DeadはEpicのストアページのアドオンには掲載されていない。
+無料なのは『**Graveyard Keeper**』**本編のみ**。Epic Gamesストアでは**Game of Crone**、**Better Save Soul**、**Stranger Sins**の3つの拡張が別売りされている。公式サイトではLast Journey Editionに4つのDLCがまとめられているとしているが、4つ目のBreaking DeadはEpicのストアページのアドオンには掲載されていない。
 
 ## どんなゲームか
 
