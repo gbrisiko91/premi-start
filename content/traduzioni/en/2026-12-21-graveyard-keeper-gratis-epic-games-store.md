@@ -18,7 +18,7 @@ The Epic page lists the end of the sale at 16:00 UTC. The offer covers **only th
 2. Sign in with your Epic Games account, which the page lists as required.
 3. Press **Get** and confirm the order, which comes to zero.
 
-The game stays in your library even if you do not install it straight away. When we checked at 06:35 UTC the offer was live, with a 100% discount. The page does not mention any country exclusions: if the **Get** button does not appear on your account, the offer is not available where you are.
+The game stays in your library even if you do not install it straight away. When we checked at 06:35 UTC the offer was live, with a 100% discount. The page does not mention any country exclusions. Availability and conditions should still be checked from your own account, on your local store.
 
 ## Base game and DLC
 

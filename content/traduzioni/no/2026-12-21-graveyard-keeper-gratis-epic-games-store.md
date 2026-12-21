@@ -18,7 +18,7 @@ Epic-siden oppgir at tilbudet slutter klokken 16:00 UTC, altså 17:00 i Norge. T
 2. Logg inn med Epic Games-kontoen din, som siden oppgir som påkrevd.
 3. Trykk **Last ned** og bekreft bestillingen, som koster null.
 
-Spillet blir liggende i biblioteket selv om du ikke installerer det med en gang. Da vi sjekket klokken 07:35, var tilbudet aktivt med 100 % rabatt. Siden oppgir ingen landbegrensninger: hvis knappen **Last ned** ikke vises på kontoen din, gjelder ikke tilbudet i landet ditt.
+Spillet blir liggende i biblioteket selv om du ikke installerer det med en gang. Da vi sjekket klokken 07:35, var tilbudet aktivt med 100 % rabatt. Siden oppgir ingen landbegrensninger. Tilgjengelighet og vilkår bør likevel sjekkes på din egen konto, i butikken for ditt land.
 
 ## Grunnspill og utvidelser
 

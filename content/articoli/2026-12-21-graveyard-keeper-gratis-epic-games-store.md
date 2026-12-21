@@ -38,7 +38,7 @@ La scheda di Epic indica la fine dei saldi alle 16:00 UTC, cioè le 17:00 italia
 2. Accedi con il tuo account Epic Games: la scheda lo indica come obbligatorio.
 3. Premi **Ottieni** e conferma l'ordine, che risulta a costo zero.
 
-Il gioco resta nella libreria anche se non lo installi subito. Al nostro controllo delle 7:35 la promozione era attiva, con il prezzo scontato del 100%. La scheda non segnala esclusioni per paese: se dal tuo account non compare il pulsante «Ottieni», l'offerta non è disponibile nel tuo paese.
+Il gioco resta nella libreria anche se non lo installi subito. Al nostro controllo delle 7:35 la promozione era attiva, con il prezzo scontato del 100%. La scheda non segnala esclusioni per paese. Disponibilità e condizioni vanno comunque verificate dal proprio account, nello store del proprio paese.
 
 ## Gioco base e DLC
 

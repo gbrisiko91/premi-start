@@ -18,7 +18,7 @@ La ficha de Epic sitúa el fin de la oferta a las 16:00 UTC, es decir, las 17:00
 2. Inicia sesión con tu cuenta de Epic Games, que la ficha marca como obligatoria.
 3. Pulsa **Obtener** y confirma el pedido, que sale a cero.
 
-El juego se queda en la biblioteca aunque no lo instales en ese momento. En nuestra comprobación de las 7:35 la oferta estaba activa, con un descuento del 100 %. La ficha no indica exclusiones por país: si en tu cuenta no aparece el botón **Obtener**, la oferta no está disponible en tu país.
+El juego se queda en la biblioteca aunque no lo instales en ese momento. En nuestra comprobación de las 7:35 la oferta estaba activa, con un descuento del 100 %. La ficha no indica exclusiones por país. Aun así, conviene comprobar la disponibilidad y las condiciones desde tu propia cuenta, en la tienda de tu país.
 
 ## Juego base y DLC
 

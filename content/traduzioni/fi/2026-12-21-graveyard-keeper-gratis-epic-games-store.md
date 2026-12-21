@@ -18,7 +18,7 @@ Epicin sivun mukaan tarjous päättyy kello 16.00 UTC eli kello 18.00 Suomessa. 
 2. Kirjaudu Epic Games -tilillesi; sivun mukaan se on pakollinen.
 3. Paina **Hanki** ja vahvista tilaus, jonka hinta on nolla.
 
-Peli jää kirjastoon, vaikka et asentaisi sitä heti. Tarkistuksessamme kello 8.35 tarjous oli voimassa 100 %:n alennuksella. Sivulla ei mainita maarajoituksia: jos tililläsi ei näy **Hanki**-painiketta, tarjous ei ole saatavilla maassasi.
+Peli jää kirjastoon, vaikka et asentaisi sitä heti. Tarkistuksessamme kello 8.35 tarjous oli voimassa 100 %:n alennuksella. Sivulla ei mainita maarajoituksia. Saatavuus ja ehdot kannattaa silti tarkistaa omalta tililtä oman maan kaupasta.
 
 ## Peruspeli ja lisäosat
 

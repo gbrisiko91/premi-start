@@ -18,7 +18,7 @@ Epic-sidan anger att rean slutar klockan 16:00 UTC, alltså 17:00 i Sverige. Erb
 2. Logga in med ditt Epic Games-konto, som sidan anger som obligatoriskt.
 3. Tryck på **Ladda ner** och bekräfta beställningen, som kostar noll.
 
-Spelet ligger kvar i biblioteket även om du inte installerar det direkt. När vi kontrollerade klockan 07:35 var erbjudandet aktivt, med 100 % rabatt. Sidan anger inga landsbegränsningar: om knappen **Ladda ner** inte syns på ditt konto gäller erbjudandet inte i ditt land.
+Spelet ligger kvar i biblioteket även om du inte installerar det direkt. När vi kontrollerade klockan 07:35 var erbjudandet aktivt, med 100 % rabatt. Sidan anger inga landsbegränsningar. Tillgänglighet och villkor bör ändå kontrolleras på ditt eget konto, i butiken för ditt land.
 
 ## Grundspel och expansioner
 

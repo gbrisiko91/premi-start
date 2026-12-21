@@ -18,7 +18,7 @@ Die Epic-Seite nennt als Ende der Aktion 16:00 UTC, also 17 Uhr in Deutschland. 
 2. Meldet euch mit eurem Epic-Games-Konto an; laut Seite ist es Pflicht.
 3. Klickt auf **Holen** und bestätigt die Bestellung über null Euro.
 
-Das Spiel bleibt in der Bibliothek, auch wenn ihr es nicht sofort installiert. Bei unserer Prüfung um 7:35 Uhr war die Aktion aktiv, mit 100 % Rabatt. Die Seite nennt keine Ländersperren: Wenn bei eurem Konto der Button **Holen** fehlt, ist das Angebot in eurem Land nicht verfügbar.
+Das Spiel bleibt in der Bibliothek, auch wenn ihr es nicht sofort installiert. Bei unserer Prüfung um 7:35 Uhr war die Aktion aktiv, mit 100 % Rabatt. Die Seite nennt keine Ländersperren. Verfügbarkeit und Bedingungen solltet ihr trotzdem in eurem eigenen Konto und im Store eures Landes prüfen.
 
 ## Hauptspiel und DLCs
 
