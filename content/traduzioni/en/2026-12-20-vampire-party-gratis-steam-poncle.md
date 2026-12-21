@@ -1,7 +1,7 @@
 ---
-titolo: "Vampire Party: the free Steam offer has ended, now €1.69"
+titolo: "Vampire Party: the free Steam offer has ended, now €1.69 in Italy"
 titolo_seo: "Vampire Party free on Steam: the offer has ended"
-sommario: "The free Vampire Party offer on Steam ended on 20 December at 16:00 UTC. If you claimed poncle's party game in time, it is yours to keep; it now costs €1.69 or $1.99."
+sommario: "The free Vampire Party offer on Steam ended on 20 December at 16:00 UTC. If you claimed poncle's party game in time, it is yours to keep; it now costs €1.69 on the Italian Steam store."
 parola_chiave: "vampire party free steam"
 slug: "vampire-party-free-steam-poncle"
 alt_immagine: "Four Vampire Party characters on a grassy arena at the start of a match"
@@ -10,7 +10,7 @@ crediti_immagine: "Image: poncle, official screenshot from the Vampire Party Ste
 
 **Update, 21 December 2026:** the promotion ended on 20 December at 16:00 UTC. When we checked on 21 December at 06:36 UTC, the Steam page showed the full price. Vampire Party is no longer free on Steam.
 
-**poncle**, the studio behind **Vampire Survivors**, released **Vampire Party**, a party game for PC, without warning on 18 December. Until **16:00 UTC on 20 December 2026** you could add it to your Steam account for free and keep it. It now costs **€1.69** on the euro store and **$1.99** in the US.
+**poncle**, the studio behind **Vampire Survivors**, released **Vampire Party**, a party game for PC, without warning on 18 December. Until **16:00 UTC on 20 December 2026** you could add it to your Steam account for free and keep it. It now costs **€1.69** on the Italian Steam store; prices in other countries may vary.
 
 ## If you claimed it in time
 

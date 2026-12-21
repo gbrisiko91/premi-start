@@ -1,7 +1,7 @@
 ---
-titolo: "Vampire Party: gratistilbudet på Steam er over, nå 1,69 euro"
+titolo: "Vampire Party: gratistilbudet på Steam er over, nå 1,69 euro i Italia"
 titolo_seo: "Vampire Party gratis på Steam: tilbudet er over"
-sommario: "Gratistilbudet på Vampire Party på Steam tok slutt 20. desember klokken 17.00. Hentet du poncles festspill i tide, beholder du det; nå koster det 1,69 euro."
+sommario: "Gratistilbudet på Vampire Party på Steam tok slutt 20. desember klokken 17.00. Hentet du poncles festspill i tide, beholder du det; nå koster det 1,69 euro i den italienske Steam-butikken."
 parola_chiave: "vampire party gratis steam"
 slug: "vampire-party-gratis-steam-poncle"
 alt_immagine: "Fire figurer fra Vampire Party på en gressarena i starten av en kamp"
@@ -10,7 +10,7 @@ crediti_immagine: "Bilde: poncle, offisielt skjermbilde fra Steam-siden til Vamp
 
 **Oppdatering 21. desember 2026:** kampanjen tok slutt 20. desember klokken 17.00 norsk tid. Da vi sjekket 21. desember klokken 07.36, viste Steam full pris. Vampire Party er ikke lenger gratis på Steam.
 
-**poncle**, studioet bak **Vampire Survivors**, slapp **Vampire Party**, et festspill for PC, uten forvarsel 18. desember. Fram til **klokken 17.00 den 20. desember 2026** kunne du legge det gratis til Steam-kontoen og beholde det. Nå koster det **1,69 euro** i eurobutikken; prisen i norske kroner kan variere.
+**poncle**, studioet bak **Vampire Survivors**, slapp **Vampire Party**, et festspill for PC, uten forvarsel 18. desember. Fram til **klokken 17.00 den 20. desember 2026** kunne du legge det gratis til Steam-kontoen og beholde det. Nå koster det **1,69 euro** i den italienske Steam-butikken; i andre land, også i Norge, kan prisen være en annen.
 
 ## Hvis du hentet det i tide
 

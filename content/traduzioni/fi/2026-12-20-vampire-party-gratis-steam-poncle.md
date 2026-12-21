@@ -1,7 +1,7 @@
 ---
-titolo: "Vampire Party: ilmaistarjous Steamissa päättyi, nyt 1,69 €"
+titolo: "Vampire Party: ilmaistarjous Steamissa päättyi, Italiassa nyt 1,69 €"
 titolo_seo: "Vampire Party ilmaiseksi Steamissa: tarjous päättyi"
-sommario: "Vampire Partyn ilmaistarjous Steamissa päättyi 20. joulukuuta kello 18 Suomen aikaa. Ajoissa lunastettu peli jää omaksi; nyt poncle-studion bilepeli maksaa 1,69 €."
+sommario: "Vampire Partyn ilmaistarjous Steamissa päättyi 20. joulukuuta kello 18 Suomen aikaa. Ajoissa lunastettu peli jää omaksi; Steamin Italian kaupassa poncle-studion bilepeli maksaa nyt 1,69 €."
 parola_chiave: "vampire party ilmainen steam"
 slug: "vampire-party-ilmainen-steam-poncle"
 alt_immagine: "Neljä Vampire Partyn hahmoa ruohoareenalla ottelun alussa"
@@ -10,7 +10,7 @@ crediti_immagine: "Kuva: poncle, virallinen kuvakaappaus Vampire Partyn Steam-si
 
 **Päivitys 21. joulukuuta 2026:** kampanja päättyi 20. joulukuuta kello 18.00 Suomen aikaa. Tarkistuksessamme 21. joulukuuta kello 8.36 Steam näytti täyden hinnan. Vampire Party ei ole enää ilmainen Steamissa.
 
-**poncle**, **Vampire Survivorsin** tehnyt studio, julkaisi yllättäen 18. joulukuuta **Vampire Partyn**, PC:n bilepelin. Sen sai lisätä ilmaiseksi Steam-tilille ja pitää pysyvästi **20. joulukuuta 2026 kello 18.00 Suomen aikaa** asti. Nyt se maksaa **1,69 €**.
+**poncle**, **Vampire Survivorsin** tehnyt studio, julkaisi yllättäen 18. joulukuuta **Vampire Partyn**, PC:n bilepelin. Sen sai lisätä ilmaiseksi Steam-tilille ja pitää pysyvästi **20. joulukuuta 2026 kello 18.00 Suomen aikaa** asti. Steamin Italian kaupassa se maksaa nyt **1,69 €**; muissa maissa hinta voi olla eri.
 
 ## Jos lunastit pelin ajoissa
 
