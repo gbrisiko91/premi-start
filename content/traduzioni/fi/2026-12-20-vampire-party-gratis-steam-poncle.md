@@ -1,22 +1,20 @@
 ---
-titolo: "Vampire Party on ilmainen Steamissa kello 18 asti: poncle julkaisi bilepelin"
-titolo_seo: "Vampire Party ilmaiseksi Steamissa 20. joulukuuta asti"
-sommario: "Vampire Survivorsin tekijöiden uuden bilepelin saa pitää ilmaiseksi Steamissa, kun sen lunastaa tänään 20. joulukuuta kello 18 mennessä. Sen jälkeen se maksaa 1,69 €."
+titolo: "Vampire Party: ilmaistarjous Steamissa päättyi, nyt 1,69 €"
+titolo_seo: "Vampire Party ilmaiseksi Steamissa: tarjous päättyi"
+sommario: "Vampire Partyn ilmaistarjous Steamissa päättyi 20. joulukuuta kello 18 Suomen aikaa. Ajoissa lunastettu peli jää omaksi; nyt poncle-studion bilepeli maksaa 1,69 €."
 parola_chiave: "vampire party ilmainen steam"
 slug: "vampire-party-ilmainen-steam-poncle"
 alt_immagine: "Neljä Vampire Partyn hahmoa ruohoareenalla ottelun alussa"
 crediti_immagine: "Kuva: poncle, virallinen kuvakaappaus Vampire Partyn Steam-sivulta"
 ---
 
-**poncle**, **Vampire Survivorsin** tehnyt studio, julkaisi yllättäen 18. joulukuuta **Vampire Partyn**, PC:n bilepelin. Sen voi lisätä ilmaiseksi Steam-tilille ja pitää pysyvästi, kun sen lunastaa **tänään sunnuntaina 20. joulukuuta 2026 kello 18.00 Suomen aikaa** (16.00 UTC) mennessä. Määräajan jälkeen hinta on **1,69 €**.
+**Päivitys 21. joulukuuta 2026:** kampanja päättyi 20. joulukuuta kello 18.00 Suomen aikaa. Tarkistuksessamme 21. joulukuuta kello 8.36 Steam näytti täyden hinnan. Vampire Party ei ole enää ilmainen Steamissa.
 
-## Näin lunastat Vampire Partyn
+**poncle**, **Vampire Survivorsin** tehnyt studio, julkaisi yllättäen 18. joulukuuta **Vampire Partyn**, PC:n bilepelin. Sen sai lisätä ilmaiseksi Steam-tilille ja pitää pysyvästi **20. joulukuuta 2026 kello 18.00 Suomen aikaa** asti. Nyt se maksaa **1,69 €**.
 
-1. Avaa [Vampire Partyn sivu Steamissa](https://store.steampowered.com/app/5711280/).
-2. Kirjaudu tilillesi.
-3. Paina **Lisää tilille** ennen kello 18:aa.
+## Jos lunastit pelin ajoissa
 
-Peli pysyy kirjastossa, vaikka et lataisi sitä heti. Tarkistimme tarjouksen kello 10.55 Suomen aikaa: se oli voimassa, ja täysi hinta oli alennettu 100 prosentilla.
+Jos painoit Lisää tilille ennen määräaikaa, peli on Steam-kirjastossasi ja pysyy siellä, vaikka et olisi ladannut sitä. [Vampire Partyn Steam-sivu](https://store.steampowered.com/app/5711280/) näyttää nyt täyden hinnan.
 
 ## Millainen peli se on?
 

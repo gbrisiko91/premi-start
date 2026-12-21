@@ -1,22 +1,20 @@
 ---
-titolo: "Vampire Party är gratis på Steam till klockan 17: poncles nya partyspel"
-titolo_seo: "Vampire Party gratis på Steam till 20 december"
-sommario: "Det nya partyspelet från skaparna av Vampire Survivors är gratis att behålla på Steam till klockan 17.00 i dag, 20 december. Sedan kostar det 1,69 euro."
+titolo: "Vampire Party: gratiserbjudandet på Steam är slut, nu 1,69 euro"
+titolo_seo: "Vampire Party gratis på Steam: erbjudandet är slut"
+sommario: "Gratiserbjudandet på Vampire Party på Steam tog slut den 20 december klockan 17.00. Hämtade du poncles partyspel i tid får du behålla det; nu kostar det 1,69 euro."
 parola_chiave: "vampire party gratis steam"
 slug: "vampire-party-gratis-steam-poncle"
 alt_immagine: "Fyra figurer från Vampire Party på en gräsarena i början av en match"
 crediti_immagine: "Bild: poncle, officiell skärmbild från Steamsidan för Vampire Party"
 ---
 
-**poncle**, studion bakom **Vampire Survivors**, släppte **Vampire Party**, ett partyspel för pc, utan förvarning den 18 december. Fram till **klockan 17.00 svensk tid i dag, söndag 20 december 2026** (16.00 UTC), kan du lägga till det gratis på ditt Steamkonto och behålla det. Efter det kostar det **1,69 euro** i eurobutiken; priset i kronor kan skilja sig.
+**Uppdatering 21 december 2026:** kampanjen tog slut den 20 december klockan 17.00 svensk tid. När vi kontrollerade den 21 december klockan 07.36 visade Steam fullt pris. Vampire Party är inte längre gratis på Steam.
 
-## Så hämtar du Vampire Party
+**poncle**, studion bakom **Vampire Survivors**, släppte **Vampire Party**, ett partyspel för pc, utan förvarning den 18 december. Fram till **klockan 17.00 den 20 december 2026** kunde du lägga till det gratis på ditt Steamkonto och behålla det. Nu kostar det **1,69 euro** i eurobutiken; priset i kronor kan skilja sig.
 
-1. Öppna [Vampire Partys sida på Steam](https://store.steampowered.com/app/5711280/).
-2. Logga in på ditt konto.
-3. Tryck på **Lägg till på kontot** före klockan 17.
+## Om du hämtade det i tid
 
-Spelet ligger kvar i biblioteket även om du inte laddar ner det direkt. När vi kontrollerade klockan 9.55 var erbjudandet aktivt, med fullpriset nedsatt med 100 procent.
+Tryckte du på Lägg till på kontot före fristen ligger spelet i Steambiblioteket och blir kvar, även om du inte laddat ner det. [Vampire Partys sida på Steam](https://store.steampowered.com/app/5711280/) visar nu fullpris.
 
 ## Vad är det för spel?
 

@@ -1,22 +1,20 @@
 ---
-titolo: "『Vampire Party』がSteamで期間限定無料、日本時間12月21日1時まで　poncleの新作パーティーゲーム"
-titolo_seo: "Vampire Party Steamで12月20日まで無料"
-sommario: "『Vampire Survivors』のponcleによる新作パーティーゲームが、日本時間12月21日1時までSteamで無料配布中。受け取れば永久に保有できる。"
+titolo: "『Vampire Party』Steamの無料配布が終了、現在は有料に"
+titolo_seo: "Vampire Party Steam無料配布が終了"
+sommario: "poncleの新作パーティーゲーム『Vampire Party』のSteam無料配布は日本時間12月21日1時に終了した。期間中に受け取った人はそのまま保有できる。"
 parola_chiave: "vampire party 無料 steam"
 slug: "vampire-party-steam-muryou-poncle"
 alt_immagine: "試合開始時に芝生のアリーナに並ぶ『Vampire Party』の4人のキャラクター"
 crediti_immagine: "画像：poncle、『Vampire Party』Steamページの公式スクリーンショット"
 ---
 
-『**Vampire Survivors**』の開発スタジオ**poncle**が、12月18日にPC向けパーティーゲーム『**Vampire Party**』を予告なしでリリースした。**日本時間12月21日（月）午前1時**（協定世界時20日16時）までにSteamアカウントに追加すれば、無料で永久に保有できる。期間終了後の価格はユーロストアで**1,69ユーロ**、米国で**1.99ドル**。日本円での価格は地域によって異なる場合がある。
+**12月21日更新：**無料配布は日本時間12月21日午前1時（協定世界時20日16時）に終了した。『Vampire Party』はSteamで無料ではなくなった。日本時間12月21日15時36分の確認では、Steamは通常価格を表示していた。
 
-## 受け取り方
+『**Vampire Survivors**』の開発スタジオ**poncle**が、12月18日にPC向けパーティーゲーム『**Vampire Party**』を予告なしでリリースした。**日本時間12月21日午前1時**までにSteamアカウントに追加すれば、無料で永久に保有できた。現在の価格はユーロストアで**1,69ユーロ**、米国で**1.99ドル**。
 
-1. [Steamの『Vampire Party』ページ](https://store.steampowered.com/app/5711280/)を開く。
-2. アカウントにログインする。
-3. 期限までに**アカウントに追加**を押す。
+## 期間中に受け取った人は
 
-すぐにダウンロードしなくてもライブラリに残る。協定世界時8時55分の確認時点で、定価から100％オフの配布が行われていた。
+期限までに「アカウントに追加」を押した人は、ダウンロードしていなくてもライブラリにゲームが残る。[Steamの『Vampire Party』ページ](https://store.steampowered.com/app/5711280/)では現在、定価が表示されている。
 
 ## どんなゲームか
 
