@@ -1,0 +1,11 @@
+Honeystead © Marchi Studio. Catture e gameplay: Soffia Cartuccia.
+
+Questi file accompagnano esclusivamente l'articolo di Soffia Cartuccia su
+Honeystead e le sue traduzioni. Sono esclusi da qualsiasi licenza generale,
+presente o futura, applicata al codice di questo repository. La loro presenza
+qui non concede diritti di riutilizzo né di distribuzione separata.
+
+These files accompany only Soffia Cartuccia's article on Honeystead and its
+translations. They are excluded from any general licence, present or future,
+applied to the code in this repository. Their presence here grants no right
+to reuse them or distribute them separately.

@@ -54,3 +54,9 @@ Strumenti utili: `node strumenti/traduzioni.mjs mancanti` mostra cosa manca; `no
 ## Formato di un articolo
 
 Vedi la sezione 6 di `GUIDA-REDAZIONE.md`. Campi per le immagini: `immagine` e `immagine_riserva` (indirizzo `https://...` oppure un file in `public/`, es. `/img/foto.jpg`), `alt_immagine`, `crediti_immagine`. Campi SEO: `titolo_seo`, `parola_chiave`, `aggiornato`.
+
+## Materiali di terzi esclusi dalla licenza del codice
+
+I file in `public/img/articoli/honeystead/` e `public/media/honeystead/` sono catture e un breve estratto di gameplay di Honeystead, © Marchi Studio, realizzati da Soffia Cartuccia. Accompagnano esclusivamente l'articolo su Honeystead e le sue traduzioni.
+
+Sono esclusi da qualsiasi licenza generale, presente o futura, applicata al codice di questo repository. La loro presenza qui non concede diritti di riutilizzo né di distribuzione separata. L'avviso è ripetuto nel file `NOTICE.txt` di ciascuna cartella.
