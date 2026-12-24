@@ -132,4 +132,18 @@
       "/media/visualhacker/visualhacker-trailer-muto-poster.webp"
     ]
   }
+,
+  {
+    "id": "kristal-cross-gaming-ritratto-premi-start",
+    "stato": "attiva",
+    "titolare": "Kristal Cross Gaming",
+    "evidenza": "registro-privato:L-012",
+    "data": "2026-12-15",
+    "scadenza": null,
+    "ambiti": ["sito", "social"],
+    "lingue": ["it"],
+    "asset": [
+      "/media/kristal-cross-gaming/kristal-cross-gaming-ritratto.webp"
+    ]
+  }
 ]
