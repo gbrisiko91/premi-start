@@ -6,19 +6,15 @@ parola_chiave: "Kristal Cross Gaming"
 data: 2026-12-24
 categoria: industria
 tag: [kristal-cross-gaming, premi-start, intervista, creator, podkris]
-bozza: true
+bozza: false
 verifica:
-  stato: da_rivedere
+  stato: verificata
   natura: intervista
   fonti_primarie: 1
   fonti_indipendenti: 0
   controllata_il: 2026-12-15T14:57+01:00
-  revisione_umana: "Intervista originale italiana approvata dall'intervistato il 15/12/2026 per il 24/12/2026; fotografia nel corpo autorizzata. Rilascio manuale: verifica G11, registro tecnico e collaudo finale obbligatori."
-  dubbi:
-    - "Confronto con copia effettivamente spedita del 3 dicembre non disponibile; sette domande confrontate con bozza originale, risposte verificate dagli screenshot e anteprima integrale approvata da Kris il 15 dicembre."
-    - "Data di rilascio prevista 24 dicembre: verificare data effettiva, gate e build solo al momento del rilascio; mantenere bozza vera fino ad allora."
-    - "Registrazione tecnica e verifica manuale G11 della foto nel corpo IT prima del merge dell'articolo. Vietati copertina globale e traduzioni non autorizzate."
-    - "Escludere le traduzioni private dal rilascio, dagli indici e dai collegamenti linguistici dell'articolo."
+  revisione_umana: "Intervista originale integrale italiana approvata dall'intervistato il 15/12/2026 (anteprima v0.6), disponibilità riconfermata il 18/12/2026. Ritratto nel corpo con L-012 e voce tecnica kristal-cross-gaming-ritratto-premi-start (sito, social, solo IT, mai copertina). Rilascio manuale autorizzato da Gianmarco Buono il 24/12/2026 alle 09:23 (SC-PS-KCG-01 Christmas Special); G11 coperto dall'autorizzazione. Traduzioni non pubblicate."
+  dubbi: []
 fonti:
   - titolo: "Kristal Cross Gaming su YouTube"
     url: "https://www.youtube.com/@KristalCrossGaming"
