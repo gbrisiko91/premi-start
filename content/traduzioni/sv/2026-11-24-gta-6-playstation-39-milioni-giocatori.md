@@ -3,6 +3,8 @@ titolo: "GTA 6 med 39 miljoner spelare på PS5: Sonys största lansering någons
 titolo_seo: "GTA 6 på PS5: 39 miljoner spelare vid lanseringen"
 sommario: "GTA 6 på PS5 passerar 39 miljoner unika spelare 19 till 22 november: för Sony är det största lanseringen i PlayStations historia, med 683 miljoner timmar."
 slug: "gta-6-ps5-39-miljoner-spelare"
+alt_immagine: "Officiell affisch för Grand Theft Auto VI"
+crediti_immagine: "Bild: Rockstar Games, officiell webbplats för GTA VI"
 ---
 
 **GTA 6** hade över 39 miljoner unika spelare på **PlayStation 5** under de första fyra dagarna. Det meddelade **Sony Interactive Entertainment** i ett inlägg på [PlayStation Blog](https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/) som publicerades natten mellan den 23 och 24 november, italiensk tid: för Sony är det den största lanseringen i PlayStations historia, under tre decennier och fem konsolgenerationer.

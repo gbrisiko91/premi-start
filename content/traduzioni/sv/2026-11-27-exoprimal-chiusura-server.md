@@ -3,6 +3,8 @@ titolo: "Exoprimal läggs ner: Capcom stänger servrarna för dinosaurieskjutare
 titolo_seo: "Exoprimal läggs ner: servrarna stängs i september 2027"
 sommario: "Capcom lägger ner Exoprimal: lagskjutaren med dinosaurier försvinner från butikerna den 31 mars 2027 och servrarna stängs den 30 september 2027."
 slug: "exoprimal-servrar-stangs-2027"
+alt_immagine: "Officiell reklambild för Exoprimal"
+crediti_immagine: "Bild: Capcom via Steam"
 ---
 
 **Capcom** meddelade den 25 november att **Exoprimal**, lagskjutaren med dinosaurier som släpptes i juli 2023, läggs ner. Spelet försvinner från de digitala butikerna den 31 mars 2027 och slutar fungera den 30 september 2027, när servrarna stängs.

@@ -3,6 +3,8 @@ titolo: "Exoprimal がサービス終了へ：Capcom が恐竜シューターの
 titolo_seo: "Exoprimal サービス終了：2027年9月にサーバー停止"
 sommario: "Capcom が Exoprimal のサービス終了を発表。恐竜シューターは2027年3月31日にストアから削除され、2027年9月30日にサーバーが停止します。"
 slug: "exoprimal-end-of-service-servers-2027"
+alt_immagine: "Exoprimalの公式プロモーション画像"
+crediti_immagine: "画像：Capcom（Steam）"
 ---
 
 **Capcom** は11月25日、2023年7月に発売された恐竜とのチーム対戦シューター **Exoprimal** のサービス終了を発表した。本作は2027年3月31日にデジタルストアから姿を消し、2027年9月30日にサーバーが停止されると同時にプレイできなくなる。

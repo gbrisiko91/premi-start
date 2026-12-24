@@ -3,6 +3,8 @@ titolo: "GTA 6 hits 39 million players on PS5: Sony's biggest launch ever"
 titolo_seo: "GTA 6 on PS5: 39 million players at launch"
 sommario: "GTA 6 on PS5 passed 39 million unique players from 19 to 22 November: for Sony it is the biggest launch in PlayStation history, with 683 million hours."
 slug: "gta-6-ps5-39-million-players"
+alt_immagine: "Official poster for Grand Theft Auto VI"
+crediti_immagine: "Image: Rockstar Games, official GTA VI website"
 ---
 
 **GTA 6** had more than 39 million unique players on **PlayStation 5** in its first four days. **Sony Interactive Entertainment** shared the figure in a post on the [PlayStation Blog](https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/) published overnight between 23 and 24 November, Italian time: for Sony it is the biggest launch in PlayStation history, across three decades and five console generations.

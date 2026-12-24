@@ -3,6 +3,8 @@ titolo: "PS Plus в декабре 2026: Tony Hawk's Pro Skater 3+4, Dragon Ball
 titolo_seo: "PS Plus декабрь 2026: бесплатные игры месяца"
 sommario: "PS Plus в декабре 2026: с 1 декабря по 4 января подписчики получат Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 и Amnesia: The Bunker."
 slug: "ps-plus-december-2026-games"
+alt_immagine: "Официальное промо-изображение Tony Hawk's Pro Skater 3 + 4"
+crediti_immagine: "Изображение: Activision, Steam"
 ---
 
 Sony объявила ежемесячные игры **PlayStation Plus** на декабрь 2026 года: **Tony Hawk's Pro Skater 3+4**, **Dragon Ball Xenoverse 2** и Amnesia: The Bunker. Анонс появился вчера, 25 ноября, в 17:30 по итальянскому времени в PlayStation Blog. Все три игры можно будет добавить в библиотеку со вторника, 1 декабря, по понедельник, 4 января, при любом уровне подписки (Essential, Extra или Premium).

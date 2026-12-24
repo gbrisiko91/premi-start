@@ -3,6 +3,8 @@ titolo: "GTA 6 собрала 39 миллионов игроков на PS5: д�
 titolo_seo: "GTA 6 на PS5: 39 миллионов игроков на старте"
 sommario: "У GTA 6 на PS5 более 39 млн уникальных игроков за 19-22 ноября: Sony называет это крупнейшим запуском в истории PlayStation, наиграно 683 млн часов."
 slug: "gta-6-ps5-39-millionov-igrokov"
+alt_immagine: "Официальный постер Grand Theft Auto VI"
+crediti_immagine: "Изображение: Rockstar Games, официальный сайт GTA VI"
 ---
 
 У **GTA 6** более 39 миллионов уникальных игроков на **PlayStation 5** за первые четыре дня. Об этом сообщила **Sony Interactive Entertainment** в посте в [PlayStation Blog](https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/), опубликованном в ночь с 23 на 24 ноября по итальянскому времени. Для Sony это крупнейший запуск в истории PlayStation за три десятилетия и пять поколений консолей.
