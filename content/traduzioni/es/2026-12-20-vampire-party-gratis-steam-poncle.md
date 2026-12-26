@@ -1,22 +1,20 @@
 ---
-titolo: "Vampire Party, gratis en Steam hasta las 17:00: el party game de poncle"
-titolo_seo: "Vampire Party gratis en Steam hasta el 20 de diciembre"
-sommario: "El nuevo party game de los creadores de Vampire Survivors se puede conseguir gratis en Steam hasta las 17:00 (CET) de hoy, 20 de diciembre. Luego costará 1,69 €."
+titolo: "Vampire Party: terminó la oferta gratis en Steam, ahora cuesta 1,69 € en Italia"
+titolo_seo: "Vampire Party gratis en Steam: la oferta ha terminado"
+sommario: "La oferta gratuita de Vampire Party en Steam terminó el 20 de diciembre a las 17:00 (CET). Quien lo consiguió a tiempo se lo queda; ahora cuesta 1,69 € en la tienda italiana de Steam."
 parola_chiave: "vampire party gratis steam"
 slug: "vampire-party-gratis-steam-poncle"
 alt_immagine: "Cuatro personajes de Vampire Party en una arena de hierba al empezar una partida"
 crediti_immagine: "Imagen: poncle, captura oficial de la página de Steam de Vampire Party"
 ---
 
-**poncle**, el estudio de **Vampire Survivors**, lanzó por sorpresa el 18 de diciembre **Vampire Party**, un party game para PC. Hasta las **17:00 (hora peninsular española) de hoy, domingo 20 de diciembre de 2026** (16:00 UTC), se puede añadir gratis a la cuenta de Steam y quedárselo para siempre. Después costará **1,69 €**.
+**Actualización del 21 de diciembre de 2026:** la promoción terminó el 20 de diciembre a las 17:00 (hora peninsular española). En nuestra comprobación del 21 de diciembre a las 7:36, Steam mostraba el precio completo. Vampire Party ya no es gratis en Steam.
 
-## Cómo conseguir Vampire Party
+**poncle**, el estudio de **Vampire Survivors**, lanzó por sorpresa el 18 de diciembre **Vampire Party**, un party game para PC. Hasta las **17:00 del 20 de diciembre de 2026** se podía añadir gratis a la cuenta de Steam y quedárselo para siempre. Ahora cuesta **1,69 €** en la tienda italiana de Steam; en otros países el precio puede variar.
 
-1. Abre la [página de Vampire Party en Steam](https://store.steampowered.com/app/5711280/).
-2. Inicia sesión con tu cuenta.
-3. Pulsa **Añadir a la cuenta** antes de las 17:00.
+## Si lo conseguiste a tiempo
 
-El juego se queda en la biblioteca aunque no lo descargues enseguida. En nuestra comprobación de las 9:55 la promoción estaba activa, con el precio completo de 1,69 € rebajado un 100 %.
+Si pulsaste Añadir a la cuenta antes del plazo, el juego está en tu biblioteca de Steam y se queda ahí, aunque no lo hayas descargado. La [página de Vampire Party en Steam](https://store.steampowered.com/app/5711280/) ya muestra el precio completo.
 
 ## Qué tipo de juego es
 

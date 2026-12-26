@@ -1,22 +1,20 @@
 ---
-titolo: "Vampire Party er gratis på Steam til klokken 17: poncles nye festspill"
-titolo_seo: "Vampire Party gratis på Steam til 20. desember"
-sommario: "Det nye festspillet fra skaperne av Vampire Survivors er gratis å beholde på Steam til klokken 17.00 i dag, 20. desember. Deretter koster det 1,69 euro."
+titolo: "Vampire Party: gratistilbudet på Steam er over, nå 1,69 euro i Italia"
+titolo_seo: "Vampire Party gratis på Steam: tilbudet er over"
+sommario: "Gratistilbudet på Vampire Party på Steam tok slutt 20. desember klokken 17.00. Hentet du poncles festspill i tide, beholder du det; nå koster det 1,69 euro i den italienske Steam-butikken."
 parola_chiave: "vampire party gratis steam"
 slug: "vampire-party-gratis-steam-poncle"
 alt_immagine: "Fire figurer fra Vampire Party på en gressarena i starten av en kamp"
 crediti_immagine: "Bilde: poncle, offisielt skjermbilde fra Steam-siden til Vampire Party"
 ---
 
-**poncle**, studioet bak **Vampire Survivors**, slapp **Vampire Party**, et festspill for PC, uten forvarsel 18. desember. Fram til **klokken 17.00 norsk tid i dag, søndag 20. desember 2026** (16.00 UTC), kan du legge det gratis til Steam-kontoen og beholde det. Etter fristen koster det **1,69 euro** i eurobutikken; prisen i norske kroner kan variere.
+**Oppdatering 21. desember 2026:** kampanjen tok slutt 20. desember klokken 17.00 norsk tid. Da vi sjekket 21. desember klokken 07.36, viste Steam full pris. Vampire Party er ikke lenger gratis på Steam.
 
-## Slik henter du Vampire Party
+**poncle**, studioet bak **Vampire Survivors**, slapp **Vampire Party**, et festspill for PC, uten forvarsel 18. desember. Fram til **klokken 17.00 den 20. desember 2026** kunne du legge det gratis til Steam-kontoen og beholde det. Nå koster det **1,69 euro** i den italienske Steam-butikken; i andre land, også i Norge, kan prisen være en annen.
 
-1. Åpne [siden til Vampire Party på Steam](https://store.steampowered.com/app/5711280/).
-2. Logg inn på kontoen din.
-3. Trykk **Legg til på kontoen** før klokken 17.
+## Hvis du hentet det i tide
 
-Spillet blir liggende i biblioteket selv om du ikke laster det ned med en gang. Da vi sjekket klokken 9.55, var tilbudet aktivt, med full pris satt ned med 100 prosent.
+Trykket du Legg til på kontoen før fristen, ligger spillet i Steam-biblioteket og blir der, selv om du ikke har lastet det ned. [Siden til Vampire Party på Steam](https://store.steampowered.com/app/5711280/) viser nå full pris.
 
 ## Hva slags spill er det?
 
