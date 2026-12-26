@@ -1,7 +1,7 @@
 ---
 titolo: "Path of Exile 2: Mystery Box gratis por Navidad y cómo conseguirla"
 titolo_seo: "Path of Exile 2, Mystery Box gratis: cómo conseguirla"
-sommario: "Path of Exile 2 regala una Mystery Box cosmética a quien abra la tienda del juego antes del 8 de enero. Hoy a las 20:00 se decide el control del castillo."
+sommario: "Path of Exile 2 regala una Mystery Box cosmética a las cuentas que cumplen los requisitos, creadas antes del 24 de diciembre. Se consigue en el juego."
 parola_chiave: "path of exile 2 mystery box gratis"
 slug: "path-of-exile-2-mystery-box-gratis"
 alt_immagine: "Tres guerreros de las facciones de Path of Exile 2 sobre fondos azul, verde y naranja"
@@ -26,7 +26,7 @@ La cuenta debe haberse creado antes del 24 de diciembre de 2026, el día del anu
 
 Los dos anuncios oficiales no coinciden en la hora de cierre: el de Steam indica las 2:00 del Pacífico del 8 de enero, las **11:00 en la España peninsular**, y la web muestra una hora que equivale a las 11:59. Por seguridad, conviene hacerlo antes de las 11:00.
 
-Quien juega al primer Path of Exile también recibe la caja, pero allí solo podrá abrirla cuando llegue a ese juego.
+La caja se consigue siempre a través de Path of Exile 2, también si piensas usarla en el primer Path of Exile: hay que iniciar el segundo juego y abrir allí la tienda. En el primero solo se podrá abrir cuando la caja llegue también a ese juego.
 
 ## Qué contiene
 

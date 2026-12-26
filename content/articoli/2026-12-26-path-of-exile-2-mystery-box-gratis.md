@@ -1,7 +1,7 @@
 ---
 titolo: "Path of Exile 2, Mystery Box gratis per Natale: come riscattarla"
 titolo_seo: "Path of Exile 2, Mystery Box gratis: come riscattarla"
-sommario: "Path of Exile 2 regala una Mystery Box cosmetica a chi apre il negozio dentro il gioco entro l'8 gennaio. Alle 20:00 di oggi si decide la sfida del castello."
+sommario: "Path of Exile 2 regala una Mystery Box cosmetica agli account idonei, creati prima del 24 dicembre. Si riscatta dal negozio nel gioco entro l'8 gennaio."
 parola_chiave: "path of exile 2 mystery box gratis"
 data: 2026-12-26
 categoria: pc
@@ -17,7 +17,7 @@ verifica:
   natura: ufficiale
   fonti_primarie: 5
   fonti_indipendenti: 0
-  controllata_il: 2026-12-26T09:22+01:00
+  controllata_il: 2026-12-26T09:28+01:00
   dubbi: []
 fonti:
   - titolo: "Path of Exile 2 – Happy Holidays! Get a Free Conquerors of Wraeclast Mystery Box"
@@ -50,7 +50,7 @@ L'account deve essere stato creato prima del 24 dicembre 2026, il giorno dell'an
 
 Sull'orario di chiusura i due annunci ufficiali non coincidono: quello su Steam indica le 2:00 del Pacifico dell'8 gennaio, le **11:00 italiane**, mentre il sito mostra un termine che corrisponde alle 11:59. Per sicurezza conviene muoversi prima delle 11:00.
 
-La cassa arriva anche a chi gioca al primo Path of Exile, ma lì si potrà aprire solo quando sarà disponibile in quel gioco.
+Il riscatto passa sempre da Path of Exile 2, anche per chi vuole usare la cassa nel primo Path of Exile: bisogna avviare il secondo gioco e aprire lì il negozio. Nel primo capitolo si potrà aprire solo quando la cassa sarà disponibile anche lì.
 
 ## Che cosa contiene
 

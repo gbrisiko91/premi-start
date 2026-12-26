@@ -1,7 +1,7 @@
 ---
 titolo: "Path of Exile 2 jakaa ilmaisen Mystery Boxin jouluna: näin saat sen"
 titolo_seo: "Path of Exile 2: näin saat ilmaisen Mystery Boxin"
-sommario: "Path of Exile 2 antaa kosmeettisen Mystery Boxin kaikille, jotka avaavat pelin kaupan 8. tammikuuta mennessä. Linnan kohtalo ratkeaa tänään kello 21."
+sommario: "Path of Exile 2 antaa kosmeettisen Mystery Boxin ehdot täyttäville, ennen 24. joulukuuta luoduille tileille. Lunastus pelin kaupasta 8. tammikuuta mennessä."
 parola_chiave: "path of exile 2 ilmainen mystery box"
 slug: "path-of-exile-2-ilmainen-mystery-box"
 alt_immagine: "Kolme Path of Exile 2:n ryhmittymien soturia sinisellä, vihreällä ja oranssilla taustalla"
@@ -26,7 +26,7 @@ Tilin on oltava luotu ennen 24. joulukuuta 2026 eli ilmoituspäivää. Laatikoit
 
 Viralliset ilmoitukset antavat eri päättymisajan: Steamin mukaan se on 8. tammikuuta kello 2 Tyynenmeren aikaa eli **kello 12 Suomen aikaa**, kun taas verkkosivuston aika vastaa kello 12.59:ää. Varmuuden vuoksi laatikko kannattaa hakea ennen kello 12:ta.
 
-Myös ensimmäisen Path of Exilen pelaajat saavat laatikon, mutta siellä sen voi avata vasta, kun se julkaistaan kyseisessä pelissä.
+Laatikko on aina lunastettava Path of Exile 2:n kautta, vaikka aikoisit käyttää sitä ensimmäisessä Path of Exilessa: käynnistä kakkospeli ja avaa kauppa siellä. Ensimmäisessä pelissä laatikon voi avata vasta, kun se julkaistaan myös siinä.
 
 ## Mitä laatikossa on
 

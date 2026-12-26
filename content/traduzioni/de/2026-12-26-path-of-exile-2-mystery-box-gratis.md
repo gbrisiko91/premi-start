@@ -1,7 +1,7 @@
 ---
 titolo: "Path of Exile 2: Gratis-Mystery-Box zu Weihnachten und so holt ihr sie"
 titolo_seo: "Path of Exile 2: Gratis-Mystery-Box abholen, so geht's"
-sommario: "Path of Exile 2 verschenkt eine kosmetische Mystery Box an alle, die bis 8. Januar den Shop im Spiel öffnen. Um 20 Uhr geht es heute um die Burg."
+sommario: "Path of Exile 2 verschenkt eine kosmetische Mystery Box an berechtigte Konten, die vor dem 24. Dezember erstellt wurden. Abholen im Spiel bis 8. Januar."
 parola_chiave: "path of exile 2 mystery box gratis"
 slug: "path-of-exile-2-gratis-mystery-box"
 alt_immagine: "Drei Krieger der Fraktionen von Path of Exile 2 vor blauem, grünem und orangem Hintergrund"
@@ -26,7 +26,7 @@ Das Konto muss vor dem 24. Dezember 2026, dem Tag der Ankündigung, erstellt wor
 
 Beim Endzeitpunkt stimmen die beiden offiziellen Ankündigungen nicht überein: Auf Steam steht 2 Uhr pazifischer Zeit am 8. Januar, also **11 Uhr MEZ**, die Website zeigt eine Uhrzeit, die 11:59 Uhr entspricht. Zur Sicherheit solltet ihr sie vor 11 Uhr abholen.
 
-Auch wer das erste Path of Exile spielt, bekommt die Box, kann sie dort aber erst öffnen, wenn sie in diesem Spiel erscheint.
+Abholen müsst ihr die Box immer über Path of Exile 2, auch wenn ihr sie später im ersten Path of Exile verwenden wollt: Startet dafür den zweiten Teil und öffnet dort den Shop. Im ersten Teil lässt sie sich erst öffnen, wenn sie auch dort erscheint.
 
 ## Was drin ist
 

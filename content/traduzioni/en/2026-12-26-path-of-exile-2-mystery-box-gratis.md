@@ -1,7 +1,7 @@
 ---
 titolo: "Path of Exile 2: free Christmas Mystery Box and how to claim it"
 titolo_seo: "Path of Exile 2 free Mystery Box: how to claim it"
-sommario: "Path of Exile 2 is giving a cosmetic Mystery Box to players who open the in-game shop by 8 January. The castle showdown comes at 19:00 UTC today."
+sommario: "Path of Exile 2 is giving a cosmetic Mystery Box to eligible accounts, created before 24 December. Claim it from the in-game shop by 8 January."
 parola_chiave: "path of exile 2 free mystery box"
 slug: "path-of-exile-2-free-mystery-box"
 alt_immagine: "Three warriors from the factions of Path of Exile 2 on blue, green and orange backgrounds"
@@ -26,7 +26,7 @@ The account must have been created before 24 December 2026, the day of the annou
 
 The two official announcements do not agree on the closing time: the Steam post says 2 AM Pacific on 8 January, which is **10:00 UTC**, while the website shows a time equal to 10:59 UTC. To be safe, claim it before 10:00 UTC.
 
-Players of the first Path of Exile receive the box too, but can only open it there once it is released in that game.
+The box must always be claimed through Path of Exile 2, even if you plan to use it in the first Path of Exile: launch the second game and open the shop there. In the first game you can only open the box once it is released there too.
 
 ## What is inside
 

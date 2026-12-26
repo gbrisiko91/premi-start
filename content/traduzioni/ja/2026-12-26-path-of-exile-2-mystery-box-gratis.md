@@ -1,7 +1,7 @@
 ---
 titolo: "『Path of Exile 2』がクリスマスにミステリーボックスを無料配布、受け取り方を解説"
 titolo_seo: "『Path of Exile 2』無料ミステリーボックスの受け取り方"
-sommario: "『Path of Exile 2』が、1月8日までにゲーム内ショップを開いた人へ装飾アイテム入りのミステリーボックスを無料配布。城をめぐる決戦は日本時間27日4時。"
+sommario: "『Path of Exile 2』が、12月24日より前に作成された対象アカウントに装飾アイテム入りミステリーボックスを無料配布。1月8日までにゲーム内ショップを開けば受け取れる。"
 parola_chiave: "path of exile 2 ミステリーボックス 無料"
 slug: "path-of-exile-2-free-mystery-box"
 alt_immagine: "青、緑、オレンジの背景に並ぶ『Path of Exile 2』各勢力の3人の戦士"
@@ -26,7 +26,7 @@ crediti_immagine: "画像：Grinding Gear Games、Steamでの「Weapons of Mass 
 
 終了時刻は2つの公式告知で食い違っている。Steamでは太平洋時間1月8日2時、つまり**日本時間19時**とされ、公式サイトの表示は日本時間19時59分に相当する。念のため19時より前に受け取っておきたい。
 
-初代『Path of Exile』のプレイヤーにもボックスは届くが、開けられるのは同作でボックスが実装されてからになる。
+初代『Path of Exile』で使いたい場合も、受け取りは必ず『Path of Exile 2』から行う必要がある。『Path of Exile 2』を起動し、そのゲーム内ショップを開けばよい。初代で開封できるのは、同作にもボックスが実装されてからになる。
 
 ## ボックスの中身
 

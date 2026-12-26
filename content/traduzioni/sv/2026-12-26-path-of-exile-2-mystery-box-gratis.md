@@ -1,7 +1,7 @@
 ---
 titolo: "Path of Exile 2: gratis Mystery Box till jul och så hämtar du den"
 titolo_seo: "Path of Exile 2: så får du gratis Mystery Box"
-sommario: "Path of Exile 2 ger en kosmetisk Mystery Box till alla som öppnar butiken i spelet före 8 januari. Klockan 20 i dag avgörs striden om borgen."
+sommario: "Path of Exile 2 ger en kosmetisk Mystery Box till berättigade konton, skapade före 24 december. Den hämtas i butiken i spelet före 8 januari."
 parola_chiave: "path of exile 2 gratis mystery box"
 slug: "path-of-exile-2-gratis-mystery-box"
 alt_immagine: "Tre krigare från fraktionerna i Path of Exile 2 mot blå, grön och orange bakgrund"
@@ -26,7 +26,7 @@ Kontot måste ha skapats före den 24 december 2026, dagen för tillkännagivand
 
 De två officiella tillkännagivandena är inte överens om sluttiden: Steam anger klockan 2 stillahavstid den 8 januari, alltså **klockan 11 svensk tid**, medan webbplatsen visar en tid som motsvarar 11:59. För säkerhets skull bör du hämta den före klockan 11.
 
-Även den som spelar första Path of Exile får lådan, men kan öppna den där först när den släpps i det spelet.
+Lådan måste alltid hämtas via Path of Exile 2, även om du tänker använda den i första Path of Exile: starta det andra spelet och öppna butiken där. I det första spelet kan lådan öppnas först när den släpps även där.
 
 ## Vad den innehåller
 
