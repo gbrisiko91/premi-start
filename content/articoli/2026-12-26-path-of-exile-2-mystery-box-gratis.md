@@ -23,7 +23,7 @@ fonti:
   - titolo: "Path of Exile 2 – Happy Holidays! Get a Free Conquerors of Wraeclast Mystery Box"
     url: "https://pathofexile2.com/news/23006"
   - titolo: "Steam – Path of Exile 2, annuncio della Mystery Box gratuita"
-    url: "https://steamcommunity.com/app/2694490/announcements/detail/1851729137108622"
+    url: "https://steamcommunity.com/games/2694490/announcements/detail/295712334915045370"
   - titolo: "Steam – Weapons of Mass Corruption"
     url: "https://store.steampowered.com/news/app/2694490/view/295712334915045536"
   - titolo: "Path of Exile 2 – Full Release, Mystery Box"
