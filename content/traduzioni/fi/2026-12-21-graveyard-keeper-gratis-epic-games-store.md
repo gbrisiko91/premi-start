@@ -1,28 +1,24 @@
 ---
-titolo: "Graveyard Keeper on ilmainen Epic Games Storessa tänään kello 18 asti"
-titolo_seo: "Graveyard Keeper ilmaiseksi Epic Games Storessa 21.12. asti"
-sommario: "Lazy Bear Gamesin hautausmaapeli on ilmainen ja jää pysyvästi kirjastoon Epic Games Storessa PC:lle tänään 21. joulukuuta kello 18 asti. Lisäosat eivät kuulu."
+titolo: "Graveyard Keeper: ilmaistarjous Epic Games Storessa on päättynyt"
+titolo_seo: "Graveyard Keeper ilmaiseksi Epicissä: tarjous päättyi"
+sommario: "Graveyard Keeperin ilmaistarjous Epic Games Storessa päättyi 21. joulukuuta kello 18. Ajoissa lunastaneet saavat pitää pelin."
 parola_chiave: "graveyard keeper ilmainen epic games"
 slug: "graveyard-keeper-ilmainen-epic-games-store"
 alt_immagine: "Graveyard Keeperin key art: haudankaivaja ratsastaa aasilla lapio koholla, vieressä pääkallologo"
 crediti_immagine: "Kuva: Lazy Bear Games / tinyBuild, virallinen key art Epic Games Storen sivulta"
 ---
 
-**Graveyard Keeper** on tämän päivän ilmaispeli **Epic Games Storessa**. Sen voi lisätä PC-kirjastoonsa maksutta ja pitää pysyvästi **maanantaihin 21. joulukuuta 2026 kello 18 asti** (Suomen aikaa).
+**Päivitys 26. joulukuuta 2026:** kampanja päättyi 21. joulukuuta kello 18 Suomen aikaa. Graveyard Keeper ei ole enää ilmainen Epic Games Storessa: tarkistuksessamme 26. joulukuuta kello 10.52 sivulla näkyi taas täysi hinta.
 
-Epicin sivun mukaan tarjous päättyy kello 16.00 UTC eli kello 18.00 Suomessa. Tarjous koskee **vain peruspeliä** Windowsille: lisäosat ovat edelleen maksullisia.
+**Epic Games Store** jakoi **Graveyard Keeperin** ilmaiseksi kaikille, jotka lunastivat sen PC:lle viimeistään **maanantaina 21. joulukuuta 2026 kello 18**. Tarjous koski **vain peruspeliä** Windowsille: lisäosat eivät kuuluneet siihen.
 
-## Näin lunastat Graveyard Keeperin
+## Jos lunastit pelin ajoissa
 
-1. Avaa [Graveyard Keeperin sivu Epic Games Storessa](https://store.epicgames.com/fi/p/graveyard-keeper-fa5116).
-2. Kirjaudu Epic Games -tilillesi; sivun mukaan se on pakollinen.
-3. Paina **Hanki** ja vahvista tilaus, jonka hinta on nolla.
-
-Peli jää kirjastoon, vaikka et asentaisi sitä heti. Tarkistuksessamme kello 8.35 tarjous oli voimassa 100 %:n alennuksella. Sivulla ei mainita maarajoituksia. Saatavuus ja ehdot kannattaa silti tarkistaa omalta tililtä oman maan kaupasta.
+Jos vahvistit ilmaisen tilauksen ennen määräaikaa, peli on Epic-kirjastossasi ja saat pitää sen, vaikka et olisi vielä ladannut sitä. Nyt pelin saa vain ostamalla: ajantasainen hinta näkyy [Graveyard Keeperin sivulla Epic Games Storessa](https://store.epicgames.com/fi/p/graveyard-keeper-fa5116).
 
 ## Peruspeli ja lisäosat
 
-Ilmainen on vain **Graveyard Keeper** itse. Epic Games Store myy erikseen kolmea lisäosaa: **Game of Crone**, **Better Save Soul** ja **Stranger Sins**. Virallisella sivustolla puhutaan yhteensä neljästä lisäosasta, jotka on koottu Last Journey Editioniin, mutta neljäs, Breaking Dead, ei ole Epicin sivun lisäosien joukossa.
+Tarjoukseen kuului vain **Graveyard Keeper** itse. Epic Games Store myy erikseen kolmea lisäosaa: **Game of Crone**, **Better Save Soul** ja **Stranger Sins**. Virallisella sivustolla puhutaan yhteensä neljästä lisäosasta, jotka on koottu Last Journey Editioniin, mutta neljäs, Breaking Dead, ei ole Epicin sivun lisäosien joukossa.
 
 ## Millainen peli se on?
 
@@ -36,4 +32,4 @@ Peliä ei ole suomeksi, mutta tekstit ovat englanniksi ja kymmenellä muulla kie
 
 ## Muita ilmaispelejä
 
-Eiliseen asti myös poncle jakoi Steamissa ilmaiseksi [Vampire Partya](/articoli/vampire-party-gratis-steam-poncle/); tarjous on nyt päättynyt.
+Myös poncle jakoi joulukuussa pelin ilmaiseksi: [Vampire Partyn](/articoli/vampire-party-gratis-steam-poncle/) tarjous Steamissa päättyi 20. joulukuuta.

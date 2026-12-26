@@ -1,28 +1,24 @@
 ---
-titolo: "Graveyard Keeper är gratis i Epic Games Store till klockan 17 i dag"
-titolo_seo: "Graveyard Keeper gratis i Epic Games Store till 21 december"
-sommario: "Lazy Bear Games kyrkogårdsspel är gratis att behålla i Epic Games Store till pc fram till klockan 17 i dag, 21 december. Expansionerna ingår inte."
+titolo: "Graveyard Keeper: gratiserbjudandet i Epic Games Store är slut"
+titolo_seo: "Graveyard Keeper gratis hos Epic: erbjudandet är slut"
+sommario: "Gratiserbjudandet på Graveyard Keeper i Epic Games Store tog slut 21 december klockan 17. Den som hämtade spelet i tid får behålla det."
 parola_chiave: "graveyard keeper gratis epic games"
 slug: "graveyard-keeper-gratis-epic-games-store"
 alt_immagine: "Key art från Graveyard Keeper: dödgrävaren rider på en åsna med spaden i luften, bredvid logotypen med dödskallen"
 crediti_immagine: "Bild: Lazy Bear Games / tinyBuild, officiell key art från sidan i Epic Games Store"
 ---
 
-**Graveyard Keeper** är dagens gratisspel i **Epic Games Store**. Fram till **klockan 17 måndag 21 december 2026** (svensk tid) kan du lägga till det i ditt pc-bibliotek utan att betala och behålla det för alltid.
+**Uppdatering 26 december 2026:** kampanjen avslutades 21 december klockan 17 svensk tid. Graveyard Keeper är inte längre gratis i Epic Games Store: när vi kontrollerade 26 december klockan 09:52 var sidan tillbaka till fullt pris.
 
-Epic-sidan anger att rean slutar klockan 16:00 UTC, alltså 17:00 i Sverige. Erbjudandet gäller **bara grundspelet** för Windows: expansionerna kostar fortfarande pengar.
+**Epic Games Store** gav bort **Graveyard Keeper** till alla som hämtade det till pc före **klockan 17 måndag 21 december 2026**. Erbjudandet gällde **bara grundspelet** för Windows: expansionerna ingick inte.
 
-## Så hämtar du Graveyard Keeper
+## Om du hämtade det i tid
 
-1. Öppna [sidan för Graveyard Keeper i Epic Games Store](https://store.epicgames.com/sv/p/graveyard-keeper-fa5116).
-2. Logga in med ditt Epic Games-konto, som sidan anger som obligatoriskt.
-3. Tryck på **Ladda ner** och bekräfta beställningen, som kostar noll.
-
-Spelet ligger kvar i biblioteket även om du inte installerar det direkt. När vi kontrollerade klockan 07:35 var erbjudandet aktivt, med 100 % rabatt. Sidan anger inga landsbegränsningar. Tillgänglighet och villkor bör ändå kontrolleras på ditt eget konto, i butiken för ditt land.
+Den som slutförde gratisbeställningen i tid har spelet i sitt Epic-bibliotek och får behålla det, även om det inte är nedladdat ännu. Den som vill ha det nu måste köpa det: aktuellt pris finns på [sidan för Graveyard Keeper i Epic Games Store](https://store.epicgames.com/sv/p/graveyard-keeper-fa5116).
 
 ## Grundspel och expansioner
 
-Bara **Graveyard Keeper** är gratis. Epic Games Store säljer tre expansioner separat: **Game of Crone**, **Better Save Soul** och **Stranger Sins**. Den officiella webbplatsen nämner fyra expansioner totalt, samlade i Last Journey Edition, men den fjärde, Breaking Dead, finns inte bland tilläggen på Epic-sidan.
+Erbjudandet omfattade bara **Graveyard Keeper**. Epic Games Store säljer tre expansioner separat: **Game of Crone**, **Better Save Soul** och **Stranger Sins**. Den officiella webbplatsen nämner fyra expansioner totalt, samlade i Last Journey Edition, men den fjärde, Breaking Dead, finns inte bland tilläggen på Epic-sidan.
 
 ## Vad är det för spel?
 
@@ -36,4 +32,4 @@ Spelet finns inte på svenska men har text på engelska och tio andra språk. De
 
 ## Fler gratisspel
 
-Fram till i går gav även poncle bort [Vampire Party](/articoli/vampire-party-gratis-steam-poncle/) på Steam, ett erbjudande som nu är slut.
+Även poncle gav bort ett spel i december: [Vampire Party](/articoli/vampire-party-gratis-steam-poncle/) på Steam, i ett erbjudande som tog slut 20 december.

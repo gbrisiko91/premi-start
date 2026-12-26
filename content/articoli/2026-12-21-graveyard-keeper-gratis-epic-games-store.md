@@ -1,9 +1,10 @@
 ---
-titolo: "Graveyard Keeper è gratis su Epic Games Store fino alle 17:00 di oggi"
-titolo_seo: "Graveyard Keeper gratis su Epic Games Store fino al 21/12"
-sommario: "Il gestionale cimiteriale di Lazy Bear Games è gratis su Epic Games Store per PC fino alle 17:00 di oggi, 21 dicembre, e resta in libreria. DLC esclusi."
+titolo: "Graveyard Keeper: finita l'offerta gratis su Epic Games Store"
+titolo_seo: "Graveyard Keeper gratis su Epic: l'offerta è finita"
+sommario: "L'offerta gratis di Graveyard Keeper su Epic Games Store è finita il 21 dicembre alle 17:00. Chi l'ha riscattato in tempo lo tiene, ora è a pagamento."
 parola_chiave: "graveyard keeper gratis epic games"
 data: 2026-12-21
+aggiornato: 2026-12-26
 categoria: pc
 tag: [graveyard-keeper, epic-games-store, giochi-gratis, tinybuild, lazy-bear-games]
 viralita: 80
@@ -17,7 +18,7 @@ verifica:
   natura: ufficiale
   fonti_primarie: 3
   fonti_indipendenti: 0
-  controllata_il: 2026-12-21T07:35+01:00
+  controllata_il: 2026-12-26T09:52+01:00
   dubbi: []
 fonti:
   - titolo: "Epic Games Store – Graveyard Keeper"
@@ -28,21 +29,17 @@ fonti:
     url: "https://store.steampowered.com/app/599140/Graveyard_Keeper/"
 ---
 
-**Graveyard Keeper** è il gioco gratuito di oggi su **Epic Games Store**. Fino alle **17:00 di lunedì 21 dicembre 2026** si può aggiungere alla propria libreria su PC senza pagare e tenerlo per sempre.
+**Aggiornamento del 26 dicembre 2026:** la promozione è terminata il 21 dicembre alle 17:00 italiane. Graveyard Keeper non è più gratis su Epic Games Store: al nostro controllo del 26 dicembre alle 9:52 la scheda è tornata a prezzo pieno.
 
-La scheda di Epic indica la fine dei saldi alle 16:00 UTC, cioè le 17:00 italiane. L'offerta riguarda **solo il gioco base** per Windows: i DLC restano a pagamento.
+**Epic Games Store** ha regalato **Graveyard Keeper** a chi lo ha riscattato su PC entro le **17:00 di lunedì 21 dicembre 2026**. L'offerta riguardava **solo il gioco base** per Windows: i DLC erano esclusi.
 
-## Come riscattare Graveyard Keeper
+## Chi l'ha riscattato in tempo
 
-1. Apri la [pagina di Graveyard Keeper su Epic Games Store](https://store.epicgames.com/it/p/graveyard-keeper-fa5116).
-2. Accedi con il tuo account Epic Games: la scheda lo indica come obbligatorio.
-3. Premi **Ottieni** e conferma l'ordine, che risulta a costo zero.
-
-Il gioco resta nella libreria anche se non lo installi subito. Al nostro controllo delle 7:35 la promozione era attiva, con il prezzo scontato del 100%. La scheda non segnala esclusioni per paese. Disponibilità e condizioni vanno comunque verificate dal proprio account, nello store del proprio paese.
+Chi ha completato l'ordine gratuito prima della scadenza trova il gioco nella libreria Epic e lo può tenere, anche se non l'ha ancora scaricato. Chi lo vuole adesso deve comprarlo: il prezzo aggiornato è sulla [pagina di Graveyard Keeper su Epic Games Store](https://store.epicgames.com/it/p/graveyard-keeper-fa5116).
 
 ## Gioco base e DLC
 
-Gratis c'è solo **Graveyard Keeper**. Su Epic Games Store sono in vendita a parte tre espansioni: **Game of Crone**, **Better Save Soul** e **Stranger Sins**. Il sito ufficiale parla di quattro DLC in tutto, raccolti nella Last Journey Edition, ma il quarto, Breaking Dead, non compare tra gli add-on della scheda Epic.
+L'offerta comprendeva soltanto **Graveyard Keeper**. Su Epic Games Store sono in vendita a parte tre espansioni: **Game of Crone**, **Better Save Soul** e **Stranger Sins**. Il sito ufficiale parla di quattro DLC in tutto, raccolti nella Last Journey Edition, ma il quarto, Breaking Dead, non compare tra gli add-on della scheda Epic.
 
 ## Che gioco è
 
@@ -56,4 +53,4 @@ I testi sono **in italiano**; il gioco non ha un doppiaggio. I requisiti sono ba
 
 ## Altri giochi gratis
 
-Fino a ieri anche poncle regalava su Steam [Vampire Party](/articoli/vampire-party-gratis-steam-poncle/), un'offerta ormai scaduta.
+Anche poncle ha regalato un gioco a dicembre: [Vampire Party](/articoli/vampire-party-gratis-steam-poncle/) su Steam, con un'offerta finita il 20 dicembre.

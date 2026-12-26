@@ -1,28 +1,24 @@
 ---
-titolo: "Graveyard Keeper, gratis en Epic Games Store hasta las 17:00 de hoy"
-titolo_seo: "Graveyard Keeper gratis en Epic Games Store hasta el 21/12"
-sommario: "El simulador de cementerios de Lazy Bear Games es gratis en Epic Games Store para PC hasta las 17:00 de hoy, 21 de diciembre, y es para siempre. Sin DLC."
+titolo: "Graveyard Keeper: termina la oferta gratis en Epic Games Store"
+titolo_seo: "Graveyard Keeper gratis en Epic: la oferta ha terminado"
+sommario: "La oferta gratis de Graveyard Keeper en Epic Games Store terminó el 21 de diciembre a las 17:00. Quien lo consiguió a tiempo se lo queda."
 parola_chiave: "graveyard keeper gratis epic games"
 slug: "graveyard-keeper-gratis-epic-games-store"
 alt_immagine: "Key art de Graveyard Keeper: el enterrador a lomos de un burro con la pala en alto, junto al logo de la calavera"
 crediti_immagine: "Imagen: Lazy Bear Games / tinyBuild, key art oficial de la ficha de Epic Games Store"
 ---
 
-**Graveyard Keeper** es el juego gratis de hoy en **Epic Games Store**. Hasta las **17:00 del lunes 21 de diciembre de 2026** (hora peninsular española) se puede añadir a la biblioteca de PC sin pagar y quedárselo para siempre.
+**Actualización del 26 de diciembre de 2026:** la promoción terminó el 21 de diciembre a las 17:00 (hora peninsular española). Graveyard Keeper ya no es gratis en Epic Games Store: en nuestra comprobación del 26 de diciembre a las 9:52 la ficha volvía a mostrar el precio completo.
 
-La ficha de Epic sitúa el fin de la oferta a las 16:00 UTC, es decir, las 17:00 en la España peninsular. La promoción incluye **solo el juego base** para Windows: los DLC siguen siendo de pago.
+**Epic Games Store** regaló **Graveyard Keeper** a quien lo consiguió en PC antes de las **17:00 del lunes 21 de diciembre de 2026**. La oferta incluía **solo el juego base** para Windows: los DLC quedaban fuera.
 
-## Cómo conseguir Graveyard Keeper
+## Si lo conseguiste a tiempo
 
-1. Abre la [página de Graveyard Keeper en Epic Games Store](https://store.epicgames.com/es-ES/p/graveyard-keeper-fa5116).
-2. Inicia sesión con tu cuenta de Epic Games, que la ficha marca como obligatoria.
-3. Pulsa **Obtener** y confirma el pedido, que sale a cero.
-
-El juego se queda en la biblioteca aunque no lo instales en ese momento. En nuestra comprobación de las 7:35 la oferta estaba activa, con un descuento del 100 %. La ficha no indica exclusiones por país. Aun así, conviene comprobar la disponibilidad y las condiciones desde tu propia cuenta, en la tienda de tu país.
+Quien completó el pedido gratuito antes del cierre tiene el juego en su biblioteca de Epic y puede quedárselo, aunque aún no lo haya descargado. Quien lo quiera ahora tiene que comprarlo: el precio actual está en la [página de Graveyard Keeper en Epic Games Store](https://store.epicgames.com/es-ES/p/graveyard-keeper-fa5116).
 
 ## Juego base y DLC
 
-Solo es gratis **Graveyard Keeper**. Epic Games Store vende aparte tres expansiones: **Game of Crone**, **Better Save Soul** y **Stranger Sins**. La web oficial habla de cuatro DLC en total, reunidos en la Last Journey Edition, pero el cuarto, Breaking Dead, no figura entre los complementos de la ficha de Epic.
+La oferta incluía únicamente **Graveyard Keeper**. Epic Games Store vende aparte tres expansiones: **Game of Crone**, **Better Save Soul** y **Stranger Sins**. La web oficial habla de cuatro DLC en total, reunidos en la Last Journey Edition, pero el cuarto, Breaking Dead, no figura entre los complementos de la ficha de Epic.
 
 ## Qué tipo de juego es
 
@@ -36,4 +32,4 @@ Los textos están **en español**; el juego no tiene doblaje. Pide poco: Windows
 
 ## Otros juegos gratis
 
-Hasta ayer poncle también regalaba [Vampire Party](/articoli/vampire-party-gratis-steam-poncle/) en Steam, una oferta que ya ha terminado.
+En diciembre también poncle regaló un juego: [Vampire Party](/articoli/vampire-party-gratis-steam-poncle/) en Steam, con una oferta que terminó el 20 de diciembre.

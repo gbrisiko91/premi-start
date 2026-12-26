@@ -1,28 +1,24 @@
 ---
-titolo: "『Graveyard Keeper』がEpic Gamesストアで無料配布中、日本時間12月22日1時まで"
-titolo_seo: "Graveyard KeeperがEpicで無料、日本時間12月22日1時まで"
-sommario: "Lazy Bear Gamesの墓地経営シミュレーション『Graveyard Keeper』が、Epic GamesストアでPC版を日本時間12月22日1時まで無料配布中。受け取れば永久に保持でき、DLCは対象外。"
+titolo: "『Graveyard Keeper』Epic Gamesストアの無料配布が終了"
+titolo_seo: "Graveyard Keeper、Epicでの無料配布が終了"
+sommario: "『Graveyard Keeper』のEpic Gamesストアでの無料配布は、日本時間12月22日1時に終了した。期間中に受け取った人はそのまま保有できる。"
 parola_chiave: "graveyard keeper 無料 epic"
 slug: "graveyard-keeper-epic-games-store-muryou"
 alt_immagine: "『Graveyard Keeper』のキーアート。シャベルを掲げてロバに乗る墓守と、ドクロのロゴ"
 crediti_immagine: "画像：Lazy Bear Games / tinyBuild、Epic Gamesストアの公式キーアート"
 ---
 
-Epic Gamesストアで、本日の無料ゲームとして『**Graveyard Keeper**』が配布されている。**日本時間2026年12月22日（火）1時まで**に受け取れば、PC版を無料でライブラリに追加し、そのまま保持できる。
+**12月26日更新**：無料配布は日本時間12月22日1時（協定世界時21日16時）に終了した。『Graveyard Keeper』はEpic Gamesストアで無料ではなくなった。日本時間12月26日17時52分の確認では、ストアページは通常価格に戻っていた。
 
-Epicのストアページではセール終了が16:00 UTCと表示されており、これは日本時間で翌22日1時にあたる。対象は**Windows版の本編のみ**で、DLCは引き続き有料だ。
+Epic Gamesストアは、**日本時間2026年12月22日（火）1時**までに受け取った人に、PC版『**Graveyard Keeper**』を無料で配布した。対象は**Windows版の本編のみ**で、DLCは含まれていなかった。
 
-## 受け取り方
+## 期間中に受け取った人は
 
-1. [Epic Gamesストアの『Graveyard Keeper』ページ](https://store.epicgames.com/ja/p/graveyard-keeper-fa5116)を開く。
-2. Epic Gamesアカウントでサインインする（ストアページで必須とされている）。
-3. **入手する**を押し、0円の注文を確定する。
-
-すぐにインストールしなくてもライブラリに残る。日本時間15時35分の確認時点で、100%オフで配布が行われていた。ストアページには国別の制限は記載されていない。ただし、対象かどうかや条件は、自分のアカウントでお住まいの地域のストアから確認してほしい。
+期限までに0円の注文を確定した人は、まだダウンロードしていなくても、Epicのライブラリにゲームが残る。これから遊びたい場合は購入が必要で、現在の価格は[Epic Gamesストアの『Graveyard Keeper』ページ](https://store.epicgames.com/ja/p/graveyard-keeper-fa5116)で確認できる。
 
 ## 本編とDLC
 
-無料なのは『**Graveyard Keeper**』**本編のみ**。Epic Gamesストアでは**Game of Crone**、**Better Save Soul**、**Stranger Sins**の3つの拡張が別売りされている。公式サイトではLast Journey Editionに4つのDLCがまとめられているとしているが、4つ目のBreaking DeadはEpicのストアページのアドオンには掲載されていない。
+配布の対象は『**Graveyard Keeper**』**本編のみ**だった。Epic Gamesストアでは**Game of Crone**、**Better Save Soul**、**Stranger Sins**の3つの拡張が別売りされている。公式サイトではLast Journey Editionに4つのDLCがまとめられているとしているが、4つ目のBreaking DeadはEpicのストアページのアドオンには掲載されていない。
 
 ## どんなゲームか
 
@@ -36,4 +32,4 @@ Lazy Bear GamesとパブリッシャーのtinyBuildは、本作を「史上最�
 
 ## ほかの無料配布
 
-昨日まではponcleもSteamで[『Vampire Party』](/articoli/vampire-party-gratis-steam-poncle/)を無料配布していた（配布は終了済み）。
+12月にはponcleもSteamで[『Vampire Party』](/articoli/vampire-party-gratis-steam-poncle/)を無料配布していたが、こちらも日本時間12月21日1時に終了している。
