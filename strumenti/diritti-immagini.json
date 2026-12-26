@@ -92,6 +92,24 @@
     ]
   },
   {
+    "id": "marchi-honeystead-documentale",
+    "stato": "attiva",
+    "titolare": "Davide Marchi / Marchi Studio",
+    "evidenza": "registro-privato:L-015",
+    "data": "2026-12-23",
+    "scadenza": null,
+    "ambiti": ["sito", "social"],
+    "lingue": ["it", "en", "de", "es", "no", "sv", "fi", "ja", "ru"],
+    "asset": [
+      "/img/articoli/honeystead/honeystead-prato-millefiori.webp",
+      "/img/articoli/honeystead/honeystead-honey-sorting.webp",
+      "/img/articoli/honeystead/honeystead-honey-tower.webp",
+      "/img/articoli/honeystead/honeystead-bacheca-ordini.webp",
+      "/media/honeystead/honeystead-prima-arnia-muto.mp4",
+      "/media/honeystead/honeystead-prima-arnia-poster.webp"
+    ]
+  },
+  {
     "id": "adalute-visualhacker",
     "stato": "attiva",
     "titolare": "David Bailey / AdaluteGames",
@@ -112,6 +130,20 @@
       "/media/visualhacker/visualhacker-gameplay-02-poster.webp",
       "/media/visualhacker/visualhacker-trailer-muto.mp4",
       "/media/visualhacker/visualhacker-trailer-muto-poster.webp"
+    ]
+  }
+,
+  {
+    "id": "kristal-cross-gaming-ritratto-premi-start",
+    "stato": "attiva",
+    "titolare": "Kristal Cross Gaming",
+    "evidenza": "registro-privato:L-012",
+    "data": "2026-12-15",
+    "scadenza": null,
+    "ambiti": ["sito", "social"],
+    "lingue": ["it"],
+    "asset": [
+      "/media/kristal-cross-gaming/kristal-cross-gaming-ritratto.webp"
     ]
   }
 ]
