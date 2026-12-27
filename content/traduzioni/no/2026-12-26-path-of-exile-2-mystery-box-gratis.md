@@ -8,7 +8,7 @@ alt_immagine: "Tre krigere fra fraksjonene i Path of Exile 2 på blå, grønn og
 crediti_immagine: "Bilde: Grinding Gear Games, offisiell kunngjøring av Weapons of Mass Corruption på Steam"
 ---
 
-**Path of Exile 2** gir bort en **Conquerors of Wraeclast Mystery Box** i julen. For å få den må du åpne butikken inne i spillet før formiddagen 8. januar 2027, med en konto som ble opprettet før 24. desember. I dag klokken 20 norsk tid avgjøres det også hvem som kontrollerer borgen i Weapons of Mass Corruption.
+**Path of Exile 2** gir bort en **Conquerors of Wraeclast Mystery Box** i julen. For å få den må du åpne butikken inne i spillet før formiddagen 8. januar 2027, med en konto som ble opprettet før 24. desember. Kampen om borgen i Weapons of Mass Corruption endte 26. desember med seier til karuiene.
 
 Gaven fra **Grinding Gear Games** er bare boksen, som inneholder én tilfeldig kosmetisk gjenstand. Selve spillet har vært free-to-play for alle [siden 11. desember](/articoli/path-of-exile-2-uscita-1-0/), med eller uten kampanjen.
 
@@ -32,11 +32,11 @@ Boksen må alltid hentes gjennom Path of Exile 2, også hvis du vil bruke den i 
 
 Det er rundt seksti mulige mikrotransaksjoner, varianter inkludert: rustningsdeler inspirert av Medusa og Minotauros, kjæledyr, portaleffekter og pynt til skjulestedet. Du får én tilfeldig, verdt minst 50 poeng, med sannsynligheter publisert på nettstedet. Dette er kosmetiske gjenstander som ikke gjør figuren sterkere.
 
-## Weapons of Mass Corruption: dette skjer klokken 20
+## Weapons of Mass Corruption: karuiene vant
 
-I ligaens historie er karui-folket i ferd med å tape krigen, og de utvikler et våpen under en av festningene sine. Den som kontrollerer borgen **klokken 20 norsk tid i dag, 26. desember** (klokken 11 stillehavstid), kan avfyre det.
+Slaget om borgen ble avgjort **klokken 20 norsk tid 26. desember**. **Karuiene** hadde kontrollen og fikk våpenet de hadde utviklet under festningen.
 
-Studioet ber spillerne samle allierte og gjøre seg klare til kamp. Det forklarer ikke hva våpenet gjør, og kunngjør ingen premier.
+Grinding Gear Games kunngjorde resultatet samme kveld. Weylin Acropolis, som Ezomyte-fraksjonen holdt, ble ødelagt og etterlot en korrumpert sone. Der er monstereffektiviteten 100 %: Fiendene er tøffere, men gir bedre belønninger og mer erfaring.
 
 ## Språk
 

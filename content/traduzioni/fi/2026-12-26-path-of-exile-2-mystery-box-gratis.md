@@ -8,7 +8,7 @@ alt_immagine: "Kolme Path of Exile 2:n ryhmittymien soturia sinisellä, vihreäl
 crediti_immagine: "Kuva: Grinding Gear Games, Weapons of Mass Corruptionin virallinen ilmoitus Steamissa"
 ---
 
-**Path of Exile 2** antaa juhlapyhien kunniaksi ilmaisen **Conquerors of Wraeclast Mystery Boxin**. Sen saa avaamalla kaupan pelin sisällä ennen 8. tammikuuta 2027 puoltapäivää tilillä, joka on luotu ennen 24. joulukuuta. Tänään kello 21 Suomen aikaa ratkeaa lisäksi, kuka hallitsee Weapons of Mass Corruptionin linnaa.
+**Path of Exile 2** antaa juhlapyhien kunniaksi ilmaisen **Conquerors of Wraeclast Mystery Boxin**. Sen saa avaamalla kaupan pelin sisällä ennen 8. tammikuuta 2027 puoltapäivää tilillä, joka on luotu ennen 24. joulukuuta. Weapons of Mass Corruptionin linnasta käyty taistelu päättyi 26. joulukuuta karuiden voittoon.
 
 **Grinding Gear Gamesin** lahja on pelkkä laatikko, jossa on yksi satunnainen kosmeettinen esine. Itse peli on ollut kaikille free-to-play [11. joulukuuta alkaen](/articoli/path-of-exile-2-uscita-1-0/) kampanjasta riippumatta.
 
@@ -32,11 +32,11 @@ Laatikko on aina lunastettava Path of Exile 2:n kautta, vaikka aikoisit käyttä
 
 Mahdollisia mikromaksuesineitä on muunnelmineen noin kuusikymmentä: Medusan ja Minotauroksen innoittamia haarniskan osia, lemmikkejä, portaalitehosteita ja piilopaikan koristeita. Saat niistä yhden satunnaisen, jonka arvo on vähintään 50 pistettä. Todennäköisyydet on julkaistu verkkosivustolla. Esineet ovat kosmeettisia eivätkä vaikuta hahmon voimaan.
 
-## Weapons of Mass Corruption: mitä tapahtuu kello 21
+## Weapons of Mass Corruption: karuit voittivat
 
-Liigan tarinassa sotaa häviämässä olevat karuit kehittävät asetta yhden linnoituksensa alla. Se, joka hallitsee linnaa **tänään 26. joulukuuta kello 21 Suomen aikaa** (kello 11 Tyynenmeren aikaa), voi laukaista sen.
+Taistelu linnasta ratkesi **26. joulukuuta kello 21 Suomen aikaa**. **Karuit** hallitsivat linnaa ja saivat aseen, jota he olivat kehittäneet linnoituksen alla.
 
-Studio kehottaa pelaajia kokoamaan liittolaisensa ja valmistautumaan taisteluun. Se ei kerro, mitä ase tekee, eikä lupaa palkintoja.
+Grinding Gear Games kertoi tuloksesta noin kolme tuntia myöhemmin. Ezomyte-ryhmittymän hallussa ollut Weylin Acropolis tuhoutui, ja sen tilalle jäi turmeltunut alue. Siellä hirviöiden tehokkuus on 100 %: ne ovat vaikeampia voittaa, mutta antavat parempia palkintoja ja enemmän kokemusta.
 
 ## Kieli
 

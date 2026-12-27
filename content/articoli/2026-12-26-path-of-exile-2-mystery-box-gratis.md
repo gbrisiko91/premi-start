@@ -4,6 +4,7 @@ titolo_seo: "Path of Exile 2, Mystery Box gratis: come riscattarla"
 sommario: "Path of Exile 2 regala una Mystery Box cosmetica agli account idonei, creati prima del 24 dicembre. Si riscatta dal negozio nel gioco entro l'8 gennaio."
 parola_chiave: "path of exile 2 mystery box gratis"
 data: 2026-12-26
+aggiornato: 2026-12-27
 categoria: pc
 tag: [path-of-exile-2, grinding-gear-games, action-rpg, free-to-play]
 viralita: 72
@@ -15,9 +16,9 @@ crediti_immagine: "Immagine: Grinding Gear Games, annuncio ufficiale di Weapons 
 verifica:
   stato: verificata
   natura: ufficiale
-  fonti_primarie: 5
+  fonti_primarie: 6
   fonti_indipendenti: 0
-  controllata_il: 2026-12-26T09:28+01:00
+  controllata_il: 2026-12-27T11:00+01:00
   dubbi: []
 fonti:
   - titolo: "Path of Exile 2 – Happy Holidays! Get a Free Conquerors of Wraeclast Mystery Box"
@@ -26,13 +27,15 @@ fonti:
     url: "https://steamcommunity.com/games/2694490/announcements/detail/295712334915045370"
   - titolo: "Steam – Weapons of Mass Corruption"
     url: "https://store.steampowered.com/news/app/2694490/view/295712334915045536"
+  - titolo: "Path of Exile 2 – Karui have won the battle for the Weapon of Mass Corruption!"
+    url: "https://pathofexile2.com/news/30150"
   - titolo: "Path of Exile 2 – Full Release, Mystery Box"
     url: "https://pathofexile2.com/news/2069"
   - titolo: "Path of Exile 2 – Contenuto e probabilità della Mystery Box"
     url: "https://pathofexile2.com/mystery-box"
 ---
 
-**Path of Exile 2** regala per le feste una **Conquerors of Wraeclast Mystery Box**. Per averla basta aprire il negozio dall'interno del gioco entro la mattina dell'8 gennaio 2027, con un account creato prima del 24 dicembre. Oggi alle 20:00 italiane, intanto, si decide chi controllerà il castello di Weapons of Mass Corruption.
+**Path of Exile 2** regala per le feste una **Conquerors of Wraeclast Mystery Box**. Per averla basta aprire il negozio dall'interno del gioco entro la mattina dell'8 gennaio 2027, con un account creato prima del 24 dicembre. La sfida per il castello di Weapons of Mass Corruption, intanto, si è chiusa il 26 dicembre con la vittoria dei Karui.
 
 Il regalo di **Grinding Gear Games** è soltanto la cassa, che contiene un oggetto cosmetico casuale. Il gioco è già free-to-play per tutti [dall'11 dicembre](/articoli/path-of-exile-2-uscita-1-0/), con o senza promozione.
 
@@ -56,11 +59,11 @@ Il riscatto passa sempre da Path of Exile 2, anche per chi vuole usare la cassa 
 
 Dentro ci sono circa sessanta microtransazioni possibili, varianti comprese: pezzi d'armatura ispirati a Medusa e al Minotauro, animali da compagnia, effetti per i portali e decorazioni per il rifugio. Ne esce una a caso, con un valore di almeno 50 punti e probabilità pubblicate sul sito. Sono oggetti estetici, che non cambiano la forza del personaggio.
 
-## Weapons of Mass Corruption: che cosa succede alle 20:00
+## Weapons of Mass Corruption: hanno vinto i Karui
 
-Nella storia della lega i Karui, in difficoltà nella guerra, stanno sviluppando un'arma sotto una delle loro fortezze. Chi avrà il controllo di quel castello **alle 20:00 italiane di oggi, 26 dicembre** (le 11:00 del Pacifico) potrà lanciarla.
+La battaglia per il castello si è decisa **alle 20:00 italiane del 26 dicembre**. I **Karui** ne avevano il controllo e hanno ottenuto l'arma che stavano sviluppando sotto la fortezza.
 
-Lo studio invita i giocatori a radunare gli alleati e a prepararsi alla battaglia. Non spiega quali effetti avrà l'arma e non annuncia premi.
+Grinding Gear Games ha annunciato l'esito nella stessa serata. È stata distrutta Weylin Acropolis, in mano alla fazione degli Ezomyte, e al suo posto è rimasta una zona corrotta. Lì l'efficacia dei mostri è al 100%: sono più difficili da battere, ma danno ricompense migliori e più esperienza.
 
 ## Lingua
 
