@@ -26,7 +26,7 @@ Epic Gamesストアで、本日の無料ゲームとして『**UNBEATABLE**』�
 
 D-CELL GAMESが開発し、Playstackが2025年12月9日に発売したアニメ調のリズムアドベンチャー。音楽が違法とされた世界で、プレイヤーはバンド仲間と逃亡中のピンク髪の少女ビートになる。
 
-<figure class="immagine-testo"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/ss_d58ef74e7145e0e27467d3623bf0383e070a00be.1920x1080.jpg" width="1920" height="1080" alt="『UNBEATABLE』のリズムパート。バンドが演奏するなか、ビートが上下2本のレーンの敵を相手に跳ぶ" loading="lazy" decoding="async"><figcaption>リズムパートは上下2本のレーンで進む。画像：D-CELL GAMES / Playstack、Steamの公式スクリーンショット</figcaption></figure>
+![『UNBEATABLE』のリズムパート。バンドが演奏するなか、ビートが上下2本のレーンの敵を相手に跳ぶ](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/ss_d58ef74e7145e0e27467d3623bf0383e070a00be.1920x1080.jpg "リズムパートは上下2本のレーンで進む。画像：D-CELL GAMES / Playstack、Steamの公式スクリーンショット")
 
 音楽に合わせた戦闘で使うのは**2つのボタンだけ**で、上のレーンと下のレーンに1つずつ対応する。ライブの合間には街を探索し、人々と話し、警察から逃げる。開発元によると、ストーリーモードは6〜8時間。独自の成長要素とオンライン機能を備えたアーケードモードもある。
 

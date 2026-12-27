@@ -26,7 +26,7 @@ Das Upgrade auf die **Breakout Edition** und der DLC **The Jamie Paige Content C
 
 Es ist ein Rhythmus-Abenteuer von D-CELL GAMES im Anime-Stil, das Playstack am 9. Dezember 2025 veröffentlicht hat. Musik ist verboten, und ihr seid Beat, ein Mädchen mit pinken Haaren, das mit seiner Band auf der Flucht ist.
 
-<figure class="immagine-testo"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/ss_d58ef74e7145e0e27467d3623bf0383e070a00be.1920x1080.jpg" width="1920" height="1080" alt="Eine Rhythmus-Sequenz in UNBEATABLE: Beat springt zwischen zwei Bahnen mit Gegnern, im Hintergrund spielt die Band" loading="lazy" decoding="async"><figcaption>Die Rhythmus-Sequenzen laufen auf zwei Bahnen, einer oberen und einer unteren. Bild: D-CELL GAMES / Playstack, offizieller Steam-Screenshot</figcaption></figure>
+![Eine Rhythmus-Sequenz in UNBEATABLE: Beat springt zwischen zwei Bahnen mit Gegnern, im Hintergrund spielt die Band](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/ss_d58ef74e7145e0e27467d3623bf0383e070a00be.1920x1080.jpg "Die Rhythmus-Sequenzen laufen auf zwei Bahnen, einer oberen und einer unteren. Bild: D-CELL GAMES / Playstack, offizieller Steam-Screenshot")
 
 Für die musikalischen Kämpfe reichen **zwei Tasten**, eine für die obere und eine für die untere Bahn. Zwischen den Konzerten erkundet ihr die Welt, redet mit Figuren und flieht vor der Polizei. Die Entwickler geben 6 bis 8 Stunden für die Geschichte an. Dazu kommt ein Arcade-Modus mit eigenem Fortschritt und Online-Funktionen.
 

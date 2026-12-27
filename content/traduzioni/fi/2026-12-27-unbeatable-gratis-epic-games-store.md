@@ -26,7 +26,7 @@ Ratkaisevaa on lunastushetki: pelin voi ladata myöhemminkin. Saatavuus ja ehdot
 
 Se on D-CELL GAMESin animetyylinen rytmiseikkailu, jonka Playstack julkaisi 9. joulukuuta 2025. Musiikki on laitonta, ja pelaaja on Beat, pinkkitukkainen tyttö, joka pakenee bändinsä kanssa.
 
-<figure class="immagine-testo"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/ss_d58ef74e7145e0e27467d3623bf0383e070a00be.1920x1080.jpg" width="1920" height="1080" alt="UNBEATABLEn rytmijakso: Beat hyppii kahden vihollisradan välillä bändin soittaessa taustalla" loading="lazy" decoding="async"><figcaption>Rytmijaksot pelataan kahdella radalla, ylhäällä ja alhaalla. Kuva: D-CELL GAMES / Playstack, virallinen kuvakaappaus Steamista</figcaption></figure>
+![UNBEATABLEn rytmijakso: Beat hyppii kahden vihollisradan välillä bändin soittaessa taustalla](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/ss_d58ef74e7145e0e27467d3623bf0383e070a00be.1920x1080.jpg "Rytmijaksot pelataan kahdella radalla, ylhäällä ja alhaalla. Kuva: D-CELL GAMES / Playstack, virallinen kuvakaappaus Steamista")
 
 Musiikkitaisteluissa tarvitaan vain **kaksi painiketta**, toinen ylärataa ja toinen alarataa varten. Konserttien välissä tutkitaan ympäristöä, jutellaan hahmoille ja paetaan poliisia. Kehittäjät arvioivat tarinan kestoksi 6–8 tuntia. Mukana on myös arcade-tila, jossa on oma edistymisensä ja verkko-ominaisuuksia.
 

@@ -26,7 +26,7 @@ Uppgraderingen till **Breakout Edition** och DLC-paketet **The Jamie Paige Conte
 
 Det är ett rytmäventyr i anime-stil från D-CELL GAMES, utgivet av Playstack den 9 december 2025. Musik är olagligt och du är Beat, en tjej med rosa hår som är på flykt med sitt band.
 
-<figure class="immagine-testo"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/ss_d58ef74e7145e0e27467d3623bf0383e070a00be.1920x1080.jpg" width="1920" height="1080" alt="En rytmsekvens i UNBEATABLE: Beat hoppar mellan två banor med fiender medan bandet spelar i bakgrunden" loading="lazy" decoding="async"><figcaption>Rytmsekvenserna spelas på två banor, en uppe och en nere. Bild: D-CELL GAMES / Playstack, officiell skärmbild från Steam</figcaption></figure>
+![En rytmsekvens i UNBEATABLE: Beat hoppar mellan två banor med fiender medan bandet spelar i bakgrunden](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/ss_d58ef74e7145e0e27467d3623bf0383e070a00be.1920x1080.jpg "Rytmsekvenserna spelas på två banor, en uppe och en nere. Bild: D-CELL GAMES / Playstack, officiell skärmbild från Steam")
 
 I de musikaliska striderna räcker det med **två knappar**, en för den övre banan och en för den nedre. Mellan konserterna utforskar du, pratar med figurer och flyr från polisen. Utvecklarna räknar med 6 till 8 timmar för berättelsen. Det finns också ett arkadläge med egen progression och onlinefunktioner.
 

@@ -26,7 +26,7 @@ The **Breakout Edition** upgrade and the DLC **The Jamie Paige Content Companion
 
 It is a rhythm adventure by D-CELL GAMES, published by Playstack and released on 9 December 2025, with an anime look. Music is illegal and you are Beat, a pink-haired girl on the run with her band.
 
-<figure class="immagine-testo"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/ss_d58ef74e7145e0e27467d3623bf0383e070a00be.1920x1080.jpg" width="1920" height="1080" alt="A rhythm sequence in UNBEATABLE: Beat jumps between two lanes of enemies while the band plays in the background" loading="lazy" decoding="async"><figcaption>Rhythm sequences run on two lanes, one up and one down. Image: D-CELL GAMES / Playstack, official Steam screenshot</figcaption></figure>
+![A rhythm sequence in UNBEATABLE: Beat jumps between two lanes of enemies while the band plays in the background](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2240620/ss_d58ef74e7145e0e27467d3623bf0383e070a00be.1920x1080.jpg "Rhythm sequences run on two lanes, one up and one down. Image: D-CELL GAMES / Playstack, official Steam screenshot")
 
 Musical fights need just **two buttons**, one for the upper lane and one for the lower. Between concerts you explore, talk to characters and run from the police. The developers put the story at 6-8 hours. There is also an arcade mode with separate progression and online features.
 
