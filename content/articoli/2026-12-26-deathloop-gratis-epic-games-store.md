@@ -1,9 +1,10 @@
 ---
-titolo: "DEATHLOOP è gratis su Epic Games Store fino alle 17:00 di oggi"
-titolo_seo: "DEATHLOOP gratis su Epic Games Store fino al 26 dicembre"
-sommario: "Lo sparatutto di Arkane Lyon è gratis su Epic Games Store per PC fino alle 17:00 di oggi, 26 dicembre, e resta in libreria. La Deluxe Edition è esclusa."
+titolo: "DEATHLOOP: finita l'offerta gratis su Epic Games Store"
+titolo_seo: "DEATHLOOP gratis su Epic: l'offerta è finita"
+sommario: "L'offerta gratis di DEATHLOOP su Epic Games Store è finita il 26 dicembre alle 17:00. Chi l'ha riscattato in tempo lo tiene, ora costa l'80% in meno."
 parola_chiave: "deathloop gratis epic games"
 data: 2026-12-26
+aggiornato: 2026-12-27
 categoria: pc
 tag: [deathloop, epic-games-store, giochi-gratis, arkane-lyon, bethesda]
 viralita: 85
@@ -17,7 +18,7 @@ verifica:
   natura: ufficiale
   fonti_primarie: 3
   fonti_indipendenti: 0
-  controllata_il: 2026-12-26T09:19+01:00
+  controllata_il: 2026-12-27T10:56+01:00
   dubbi: []
 fonti:
   - titolo: "Epic Games Store – DEATHLOOP"
@@ -28,17 +29,13 @@ fonti:
     url: "https://www.youtube.com/watch?v=g_u41swmHB8"
 ---
 
-**DEATHLOOP** è il gioco gratuito di oggi su **Epic Games Store**. Fino alle **17:00 di sabato 26 dicembre 2026** si può aggiungere alla propria libreria su PC senza pagare e tenerlo.
+**Aggiornamento del 27 dicembre 2026:** la promozione è terminata il 26 dicembre alle 17:00 italiane. DEATHLOOP non è più gratis su Epic Games Store. Al nostro controllo del 27 dicembre alle 10:56 era in vendita con lo sconto dell'80%, valido fino al 7 gennaio 2027 alle 17:00.
 
-La scheda di Epic indica la fine dell'offerta alle 16:00 UTC, le 17:00 italiane. L'orario coincide con quello annunciato sul canale YouTube ufficiale di Epic Games. L'offerta riguarda **solo il gioco base** per Windows.
+**Epic Games Store** ha regalato **DEATHLOOP** a chi lo ha riscattato su PC entro le **17:00 di sabato 26 dicembre 2026**. L'offerta riguardava **solo il gioco base** per Windows.
 
-## Come riscattare DEATHLOOP gratis
+## Chi l'ha riscattato in tempo
 
-1. Apri la [pagina di DEATHLOOP su Epic Games Store](https://store.epicgames.com/it/p/deathloop).
-2. Accedi con il tuo account Epic Games.
-3. Premi **Ottieni** e conferma l'ordine, che risulta a costo zero.
-
-Conta il momento del riscatto: puoi scaricare il gioco anche nei prossimi giorni. Al nostro controllo delle 9:19 la promozione era attiva, con lo sconto del 100%. Disponibilità e condizioni vanno comunque verificate dal proprio account, nello store del proprio paese. La scheda riporta la classificazione ESRB Mature 17+, quindi è un gioco per adulti.
+Chi ha completato l'ordine gratuito prima della scadenza trova il gioco nella libreria Epic e lo può tenere, anche se non l'ha ancora scaricato. Chi lo vuole adesso deve comprarlo: il prezzo aggiornato è sulla [pagina di DEATHLOOP su Epic Games Store](https://store.epicgames.com/it/p/deathloop). La scheda riporta la classificazione ESRB Mature 17+, quindi è un gioco per adulti.
 
 ## Che cosa resta a pagamento
 
@@ -62,6 +59,6 @@ DEATHLOOP è **doppiato e tradotto in italiano**. Per giocarci servono almeno:
 - scheda video NVIDIA GTX 1060 da 6 GB o AMD Radeon RX 580 da 8 GB;
 - 30 GB di spazio libero.
 
-## Il prossimo gioco gratis di Epic
+## Gli altri giochi gratis di Epic
 
-Alla stessa ora, le 17:00, Epic svelerà un altro gioco misterioso: la pagina dei giochi gratis mostra il conto alla rovescia, senza anticipare il titolo.
+Durante le feste Epic sta regalando altri giochi. Il titolo del momento è sulla [pagina dei giochi gratis](https://store.epicgames.com/free-games).

@@ -1,24 +1,20 @@
 ---
-titolo: "DEATHLOOP, gratis en Epic Games Store hasta las 17:00 de hoy"
-titolo_seo: "DEATHLOOP gratis en Epic Games Store hasta el 26/12"
-sommario: "El shooter de Arkane Lyon es gratis en Epic Games Store para PC hasta las 17:00 de hoy, 26 de diciembre, y es para siempre. No incluye la Deluxe Edition."
+titolo: "DEATHLOOP: termina la oferta gratis en Epic Games Store"
+titolo_seo: "DEATHLOOP gratis en Epic: la oferta ha terminado"
+sommario: "La oferta gratis de DEATHLOOP en Epic Games Store terminó el 26 de diciembre a las 17:00. Quien lo consiguió se lo queda; ahora tiene un 80 % de descuento."
 parola_chiave: "deathloop gratis epic games"
 slug: "deathloop-gratis-epic-games-store"
 alt_immagine: "Key art de DEATHLOOP: Colt apunta con la pistola sobre un fondo naranja, con Julianna detrás"
 crediti_immagine: "Imagen: Arkane Lyon / Bethesda Softworks, key art oficial de la página de DEATHLOOP en Steam"
 ---
 
-**DEATHLOOP** es el juego gratis de hoy en **Epic Games Store**. Hasta las **17:00 del sábado 26 de diciembre de 2026** (hora peninsular española) se puede añadir a la biblioteca de PC sin pagar y quedárselo.
+**Actualización del 27 de diciembre de 2026:** la promoción terminó el 26 de diciembre a las 17:00 (hora peninsular española). DEATHLOOP ya no es gratis en Epic Games Store. En nuestra comprobación del 27 de diciembre a las 10:56 estaba a la venta con un 80 % de descuento, válido hasta el 7 de enero de 2027 a las 17:00.
 
-La ficha de Epic sitúa el fin de la oferta a las 16:00 UTC, las 17:00 en la España peninsular. El canal oficial de Epic Games en YouTube da la misma hora. La promoción incluye **solo el juego base** para Windows.
+**Epic Games Store** regaló **DEATHLOOP** a quien lo consiguió en PC antes de las **17:00 del sábado 26 de diciembre de 2026**. La oferta incluía **solo el juego base** para Windows.
 
-## Cómo conseguir DEATHLOOP gratis
+## Si lo conseguiste a tiempo
 
-1. Abre la [página de DEATHLOOP en Epic Games Store](https://store.epicgames.com/es-ES/p/deathloop).
-2. Inicia sesión con tu cuenta de Epic Games.
-3. Pulsa **Obtener** y confirma el pedido, que sale a cero.
-
-Lo que cuenta es cuándo lo reclamas: puedes descargarlo más adelante. En nuestra comprobación de las 9:19 la oferta estaba activa, con un descuento del 100 %. Aun así, conviene comprobar la disponibilidad y las condiciones desde tu propia cuenta, en la tienda de tu país. La ficha indica la clasificación ESRB Mature 17+, así que es un juego para adultos.
+Quien completó el pedido gratuito antes del cierre tiene el juego en su biblioteca de Epic y puede quedárselo, aunque aún no lo haya descargado. Quien lo quiera ahora tiene que comprarlo: el precio actual está en la [página de DEATHLOOP en Epic Games Store](https://store.epicgames.com/es-ES/p/deathloop). La ficha indica la clasificación ESRB Mature 17+, así que es un juego para adultos.
 
 ## Lo que sigue siendo de pago
 
@@ -42,6 +38,6 @@ DEATHLOOP tiene **voces y textos en español**. Necesitas como mínimo:
 - NVIDIA GTX 1060 de 6 GB o AMD Radeon RX 580 de 8 GB;
 - 30 GB de espacio libre.
 
-## El próximo juego gratis de Epic
+## Otros juegos gratis de Epic
 
-A la misma hora, las 17:00, Epic desvelará otro juego misterioso: la página de juegos gratis muestra la cuenta atrás sin adelantar el título.
+Epic está regalando más juegos durante las fiestas. El del momento aparece en la [página de juegos gratis](https://store.epicgames.com/free-games).
