@@ -8,7 +8,7 @@ alt_immagine: "Three warriors from the factions of Path of Exile 2 on blue, gree
 crediti_immagine: "Image: Grinding Gear Games, official Weapons of Mass Corruption announcement on Steam"
 ---
 
-**Path of Exile 2** is giving away a **Conquerors of Wraeclast Mystery Box** for the holidays. To get it, open the shop from inside the game by the morning of 8 January 2027, with an account created before 24 December. Meanwhile, at 19:00 UTC today it will be decided who controls the castle in Weapons of Mass Corruption.
+**Path of Exile 2** is giving away a **Conquerors of Wraeclast Mystery Box** for the holidays. To get it, open the shop from inside the game by the morning of 8 January 2027, with an account created before 24 December. Meanwhile, the fight for the castle in Weapons of Mass Corruption ended on 26 December with a win for the Karui.
 
 The gift from **Grinding Gear Games** is only the box, which holds one random cosmetic item. The game itself has been free-to-play for everyone [since 11 December](/articoli/path-of-exile-2-uscita-1-0/), with or without this promotion.
 
@@ -32,11 +32,11 @@ The box must always be claimed through Path of Exile 2, even if you plan to use 
 
 There are around sixty possible microtransactions, variations included: armour pieces inspired by Medusa and the Minotaur, pets, portal effects and hideout decorations. You get one at random, worth at least 50 points, with odds published on the website. They are cosmetic items and do not affect character power.
 
-## Weapons of Mass Corruption: what happens at 19:00 UTC
+## Weapons of Mass Corruption: the Karui won
 
-In the league's story the Karui, who are losing the war, are developing a weapon beneath one of their fortifications. Whoever controls that castle **at 19:00 UTC today, 26 December** (11 AM Pacific) will be able to launch it.
+The battle for the castle was decided **at 19:00 UTC on 26 December**. The **Karui** were in control and gained the weapon they had been developing beneath the fortress.
 
-The studio tells players to rally their allies and prepare for battle. It does not explain what the weapon will do and announces no prizes.
+Grinding Gear Games announced the outcome that same evening. Weylin Acropolis, held by the Ezomyte faction, was destroyed, leaving a corrupted zone behind. Monster effectiveness there is 100%: enemies are tougher, but they give better rewards and more experience.
 
 ## Languages
 

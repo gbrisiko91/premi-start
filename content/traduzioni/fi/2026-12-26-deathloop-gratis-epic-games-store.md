@@ -1,24 +1,20 @@
 ---
-titolo: "DEATHLOOP on ilmainen Epic Games Storessa tänään kello 18 asti"
-titolo_seo: "DEATHLOOP ilmaiseksi Epic Games Storessa 26.12. asti"
-sommario: "Arkane Lyonin räiskintäpeli on ilmainen ja jää kirjastoon Epic Games Storessa PC:lle tänään 26. joulukuuta kello 18 asti. Deluxe Edition ei kuulu tarjoukseen."
+titolo: "DEATHLOOP: ilmaistarjous Epic Games Storessa on päättynyt"
+titolo_seo: "DEATHLOOP ilmaiseksi Epicissä: tarjous on päättynyt"
+sommario: "DEATHLOOPin ilmaistarjous Epic Games Storessa päättyi 26. joulukuuta kello 18. Ajoissa lunastettu peli on sinun, ja nyt siitä saa 80 %:n alennuksen."
 parola_chiave: "deathloop ilmainen epic games"
 slug: "deathloop-ilmainen-epic-games-store"
 alt_immagine: "DEATHLOOPin key art: Colt tähtää pistoolilla oranssia taustaa vasten, takanaan Julianna"
 crediti_immagine: "Kuva: Arkane Lyon / Bethesda Softworks, virallinen key art DEATHLOOPin Steam-sivulta"
 ---
 
-**DEATHLOOP** on tämän päivän ilmaispeli **Epic Games Storessa**. Sen voi lisätä PC-kirjastoonsa maksutta ja pitää **lauantaihin 26. joulukuuta 2026 kello 18 asti** (Suomen aikaa).
+**Päivitys 27. joulukuuta 2026:** kampanja päättyi 26. joulukuuta kello 18 Suomen aikaa. DEATHLOOP ei ole enää ilmainen Epic Games Storessa. Kun tarkistimme sivun 27. joulukuuta kello 11.56, peli oli myynnissä 80 %:n alennuksella, joka on voimassa 7. tammikuuta 2027 kello 18 asti.
 
-Epicin sivun mukaan tarjous päättyy kello 16.00 UTC eli kello 18.00 Suomessa. Epic Gamesin virallinen YouTube-kanava ilmoittaa saman ajan. Tarjous koskee **vain peruspeliä** Windowsille.
+**Epic Games Store** antoi **DEATHLOOPin** ilmaiseksi kaikille, jotka lunastivat sen PC:llä **lauantaihin 26. joulukuuta 2026 kello 18** mennessä. Tarjous koski **vain peruspeliä** Windowsille.
 
-## Näin lunastat DEATHLOOPin ilmaiseksi
+## Jos lunastit sen ajoissa
 
-1. Avaa [DEATHLOOPin sivu Epic Games Storessa](https://store.epicgames.com/fi/p/deathloop).
-2. Kirjaudu Epic Games -tilillesi.
-3. Paina **Hanki** ja vahvista tilaus, jonka hinta on nolla.
-
-Ratkaisevaa on lunastuksen ajankohta: pelin voi ladata myöhemminkin. Tarkistuksessamme kello 10.19 tarjous oli voimassa 100 %:n alennuksella. Saatavuus ja ehdot kannattaa silti tarkistaa omalta tililtä oman maan kaupasta. Sivulla ilmoitettu ikäluokitus on ESRB Mature 17+, joten peli on tarkoitettu aikuisille.
+Jos teit ilmaisen tilauksen ennen määräaikaa, peli on Epic-kirjastossasi ja saat pitää sen, vaikka et olisi vielä ladannut sitä. Jos haluat pelin nyt, se on ostettava: ajantasainen hinta on [DEATHLOOPin sivulla Epic Games Storessa](https://store.epicgames.com/fi/p/deathloop). Sivulla ilmoitettu ikäluokitus on ESRB Mature 17+, joten peli on tarkoitettu aikuisille.
 
 ## Mikä on edelleen maksullista
 
@@ -42,6 +38,6 @@ Peliä ei ole suomeksi, mutta siinä on englanninkielinen puhe ja teksti. Tarvit
 - 6 Gt:n NVIDIA GTX 1060- tai 8 Gt:n AMD Radeon RX 580 -näytönohjaimen;
 - 30 Gt vapaata tilaa.
 
-## Epicin seuraava ilmaispeli
+## Epicin muut ilmaispelit
 
-Samaan aikaan, kello 18, Epic paljastaa uuden yllätyspelin: ilmaispelien sivulla näkyy lähtölaskenta, mutta ei pelin nimeä.
+Epic jakaa juhlapyhinä muitakin pelejä. Tämänhetkinen ilmaispeli löytyy [ilmaispelien sivulta](https://store.epicgames.com/free-games).

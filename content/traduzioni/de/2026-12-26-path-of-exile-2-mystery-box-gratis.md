@@ -8,7 +8,7 @@ alt_immagine: "Drei Krieger der Fraktionen von Path of Exile 2 vor blauem, grün
 crediti_immagine: "Bild: Grinding Gear Games, offizielle Ankündigung von Weapons of Mass Corruption auf Steam"
 ---
 
-**Path of Exile 2** verschenkt zu den Feiertagen eine **Conquerors of Wraeclast Mystery Box**. Dafür müsst ihr bis zum Vormittag des 8. Januar 2027 den Shop im Spiel öffnen, mit einem Konto, das vor dem 24. Dezember erstellt wurde. Heute um 20 Uhr (MEZ) entscheidet sich außerdem, wer die Burg in Weapons of Mass Corruption kontrolliert.
+**Path of Exile 2** verschenkt zu den Feiertagen eine **Conquerors of Wraeclast Mystery Box**. Dafür müsst ihr bis zum Vormittag des 8. Januar 2027 den Shop im Spiel öffnen, mit einem Konto, das vor dem 24. Dezember erstellt wurde. Der Kampf um die Burg in Weapons of Mass Corruption endete am 26. Dezember mit einem Sieg der Karui.
 
 Das Geschenk von **Grinding Gear Games** ist nur die Box mit einem zufälligen kosmetischen Gegenstand. Das Spiel selbst ist [seit dem 11. Dezember](/articoli/path-of-exile-2-uscita-1-0/) für alle Free-to-play, mit oder ohne Aktion.
 
@@ -32,11 +32,11 @@ Abholen müsst ihr die Box immer über Path of Exile 2, auch wenn ihr sie späte
 
 Möglich sind rund sechzig Mikrotransaktionen, Varianten eingeschlossen: Rüstungsteile im Stil von Medusa und Minotaurus, Begleiter, Portaleffekte und Dekorationen für das Versteck. Ihr bekommt eine zufällige davon im Wert von mindestens 50 Punkten; die Wahrscheinlichkeiten stehen auf der Website. Es sind kosmetische Gegenstände, die euren Charakter nicht stärker machen.
 
-## Weapons of Mass Corruption: Was um 20 Uhr passiert
+## Weapons of Mass Corruption: Die Karui haben gewonnen
 
-In der Geschichte der Liga entwickeln die Karui, die den Krieg zu verlieren drohen, unter einer ihrer Festungen eine Waffe. Wer diese Burg **heute, 26. Dezember, um 20 Uhr MEZ** (11 Uhr pazifischer Zeit) kontrolliert, kann sie einsetzen.
+Die Schlacht um die Burg entschied sich **am 26. Dezember um 20 Uhr MEZ**. Die **Karui** hatten die Kontrolle und erhielten die Waffe, die sie unter der Festung entwickelt hatten.
 
-Das Studio ruft dazu auf, Verbündete zu sammeln und sich auf die Schlacht vorzubereiten. Was die Waffe bewirkt, erklärt es nicht, und Preise kündigt es auch nicht an.
+Grinding Gear Games gab das Ergebnis noch am selben Abend bekannt. Weylin Acropolis, das die Ezomyten-Fraktion hielt, wurde zerstört und hinterließ eine verderbte Zone. Die Monstereffektivität liegt dort bei 100 %: Die Gegner sind schwerer zu besiegen, bringen aber bessere Belohnungen und mehr Erfahrung.
 
 ## Sprache
 

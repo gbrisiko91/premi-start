@@ -1,24 +1,20 @@
 ---
-titolo: "DEATHLOOP er gratis i Epic Games Store til klokken 17 i dag"
-titolo_seo: "DEATHLOOP gratis i Epic Games Store til 26. desember"
-sommario: "Skytespillet fra Arkane Lyon er gratis å beholde i Epic Games Store på PC til klokken 17 i dag, 26. desember. Deluxe Edition er ikke med i tilbudet."
+titolo: "DEATHLOOP: gratistilbudet i Epic Games Store er over"
+titolo_seo: "DEATHLOOP gratis hos Epic: tilbudet er over"
+sommario: "Gratistilbudet på DEATHLOOP i Epic Games Store tok slutt 26. desember klokken 17. Hentet du spillet i tide, er det ditt. Nå har det 80 % rabatt."
 parola_chiave: "deathloop gratis epic games"
 slug: "deathloop-gratis-epic-games-store"
 alt_immagine: "Key art fra DEATHLOOP: Colt sikter med pistolen mot en oransje bakgrunn, med Julianna bak seg"
 crediti_immagine: "Bilde: Arkane Lyon / Bethesda Softworks, offisiell key art fra Steam-siden til DEATHLOOP"
 ---
 
-**DEATHLOOP** er dagens gratisspill i **Epic Games Store**. Fram til **klokken 17 lørdag 26. desember 2026** (norsk tid) kan du legge det til i PC-biblioteket uten å betale og beholde det.
+**Oppdatering 27. desember 2026:** kampanjen tok slutt 26. desember klokken 17 norsk tid. DEATHLOOP er ikke lenger gratis i Epic Games Store. Da vi sjekket 27. desember klokken 10:56, var det til salgs med 80 % rabatt fram til 7. januar 2027 klokken 17.
 
-Epic-siden oppgir at tilbudet slutter klokken 16:00 UTC, altså 17:00 i Norge. Den offisielle YouTube-kanalen til Epic Games oppgir samme tidspunkt. Tilbudet gjelder **bare grunnspillet** for Windows.
+**Epic Games Store** ga bort **DEATHLOOP** til alle som hentet det på PC innen **klokken 17 lørdag 26. desember 2026**. Tilbudet gjaldt **bare grunnspillet** for Windows.
 
-## Slik henter du DEATHLOOP gratis
+## Hvis du hentet det i tide
 
-1. Åpne [siden til DEATHLOOP i Epic Games Store](https://store.epicgames.com/no/p/deathloop).
-2. Logg inn med Epic Games-kontoen din.
-3. Trykk **Last ned** og bekreft bestillingen, som koster null.
-
-Det som teller, er når du henter spillet: du kan laste det ned senere. Da vi sjekket klokken 09:19, var tilbudet aktivt med 100 % rabatt. Tilgjengelighet og vilkår bør likevel sjekkes på din egen konto, i butikken for ditt land. Siden oppgir aldersmerket ESRB Mature 17+, så dette er et spill for voksne.
+Fullførte du gratisbestillingen før fristen, ligger spillet i Epic-biblioteket ditt, og du kan beholde det selv om du ikke har lastet det ned ennå. Vil du ha det nå, må du kjøpe det: Gjeldende pris står på [siden til DEATHLOOP i Epic Games Store](https://store.epicgames.com/no/p/deathloop). Siden oppgir aldersmerkingen ESRB Mature 17+, så dette er et spill for voksne.
 
 ## Dette koster fortsatt penger
 
@@ -42,6 +38,6 @@ Spillet finnes ikke på norsk, men har engelsk tale og tekst. Du trenger minst:
 - NVIDIA GTX 1060 med 6 GB eller AMD Radeon RX 580 med 8 GB;
 - 30 GB ledig plass.
 
-## Epics neste gratisspill
+## Andre gratisspill hos Epic
 
-På samme tid, klokken 17, avslører Epic enda et hemmelig spill: siden for gratisspill viser en nedtelling uten å røpe tittelen.
+Epic gir bort flere spill i julen. Det aktuelle står på [siden med gratisspill](https://store.epicgames.com/free-games).
