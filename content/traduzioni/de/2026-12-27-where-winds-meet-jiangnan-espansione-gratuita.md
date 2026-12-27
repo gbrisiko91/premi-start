@@ -27,7 +27,7 @@ Von der Hauptgeschichte Memories of Jiangnan ist bisher nur der Prolog erschiene
 
 Für Jiangnan braucht ihr **Stufe 32** und das abgeschlossene Qinghe-Kapitel For Whom Does He Return. Danach beginnt die Quest, die in die neue Region führt.
 
-Game of Fates verlangt deutlich weniger: Stufe 10 und den Abschluss von Another New Wing. Es ist ein zeitlich begrenztes Event, das bis zum **29. Januar 2027** laufen soll.
+Für **Game of Fates** sind die Hürden niedriger. Laut Where Guilds Meet, das die Update-Notizen wiedergibt, braucht ihr Stufe 10, das Kapitel Another New Wing und das Tutorial **The Mystery on the Board**. Das Event ist zeitlich begrenzt: Dieselbe Seite und MMOHuts nennen den **29. Januar 2027** als Ende.
 
 ## Was im Januar kommt
 

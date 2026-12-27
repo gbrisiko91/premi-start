@@ -17,7 +17,7 @@ verifica:
   natura: ufficiale
   fonti_primarie: 4
   fonti_indipendenti: 1
-  controllata_il: 2026-12-27T11:00+01:00
+  controllata_il: 2026-12-27T11:35+01:00
   dubbi: []
 fonti:
   - titolo: "Where Winds Meet – Blossoms in Bloom, Version 2.5.2 Update Overview"
@@ -30,6 +30,8 @@ fonti:
     url: "https://store.steampowered.com/app/3564740/Where_Winds_Meet/"
   - titolo: "MMOHuts – Where Winds Meet Adds Jiangnan Region and Social Deduction Mode"
     url: "https://mmohuts.com/news/where-winds-meet-adds-jiangnan-region-and-social-deduction-mode-in-blossoms-in-bloom"
+  - titolo: "Where Guilds Meet – Version 2.5.2 Update Overview"
+    url: "https://www.whereguildsmeet.org/news/2026-12-25-jiangnan1225"
 ---
 
 **Jiangnan**, la più grande espansione di **Where Winds Meet** finora, è disponibile dal 25 dicembre 2026 ed è **gratuita**. È arrivata con l'aggiornamento 2.5.2, Blossoms in Bloom, e apre una nuova regione del gioco di ruolo wuxia di Everstone Studio e NetEase Games.
@@ -51,7 +53,7 @@ Della storia principale, Memories of Jiangnan, per ora è uscito il prologo, A V
 
 Per entrare a Jiangnan bisogna raggiungere il **livello 32** e completare il capitolo di Qinghe For Whom Does He Return. Da lì parte la missione che porta nella nuova regione.
 
-Game of Fates chiede molto meno: il livello 10 e il completamento di Another New Wing. È un evento a tempo, previsto fino al **29 gennaio 2027**.
+Per **Game of Fates** le condizioni sono più leggere. Secondo Where Guilds Meet, che riporta le note dell'aggiornamento, servono il livello 10, il capitolo Another New Wing e il tutorial **The Mystery on the Board**. È un evento a tempo: lo stesso sito e MMOHuts indicano come scadenza il **29 gennaio 2027**.
 
 ## Che cosa arriva a gennaio
 

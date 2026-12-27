@@ -27,7 +27,7 @@ De la historia principal, Memories of Jiangnan, por ahora solo ha salido el pró
 
 Para entrar en Jiangnan hay que llegar al **nivel 32** y completar el capítulo de Qinghe For Whom Does He Return. Ahí empieza la misión que lleva a la nueva región.
 
-Game of Fates pide mucho menos: nivel 10 y haber completado Another New Wing. Es un evento temporal, previsto hasta el **29 de enero de 2027**.
+**Game of Fates** pide menos. Según Where Guilds Meet, que reproduce las notas de la actualización, hacen falta el nivel 10, el capítulo Another New Wing y el tutorial **The Mystery on the Board**. Es un evento temporal: la misma web y MMOHuts sitúan el final en el **29 de enero de 2027**.
 
 ## Qué llega en enero
 

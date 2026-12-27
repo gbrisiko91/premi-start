@@ -27,7 +27,7 @@ Av huvudberättelsen Memories of Jiangnan är hittills bara prologen ute, A View
 
 För att komma in i Jiangnan behöver du nå **nivå 32** och klara Qinghe-kapitlet For Whom Does He Return. Då börjar uppdraget som leder till den nya regionen.
 
-Game of Fates kräver betydligt mindre: nivå 10 och att Another New Wing är avklarat. Det är ett tidsbegränsat evenemang som enligt planen pågår till **29 januari 2027**.
+**Game of Fates** har lägre krav. Enligt Where Guilds Meet, som återger uppdateringsnoterna, behöver du nivå 10, kapitlet Another New Wing och introduktionsuppdraget **The Mystery on the Board**. Evenemanget är tidsbegränsat: samma sajt och MMOHuts anger **29 januari 2027** som slutdatum.
 
 ## Det här kommer i januari
 

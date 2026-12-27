@@ -27,7 +27,7 @@ crediti_immagine: "画像：Everstone Studio / NetEase Games、PlayStation Blog�
 
 江南に入るには、**レベル32**に到達し、清河のメインチャプター「For Whom Does He Return」を終える必要がある。その後に始まるクエストから新地域へ向かう。
 
-「Game of Fates」の条件はずっと軽く、レベル10と「Another New Wing」のクリアだけだ。期間限定イベントで、**2027年1月29日**まで開催される予定となっている。
+「**Game of Fates**」の条件は比較的軽い。アップデート情報を転載しているWhere Guilds Meetによると、レベル10への到達、メインチャプター「Another New Wing」、チュートリアルクエスト「**The Mystery on the Board**」のクリアが必要だ。期間限定イベントで、同サイトとMMOHutsは終了日を**2027年1月29日**としている。
 
 ## 1月に登場するもの
 

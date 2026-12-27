@@ -27,7 +27,7 @@ Pääjuonesta Memories of Jiangnan on toistaiseksi julkaistu vain prologi, A Vie
 
 Jiangnaniin pääsee, kun on saavuttanut **tason 32** ja suorittanut Qinghen luvun For Whom Does He Return. Siitä alkaa tehtävä, joka vie uudelle alueelle.
 
-Game of Fates vaatii paljon vähemmän: tason 10 ja suoritetun Another New Wing -luvun. Se on rajoitetun ajan tapahtuma, jonka on määrä kestää **29. tammikuuta 2027** asti.
+**Game of Fates** -tilaan pääsee helpommin. Päivitystiedot julkaisseen Where Guilds Meetin mukaan siihen tarvitaan taso 10, luku Another New Wing ja opastustehtävä **The Mystery on the Board**. Tapahtuma on voimassa rajoitetun ajan: sama sivusto ja MMOHuts ilmoittavat päättymispäiväksi **29. tammikuuta 2027**.
 
 ## Mitä tammikuussa tulee
 

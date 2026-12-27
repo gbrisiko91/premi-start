@@ -27,7 +27,7 @@ Of the main story, Memories of Jiangnan, only the prologue is out for now: A Vie
 
 To enter Jiangnan you need to reach **level 32** and finish the Qinghe chapter For Whom Does He Return. That unlocks the quest leading to the new region.
 
-Game of Fates asks for much less: level 10 and Another New Wing completed. It is a limited-time event, scheduled to run until **29 January 2027**.
+**Game of Fates** is easier to get into. According to Where Guilds Meet, which reproduces the update notes, you need level 10, the chapter Another New Wing and the tutorial **The Mystery on the Board**. It is a limited-time event: the same site and MMOHuts give **29 January 2027** as the end date.
 
 ## What arrives in January
 
