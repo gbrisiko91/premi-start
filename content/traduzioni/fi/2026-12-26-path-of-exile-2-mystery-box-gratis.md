@@ -36,7 +36,7 @@ Mahdollisia mikromaksuesineitä on muunnelmineen noin kuusikymmentä: Medusan ja
 
 Taistelu linnasta ratkesi **26. joulukuuta kello 21 Suomen aikaa**. **Karuit** hallitsivat linnaa ja saivat aseen, jota he olivat kehittäneet linnoituksen alla.
 
-Grinding Gear Games kertoi tuloksesta vielä samana iltana UTC-aikaa. Ezomyte-ryhmittymän hallussa ollut Weylin Acropolis tuhoutui, ja sen tilalle jäi turmeltunut alue. Siellä hirviöiden tehokkuus on 100 %: ne ovat vaikeampia voittaa, mutta antavat parempia palkintoja ja enemmän kokemusta.
+Grinding Gear Games kertoi tuloksesta noin kolme tuntia myöhemmin. Ezomyte-ryhmittymän hallussa ollut Weylin Acropolis tuhoutui, ja sen tilalle jäi turmeltunut alue. Siellä hirviöiden tehokkuus on 100 %: ne ovat vaikeampia voittaa, mutta antavat parempia palkintoja ja enemmän kokemusta.
 
 ## Kieli
 
