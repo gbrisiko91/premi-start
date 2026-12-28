@@ -4,9 +4,13 @@ titolo_seo: "Android-käsikonsolit: Flip 3, GameNative ja Dolphin 2612"
 sommario: "Android-käsikonsolit, uutiset 21.–27. joulukuuta: Retroid Pocket Flip 3:n hinnat ja tekniset tiedot, GameNative 1.4.3:n testiversio ja Dolphin 2612."
 parola_chiave: "android-käsikonsolit"
 slug: "handheld-revolution-001-android-kasikonsolit"
+alt_immagine: "Logitech G Cloud -Android-käsikonsoli näytöllä ja integroiduilla ohjaimilla"
+crediti_immagine: "TaurusEmerald / Wikimedia Commons / CC BY-SA 4.0 (pienennetty)"
 ---
 
 Viikolla 21.–27. joulukuuta 2026 **Android-käsikonsolit** saivat kolme uutista: Retroid julkisti **Retroid Pocket Flip 3:n** hinnat ja tekniset tiedot, **GameNative** julkaisi testiversion 1.4.3 ja **Dolphin**-emulaattori eteni versioon Release 2612. Tämä on SC | Handheld Revolutionin ensimmäinen numero. Se on viikkokatsauksemme Android-käsikonsoleihin ja ARM-pelaamiseen. Käytämme virallisia lähteitä: emme ole testanneet konsolia emmekä kumpaakaan sovellusta.
+
+*Kuvituskuva: Logitech G Cloud, ei Retroid Pocket Flip 3. TaurusEmerald, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Logitech_G_Cloud.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (pienennetty).*
 
 ## Retroid Pocket Flip 3: hinta, tekniset tiedot ja ennakkotilaukset
 
@@ -31,6 +35,10 @@ Julkaisutietojen mukaan Rockstarin pelit toimivat taas Social Clubin päivitykse
 Proton 11.0-3 on nyt oletus uusissa säilöissä eli ympäristöissä, joissa pelit pyörivät. Vanhoille säilöille on painike "Newer components". NeuralScale-skaalaus voi käyttää NPU:ta Odin 3:ssa, Retroid Pocket Novassa ja Pocket 6:ssa ilman root-oikeuksia.
 
 ## Dolphin 2612 korjaa grafiikan Snapdragon-piireillä
+
+![Dolphin-emulaattorin sininen logo](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Dolphin_Emulator_Logo_Refresh.svg/960px-Dolphin_Emulator_Logo_Refresh.svg.png "Dolphinin versiossa 2407 käyttöön otettu logo. MayImilae, Wikimedia Commons, CC BY-SA 4.0 (rasteroitu).")
+
+*Lähde: MayImilae, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dolphin_Emulator_Logo_Refresh.svg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (rasteroitu).*
 
 GameCube- ja Wii-emulaattori [Dolphin 2612:n](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/) hyödyllisin uudistus koskee Adreno-ajureita. Vika ilmeni ensin Snapdragon 8 Elitessä ja myöhemmin muissa laitteissa, joiden ajurit oli päivitetty. Se rikkoi grafiikan esimerkiksi Luigi's Mansionissa. Korjaus vie noin 2 % suorituskyvystä.
 
