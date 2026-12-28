@@ -4,9 +4,13 @@ titolo_seo: "Android-håndholdte: Flip 3, GameNative og Dolphin 2612"
 sommario: "Android-håndholdte, nyhetene fra 21. til 27. desember: priser og spesifikasjoner for Retroid Pocket Flip 3, testversjonen GameNative 1.4.3 og Dolphin 2612."
 parola_chiave: "android-håndholdte"
 slug: "handheld-revolution-001-android-handholdte"
+alt_immagine: "Logitech G Cloud Android-håndholdt med skjerm og integrerte spillkontroller"
+crediti_immagine: "TaurusEmerald / Wikimedia Commons / CC BY-SA 4.0 (nedskalert)"
 ---
 
 I uken fra 21. til 27. desember 2026 kom det tre nyheter om **Android-håndholdte** spillkonsoller: Retroid avslørte priser og spesifikasjoner for **Retroid Pocket Flip 3**, **GameNative** ga ut testversjon 1.4.3, og emulatoren **Dolphin** nådde Release 2612. Dette er første utgave av SC | Handheld Revolution, vår ukentlige oversikt over Android-håndholdte og ARM-gaming. Vi bygger på offisielle kilder: Vi har ikke testet konsollen eller de to appene.
+
+*Illustrativt forsidebilde: Logitech G Cloud, ikke Retroid Pocket Flip 3. TaurusEmerald, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Logitech_G_Cloud.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (nedskalert).*
 
 ## Retroid Pocket Flip 3: pris, spesifikasjoner og forhåndsbestilling
 
@@ -31,6 +35,10 @@ Ifølge versjonsnotatene fungerer Rockstar-spillene igjen etter en oppdatering a
 Proton 11.0-3 blir standard for nye containere, altså miljøene spillene kjører i. For eksisterende containere finnes knappen "Newer components". Oppskaleringen NeuralScale kan bruke NPU-en på Odin 3, Retroid Pocket Nova og Pocket 6 uten root-tilgang.
 
 ## Dolphin 2612 retter grafikken på Snapdragon-brikker
+
+![Blå logo for Dolphin-emulatoren](https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Dolphin_Emulator_Logo_Refresh.svg/960px-Dolphin_Emulator_Logo_Refresh.svg.png "Dolphin-logoen som ble introdusert i versjon 2407. MayImilae, Wikimedia Commons, CC BY-SA 4.0 (rasterisert).")
+
+*Kilde: MayImilae, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dolphin_Emulator_Logo_Refresh.svg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (rasterisert).*
 
 Den nyttigste nyheten i [Dolphin 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/), emulatoren for GameCube og Wii, gjelder Adreno-driverne. En feil som dukket opp med Snapdragon 8 Elite, og senere på andre enheter med oppdaterte drivere, ødela grafikken i spill som Luigi's Mansion. Rettelsen koster rundt 2 % av ytelsen.
 
