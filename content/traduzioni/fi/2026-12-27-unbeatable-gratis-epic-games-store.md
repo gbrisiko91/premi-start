@@ -1,26 +1,22 @@
 ---
-titolo: "UNBEATABLE on ilmainen Epic Games Storessa tänään kello 18 asti"
-titolo_seo: "UNBEATABLE ilmaiseksi Epic Games Storessa 27.12. asti"
-sommario: "D-CELL GAMESin rytmiseikkailu on ilmainen ja jää kirjastoon Epic Games Storessa PC:lle tänään 27. joulukuuta kello 18 asti. DLC:t eivät kuulu tarjoukseen."
+titolo: "UNBEATABLE: ilmaistarjous Epic Games Storessa on päättynyt"
+titolo_seo: "UNBEATABLE ilmaiseksi Epicissä: tarjous on päättynyt"
+sommario: "UNBEATABLEn ilmaistarjous Epic Games Storessa päättyi 27. joulukuuta kello 18. Ajoissa lunastettu peli on sinun, ja nyt siitä pyydetään taas täysi hinta."
 parola_chiave: "unbeatable ilmainen epic games"
 slug: "unbeatable-ilmainen-epic-games-store"
 alt_immagine: "UNBEATABLEn pinkkitukkainen päähenkilö Beat lyö pesäpalloa BAM-sanan edessä"
 crediti_immagine: "Kuva: D-CELL GAMES / Playstack, virallinen kuvakaappaus UNBEATABLEn Steam-sivulta"
 ---
 
-**UNBEATABLE** on tämän päivän ilmaispeli **Epic Games Storessa**. Sen voi lisätä PC-kirjastoonsa maksutta ja pitää **sunnuntaihin 27. joulukuuta 2026 kello 18 asti** (Suomen aikaa).
+**Päivitys 28. joulukuuta 2026:** kampanja päättyi 27. joulukuuta kello 18 Suomen aikaa. UNBEATABLE ei ole enää ilmainen Epic Games Storessa: kun tarkistimme sivun 28. joulukuuta kello 10.10, peli oli myynnissä täydellä hinnalla ilman alennusta.
 
-Tarjous koskee **vain peruspeliä** Windowsille. Kun tarkistimme sivun kello 11.56, tarjous oli voimassa sadan prosentin alennuksella. Se päättyy kello 16.00 UTC eli kello 18.00 Suomessa.
+**Epic Games Store** antoi **UNBEATABLEn** ilmaiseksi kaikille, jotka lunastivat sen PC:llä sunnuntaihin 27. joulukuuta 2026 kello 18 mennessä. Tarjous koski vain peruspeliä Windowsille.
 
-## Näin lunastat UNBEATABLEn ilmaiseksi
+## Jos lunastit sen ajoissa
 
-1. Avaa [UNBEATABLEn sivu Epic Games Storessa](https://store.epicgames.com/fi/p/unbeatable-e0ea49).
-2. Kirjaudu Epic Games -tilillesi.
-3. Paina **Hanki** ja vahvista tilaus, jonka hinta on nolla.
+Jos teit ilmaisen tilauksen ennen määräaikaa, peli on Epic-kirjastossasi ja saat pitää sen, vaikka et olisi vielä ladannut sitä. Jos haluat pelin nyt, se on ostettava: ajantasainen hinta on [UNBEATABLEn sivulla Epic Games Storessa](https://store.epicgames.com/fi/p/unbeatable-e0ea49). Hintaa kannattaa verrata Steamiin, jonka Italian-kaupassa peli maksoi 28. joulukuuta 16,79 euroa normaalin 27,99 euron sijaan.
 
-Ratkaisevaa on lunastushetki: pelin voi ladata myöhemminkin. Saatavuus ja ehdot kannattaa silti tarkistaa omalta tililtä oman maan kaupasta.
-
-**Breakout Edition** -päivitys ja **The Jamie Paige Content Companion** -DLC eivät kuulu lahjaan, vaan ne ovat yhä maksullisia.
+Breakout Edition -päivitys ja The Jamie Paige Content Companion -lisäsisältö eivät kuuluneet lahjaan.
 
 ## Millainen peli UNBEATABLE on
 
@@ -34,6 +30,6 @@ Musiikkitaisteluissa tarvitaan vain **kaksi painiketta**, toinen ylärataa ja to
 
 UNBEATABLEa **ei ole suomeksi**: tekstit ovat englanniksi, japaniksi ja yksinkertaistetuksi kiinaksi. Peli vaatii vähintään 64-bittisen Windows 10:n, Intel Core i5-7500 -suorittimen, 16 Gt muistia, NVIDIA GTX 1060 -näytönohjaimen ja 35 Gt vapaata tilaa. Sivulla ilmoitettu ikäluokitus on ESRB Teen.
 
-## Epicin seuraava ilmaispeli
+## Epicin muut ilmaispelit
 
-Kello 18 UNBEATABLE väistyy uuden mysteeripelin tieltä, eikä Epic ole kertonut sen nimeä. Eilinen lahja oli [DEATHLOOP](/articoli/deathloop-gratis-epic-games-store/).
+Epic jakaa juhlapyhinä muitakin pelejä. Tämänhetkinen ilmaispeli löytyy [ilmaispelien sivulta](https://store.epicgames.com/free-games). Ennen UNBEATABLEa vuorossa oli [DEATHLOOP](/articoli/deathloop-gratis-epic-games-store/).

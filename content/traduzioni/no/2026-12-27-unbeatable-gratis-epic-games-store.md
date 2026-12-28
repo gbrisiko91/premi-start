@@ -1,26 +1,22 @@
 ---
-titolo: "UNBEATABLE er gratis i Epic Games Store til klokken 17 i dag"
-titolo_seo: "UNBEATABLE gratis i Epic Games Store til 27. desember"
-sommario: "Rytmeeventyret fra D-CELL GAMES er gratis å beholde i Epic Games Store på PC til klokken 17 i dag, 27. desember. DLC-ene er ikke med i tilbudet."
+titolo: "UNBEATABLE: gratistilbudet i Epic Games Store er over"
+titolo_seo: "UNBEATABLE gratis hos Epic: tilbudet er over"
+sommario: "Gratistilbudet på UNBEATABLE i Epic Games Store tok slutt 27. desember klokken 17. Hentet du det i tide, er det ditt. Nå koster det full pris igjen."
 parola_chiave: "unbeatable gratis epic games"
 slug: "unbeatable-gratis-epic-games-store"
 alt_immagine: "Beat, den rosahårede hovedpersonen i UNBEATABLE, treffer en baseball foran ordet BAM"
 crediti_immagine: "Bilde: D-CELL GAMES / Playstack, offisielt skjermbilde fra Steam-siden til UNBEATABLE"
 ---
 
-**UNBEATABLE** er dagens gratisspill i **Epic Games Store**. Fram til **klokken 17 søndag 27. desember 2026** (norsk tid) kan du legge det til i PC-biblioteket uten å betale og beholde det.
+**Oppdatering 28. desember 2026:** kampanjen tok slutt 27. desember klokken 17 norsk tid. UNBEATABLE er ikke lenger gratis i Epic Games Store: Da vi sjekket 28. desember klokken 9:10, ble det solgt til full pris uten rabatt.
 
-Tilbudet gjelder **bare grunnspillet** for Windows. Da vi sjekket klokken 10:56 var det aktivt, med 100 % rabatt og slutt klokken 16:00 UTC, altså 17:00 i Norge.
+**Epic Games Store** ga bort **UNBEATABLE** til alle som hentet det på PC innen klokken 17 søndag 27. desember 2026. Tilbudet gjaldt bare grunnspillet for Windows.
 
-## Slik henter du UNBEATABLE gratis
+## Hvis du hentet det i tide
 
-1. Åpne [siden til UNBEATABLE i Epic Games Store](https://store.epicgames.com/no/p/unbeatable-e0ea49).
-2. Logg inn med Epic Games-kontoen din.
-3. Trykk på hent-knappen og bekreft bestillingen, som koster null.
+Fullførte du gratisbestillingen før fristen, ligger spillet i Epic-biblioteket ditt, og du kan beholde det selv om du ikke har lastet det ned ennå. Vil du ha det nå, må du kjøpe det: Gjeldende pris står på [siden til UNBEATABLE i Epic Games Store](https://store.epicgames.com/no/p/unbeatable-e0ea49). Det lønner seg å sammenligne med Steam, der den italienske butikken hadde det til 16,79 euro i stedet for 27,99 den 28. desember.
 
-Det er tidspunktet du henter spillet som teller: Du kan laste det ned senere. Sjekk likevel tilgjengelighet og vilkår fra din egen konto, i butikken for landet ditt.
-
-Oppgraderingen til **Breakout Edition** og DLC-en **The Jamie Paige Content Companion** er ikke en del av gaven og koster fortsatt penger.
+Oppgraderingen til Breakout Edition og DLC-en The Jamie Paige Content Companion var ikke med i gaven.
 
 ## Hva slags spill UNBEATABLE er
 
@@ -34,6 +30,6 @@ I de musikalske kampene trenger du bare **to knapper**, én for den øvre banen 
 
 UNBEATABLE **finnes ikke på norsk**: Teksten er på engelsk, japansk og forenklet kinesisk. Du trenger minst 64-biters Windows 10, en Intel Core i5-7500, 16 GB RAM, et NVIDIA GTX 1060 og 35 GB ledig plass. Siden oppgir aldersmerkingen ESRB Teen.
 
-## Epics neste gratisspill
+## Andre gratisspill hos Epic
 
-Klokken 17 viker UNBEATABLE plassen for et nytt hemmelig spill, som Epic ikke har navngitt. Gårsdagens gave var [DEATHLOOP](/articoli/deathloop-gratis-epic-games-store/).
+Epic gir bort flere spill i julen. Det aktuelle står på [siden med gratisspill](https://store.epicgames.com/free-games). Før UNBEATABLE var det [DEATHLOOP](/articoli/deathloop-gratis-epic-games-store/) sin tur.

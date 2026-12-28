@@ -1,26 +1,22 @@
 ---
-titolo: "UNBEATABLE, gratis en Epic Games Store hasta las 17:00 de hoy"
-titolo_seo: "UNBEATABLE gratis en Epic Games Store hasta el 27/12"
-sommario: "La aventura rítmica de D-CELL GAMES es gratis en Epic Games Store para PC hasta las 17:00 de hoy, 27 de diciembre, y es para siempre. No incluye los DLC."
+titolo: "UNBEATABLE: termina la oferta gratis en Epic Games Store"
+titolo_seo: "UNBEATABLE gratis en Epic: la oferta ha terminado"
+sommario: "La oferta gratis de UNBEATABLE en Epic Games Store terminó el 27 de diciembre a las 17:00. Quien lo consiguió se lo queda; ahora vuelve a precio completo."
 parola_chiave: "unbeatable gratis epic games"
 slug: "unbeatable-gratis-epic-games-store"
 alt_immagine: "Beat, la protagonista de pelo rosa de UNBEATABLE, golpea una pelota de béisbol ante la palabra BAM"
 crediti_immagine: "Imagen: D-CELL GAMES / Playstack, captura oficial de la página de UNBEATABLE en Steam"
 ---
 
-**UNBEATABLE** es el juego gratis de hoy en **Epic Games Store**. Hasta las **17:00 del domingo 27 de diciembre de 2026** (hora peninsular española) se puede añadir a la biblioteca de PC sin pagar y quedárselo.
+**Actualización del 28 de diciembre de 2026:** la promoción terminó el 27 de diciembre a las 17:00 (hora peninsular española). UNBEATABLE ya no es gratis en Epic Games Store: en nuestra comprobación del 28 de diciembre a las 9:10 estaba a la venta a precio completo, sin descuento.
 
-La oferta incluye **solo el juego base** para Windows. En nuestra comprobación de las 10:56 estaba activa, con un descuento del 100 % y el final fijado a las 16:00 UTC, las 17:00 en la España peninsular.
+**Epic Games Store** regaló **UNBEATABLE** a quien lo consiguió en PC antes de las 17:00 del domingo 27 de diciembre de 2026. La oferta incluía solo el juego base para Windows.
 
-## Cómo conseguir UNBEATABLE gratis
+## Si lo conseguiste a tiempo
 
-1. Abre la [página de UNBEATABLE en Epic Games Store](https://store.epicgames.com/es-ES/p/unbeatable-e0ea49).
-2. Inicia sesión con tu cuenta de Epic Games.
-3. Pulsa **Obtener** y confirma el pedido, que sale a cero.
+Quien completó el pedido gratuito antes del cierre tiene el juego en su biblioteca de Epic y puede quedárselo, aunque aún no lo haya descargado. Quien lo quiera ahora tiene que comprarlo: el precio actualizado está en la [página de UNBEATABLE en Epic Games Store](https://store.epicgames.com/es-ES/p/unbeatable-e0ea49). Conviene compararlo con Steam, donde en la tienda italiana costaba 16,79 euros en lugar de 27,99 el 28 de diciembre.
 
-Lo que cuenta es el momento de conseguirlo: el juego se puede descargar más adelante. Aun así, conviene comprobar la disponibilidad y las condiciones desde tu cuenta, en la tienda de tu país.
-
-La mejora a la **Breakout Edition** y el DLC **The Jamie Paige Content Companion** no forman parte del regalo y siguen siendo de pago.
+La mejora a la Breakout Edition y el DLC The Jamie Paige Content Companion no formaban parte del regalo.
 
 ## Qué juego es UNBEATABLE
 
@@ -34,6 +30,6 @@ En los combates musicales bastan **dos botones**, uno para el carril de arriba y
 
 UNBEATABLE **no está traducido al español**: los textos están en inglés, japonés y chino simplificado. Hacen falta como mínimo Windows 10 de 64 bits, un Intel Core i5-7500, 16 GB de RAM, una NVIDIA GTX 1060 y 35 GB de espacio libre. La ficha indica la clasificación ESRB Teen.
 
-## El próximo juego gratis de Epic
+## Otros juegos gratis de Epic
 
-A las 17:00 UNBEATABLE dejará paso a otro juego misterioso, cuyo título Epic no adelanta. El regalo de ayer fue [DEATHLOOP](/articoli/deathloop-gratis-epic-games-store/).
+Epic regala más juegos durante las fiestas. El actual está en la [página de juegos gratis](https://store.epicgames.com/free-games). Antes de UNBEATABLE le tocó a [DEATHLOOP](/articoli/deathloop-gratis-epic-games-store/).
