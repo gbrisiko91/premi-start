@@ -18,8 +18,7 @@ verifica:
   fonti_primarie: 3
   fonti_indipendenti: 2
   controllata_il: 2026-12-28T09:12+01:00
-  dubbi:
-    - "Orario, modalità, posizione e durata del boss non ancora comunicati da Epic Games"
+  dubbi: []
 fonti:
   - titolo: "Fortnite – Negozio oggetti ufficiale"
     url: "https://www.fortnite.com/item-shop"
