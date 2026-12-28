@@ -145,5 +145,56 @@
     "asset": [
       "/media/kristal-cross-gaming/kristal-cross-gaming-ritratto.webp"
     ]
+  },
+  {
+    "id": "commons-logitech-g-cloud-taurusemerald",
+    "stato": "attiva",
+    "titolare": "TaurusEmerald",
+    "evidenza": "registro-privato:L-016 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Logitech_G_Cloud.jpg — https://creativecommons.org/licenses/by-sa/4.0/",
+    "data": "2026-12-28",
+    "scadenza": null,
+    "ambiti": [
+      "sito",
+      "anteprime"
+    ],
+    "lingue": [
+      "it",
+      "en",
+      "de",
+      "es",
+      "no",
+      "sv",
+      "fi",
+      "ja",
+      "ru"
+    ],
+    "asset": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Logitech_G_Cloud.jpg/1280px-Logitech_G_Cloud.jpg"
+    ]
+  },
+  {
+    "id": "commons-dolphin-logo-mayimilae",
+    "stato": "attiva",
+    "titolare": "MayImilae",
+    "evidenza": "registro-privato:L-017 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Dolphin_Emulator_Logo_Refresh.svg — https://creativecommons.org/licenses/by-sa/4.0/ — VRT #2024072510009986",
+    "data": "2026-12-28",
+    "scadenza": null,
+    "ambiti": [
+      "sito"
+    ],
+    "lingue": [
+      "it",
+      "en",
+      "de",
+      "es",
+      "no",
+      "sv",
+      "fi",
+      "ja",
+      "ru"
+    ],
+    "asset": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Dolphin_Emulator_Logo_Refresh.svg/960px-Dolphin_Emulator_Logo_Refresh.svg.png"
+    ]
   }
 ]
