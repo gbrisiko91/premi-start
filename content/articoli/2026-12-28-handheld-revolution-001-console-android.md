@@ -12,7 +12,7 @@ verifica:
   stato: verificata
   natura: ufficiale
   fonti_primarie: 4
-  fonti_indipendenti: 2
+  fonti_indipendenti: 3
   controllata_il: 2026-12-28T09:20+01:00
   dubbi: []
 fonti:
@@ -28,6 +28,8 @@ fonti:
     url: "https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/"
   - titolo: "Gizmochina – Retroid launches Pocket Flip 3"
     url: "https://www.gizmochina.com/2026/12/27/retroid-pocket-flip-3-gaming-handheld-launched-specs-price/"
+  - titolo: "gHacks – GameNative 1.4.3 e avviso anti-cheat"
+    url: "https://www.ghacks.net/2026/12/26/gamenative-prerelease-anti-cheat-rockstar-games-android/"
 ---
 
 Nella settimana dal 21 al 27 dicembre 2026 le **console portatili Android** hanno avuto tre novità: Retroid ha svelato prezzi e scheda tecnica del **Retroid Pocket Flip 3**, **GameNative** ha pubblicato la versione di prova 1.4.3 e l'emulatore **Dolphin** è arrivato alla Release 2612. È il primo numero di SC | Handheld Revolution, la nostra rassegna settimanale sulle portatili Android e sul gaming ARM. Lavoriamo sulle fonti ufficiali: non abbiamo provato la console né le due app.
@@ -44,13 +46,13 @@ I prezzi di listino sono in dollari:
 
 Il codice FLIP3SAVE$10 toglie 10 dollari a ogni versione. I costi di spedizione si calcolano al momento dell'ordine e gli invii partono da fine gennaio.
 
-I preordini aprono il 28 dicembre alle 20:30 della costa orientale degli Stati Uniti, cioè alle 02:30 del 29 dicembre in Italia. L'orario lo riporta [Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/), che cita l'annuncio di Retroid su Discord. Fino all'apertura il negozio mostra la scritta "Sold out".
+I preordini aprono il 28 dicembre alle 20:30 della costa orientale degli Stati Uniti, cioè alle 02:30 del 29 dicembre in Italia. L'orario lo riporta [Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/), che cita l'annuncio di Retroid su Discord. Al controllo del 28 dicembre il negozio mostrava la scritta "Sold out".
 
 ## GameNative 1.4.3: i giochi PC su Android, in versione di prova
 
 GameNative fa girare su Android i giochi per Windows di librerie come Steam, Epic e GOG. La [1.4.3 del 25 dicembre](https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.3-prerelease) è una prerelease, quindi una versione ancora in prova.
 
-Secondo le note, i giochi Rockstar funzionano di nuovo dopo un aggiornamento del Social Club, compresi GTA V e Red Dead Redemption 2. Rocket League parte con la modalità Anti-Cheat, attivata anche per altri 26 giochi Epic: gli sviluppatori precisano che non li hanno provati tutti.
+Secondo le note, i giochi Rockstar funzionano di nuovo dopo un aggiornamento del Social Club, compresi GTA V e Red Dead Redemption 2. Rocket League parte con la modalità Anti-Cheat, attivata anche per altri 26 giochi Epic: gli sviluppatori precisano che non li hanno provati tutti. Come riporta [gHacks](https://www.ghacks.net/2026/12/26/gamenative-prerelease-anti-cheat-rockstar-games-android/), GameNative avverte che sui dispositivi non supportati ufficialmente dal gioco l'uso della modalità Anti-Cheat può comportare il blocco dell'account.
 
 Proton 11.0-3 diventa la scelta predefinita per i nuovi contenitori, cioè gli ambienti in cui girano i giochi. Per quelli esistenti c'è il pulsante "Newer components". L'upscaling NeuralScale può usare la NPU su Odin 3, Retroid Pocket Nova e Pocket 6 senza permessi di root.
 

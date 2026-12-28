@@ -20,13 +20,13 @@ Listeprisene er i amerikanske dollar:
 
 Koden FLIP3SAVE$10 gir 10 dollar i avslag på alle versjonene. Frakten beregnes ved bestilling, og utsendelsen starter i slutten av januar.
 
-Forhåndsbestillingen åpner 28. desember kl. 20.30 på USAs østkyst, altså kl. 02.30 den 29. desember norsk tid. Tidspunktet kommer fra [Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/), som viser til Retroids kunngjøring på Discord. Fram til da viser butikken "Sold out".
+Forhåndsbestillingen åpner 28. desember kl. 20.30 på USAs østkyst, altså kl. 02.30 den 29. desember norsk tid. Tidspunktet kommer fra [Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/), som viser til Retroids kunngjøring på Discord. Da vi sjekket den 28. desember, viste butikken "Sold out".
 
 ## GameNative 1.4.3: PC-spill på Android, i testversjon
 
 GameNative kjører Windows-spill fra biblioteker som Steam, Epic og GOG på Android. [Versjon 1.4.3 fra 25. desember](https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.3-prerelease) er en forhåndsversjon, så den er fortsatt under utprøving.
 
-Ifølge versjonsnotatene fungerer Rockstar-spillene igjen etter en oppdatering av Social Club, blant dem GTA V og Red Dead Redemption 2. Rocket League kjører med Anti-Cheat-modus, som også er slått på for 26 andre Epic-spill: Utviklerne presiserer at de ikke har testet alle.
+Ifølge versjonsnotatene fungerer Rockstar-spillene igjen etter en oppdatering av Social Club, blant dem GTA V og Red Dead Redemption 2. Rocket League kjører med Anti-Cheat-modus, som også er slått på for 26 andre Epic-spill: Utviklerne presiserer at de ikke har testet alle. Ifølge [gHacks](https://www.ghacks.net/2026/12/26/gamenative-prerelease-anti-cheat-rockstar-games-android/) advarer GameNative om at bruk av Anti-Cheat-modus på enheter spillet ikke offisielt støtter, kan føre til at kontoen blir utestengt.
 
 Proton 11.0-3 blir standard for nye containere, altså miljøene spillene kjører i. For eksisterende containere finnes knappen "Newer components". Oppskaleringen NeuralScale kan bruke NPU-en på Odin 3, Retroid Pocket Nova og Pocket 6 uten root-tilgang.
 

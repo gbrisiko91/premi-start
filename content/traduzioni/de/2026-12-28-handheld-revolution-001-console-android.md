@@ -20,13 +20,13 @@ Die Listenpreise sind in US-Dollar angegeben:
 
 Der Code FLIP3SAVE$10 senkt den Preis jeder Version um 10 Dollar. Die Versandkosten werden bei der Bestellung berechnet, der Versand beginnt Ende Januar.
 
-Die Vorbestellung öffnet am 28. Dezember um 20:30 Uhr US-Ostküstenzeit, also am 29. Dezember um 02:30 Uhr MEZ. Die Uhrzeit stammt von [Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/), das sich auf Retroids Ankündigung bei Discord beruft. Bis dahin zeigt der Shop "Sold out" an.
+Die Vorbestellung öffnet am 28. Dezember um 20:30 Uhr US-Ostküstenzeit, also am 29. Dezember um 02:30 Uhr MEZ. Die Uhrzeit stammt von [Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/), das sich auf Retroids Ankündigung bei Discord beruft. Bei der Prüfung am 28. Dezember zeigte der Shop "Sold out" an.
 
 ## GameNative 1.4.3: PC-Spiele auf Android, als Testversion
 
 GameNative bringt Windows-Spiele aus Bibliotheken wie Steam, Epic und GOG auf Android zum Laufen. Die [Version 1.4.3 vom 25. Dezember](https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.3-prerelease) ist eine Vorabversion und damit noch in der Erprobung.
 
-Laut den Versionshinweisen funktionieren die Rockstar-Spiele nach einem Update des Social Club wieder, darunter GTA V und Red Dead Redemption 2. Rocket League läuft mit dem Anti-Cheat-Modus, der auch für 26 weitere Epic-Spiele aktiviert ist: Die Entwickler weisen darauf hin, dass sie nicht alle getestet haben.
+Laut den Versionshinweisen funktionieren die Rockstar-Spiele nach einem Update des Social Club wieder, darunter GTA V und Red Dead Redemption 2. Rocket League läuft mit dem Anti-Cheat-Modus, der auch für 26 weitere Epic-Spiele aktiviert ist: Die Entwickler weisen darauf hin, dass sie nicht alle getestet haben. Laut [gHacks](https://www.ghacks.net/2026/12/26/gamenative-prerelease-anti-cheat-rockstar-games-android/) warnt GameNative davor, dass die Nutzung des Anti-Cheat-Modus auf Geräten, die vom Spiel nicht offiziell unterstützt werden, zur Sperrung des Kontos führen kann.
 
 Proton 11.0-3 wird zum Standard für neue Container, also die Umgebungen, in denen die Spiele laufen. Für bestehende gibt es die Schaltfläche "Newer components". Das Upscaling NeuralScale kann auf Odin 3, Retroid Pocket Nova und Pocket 6 ohne Root-Rechte die NPU nutzen.
 

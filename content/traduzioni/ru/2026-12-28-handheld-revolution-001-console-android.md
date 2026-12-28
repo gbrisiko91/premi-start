@@ -20,13 +20,13 @@ Pocket Flip 3 это складная портативная консоль с 6
 
 Код FLIP3SAVE$10 снижает цену любой версии на 10 долларов. Стоимость доставки рассчитывается при оформлении заказа, отправка начнётся в конце января.
 
-Предзаказ откроется 28 декабря в 20:30 по времени Восточного побережья США, то есть 29 декабря в 04:30 по Москве. Время сообщает [Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/) со ссылкой на объявление Retroid в Discord. До этого в магазине стоит отметка "Sold out".
+Предзаказ откроется 28 декабря в 20:30 по времени Восточного побережья США, то есть 29 декабря в 04:30 по Москве. Время сообщает [Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/) со ссылкой на объявление Retroid в Discord. На момент проверки 28 декабря в магазине стояла отметка "Sold out".
 
 ## GameNative 1.4.3: игры для ПК на Android, тестовая версия
 
 GameNative запускает на Android игры для Windows из библиотек Steam, Epic, GOG и других. [Версия 1.4.3 от 25 декабря](https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.3-prerelease) имеет статус предварительной, то есть ещё проходит проверку.
 
-Согласно описанию, игры Rockstar снова работают после обновления Social Club, включая GTA V и Red Dead Redemption 2. Rocket League запускается в режиме Anti-Cheat, который включён ещё для 26 игр из Epic: разработчики уточняют, что проверили не все.
+Согласно описанию, игры Rockstar снова работают после обновления Social Club, включая GTA V и Red Dead Redemption 2. Rocket League запускается в режиме Anti-Cheat, который включён ещё для 26 игр из Epic: разработчики уточняют, что проверили не все. По данным [gHacks](https://www.ghacks.net/2026/12/26/gamenative-prerelease-anti-cheat-rockstar-games-android/), GameNative предупреждает, что использование режима Anti-Cheat на устройствах, которые игра официально не поддерживает, может привести к блокировке аккаунта.
 
 Proton 11.0-3 теперь используется по умолчанию в новых контейнерах, то есть средах, в которых работают игры. Для уже созданных есть кнопка "Newer components". Масштабирование NeuralScale может использовать NPU на Odin 3, Retroid Pocket Nova и Pocket 6 без прав root.
 

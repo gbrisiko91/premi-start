@@ -20,13 +20,13 @@ Pocket Flip 3は、6インチのAMOLED画面（1080p、120Hz）を備えた折�
 
 コード「FLIP3SAVE$10」を使うと、どのモデルも10ドル引きになる。送料は注文時に計算され、発送は1月下旬に始まる。
 
-予約開始は米国東部時間12月28日20時30分、日本時間では12月29日10時30分だ。この時刻は、RetroidのDiscordでの告知を引用した[Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/)が伝えている。それまでストアには「Sold out」と表示される。
+予約開始は米国東部時間12月28日20時30分、日本時間では12月29日10時30分だ。この時刻は、RetroidのDiscordでの告知を引用した[Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/)が伝えている。12月28日の確認時点では、ストアに「Sold out」と表示されていた。
 
 ## GameNative 1.4.3：AndroidでPCゲームを動かすアプリのテスト版
 
 GameNativeは、Steam、Epic、GOGなどのライブラリにあるWindows用ゲームをAndroidで動かすアプリだ。[12月25日公開の1.4.3](https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.3-prerelease)はプレリリースで、まだテスト段階にある。
 
-リリースノートによると、Social Clubの更新後に動かなくなっていたRockstarのゲームが、GTA VやRed Dead Redemption 2を含めて再び動くようになった。Rocket LeagueはAnti-Cheatモードで動作する。このモードはほかのEpicのゲーム26本でも有効になったが、開発者はすべてをテストしたわけではないと記している。
+リリースノートによると、Social Clubの更新後に動かなくなっていたRockstarのゲームが、GTA VやRed Dead Redemption 2を含めて再び動くようになった。Rocket LeagueはAnti-Cheatモードで動作する。このモードはほかのEpicのゲーム26本でも有効になったが、開発者はすべてをテストしたわけではないと記している。[gHacks](https://www.ghacks.net/2026/12/26/gamenative-prerelease-anti-cheat-rockstar-games-android/)によると、GameNativeはゲームが正式にサポートしていない端末でAnti-Cheatモードを使うと、アカウントが停止される可能性があると警告している。
 
 ゲームを動かす環境である「コンテナ」は、新規作成時の標準がProton 11.0-3になった。既存のコンテナには「Newer components」ボタンが用意されている。アップスケーリング機能のNeuralScaleは、Odin 3、Retroid Pocket Nova、Pocket 6でroot権限なしにNPUを使える。
 

@@ -20,13 +20,13 @@ Listahinnat ovat Yhdysvaltain dollareina:
 
 Koodi FLIP3SAVE$10 alentaa jokaisen version hintaa 10 dollarilla. Toimituskulut lasketaan tilauksen yhteydessä, ja lähetykset alkavat tammikuun lopussa.
 
-Ennakkotilaukset avautuvat 28. joulukuuta klo 20.30 Yhdysvaltain itärannikon aikaa eli 29. joulukuuta klo 3.30 Suomen aikaa. Kellonajan kertoo [Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/), joka viittaa Retroidin Discord-ilmoitukseen. Siihen asti kaupassa lukee "Sold out".
+Ennakkotilaukset avautuvat 28. joulukuuta klo 20.30 Yhdysvaltain itärannikon aikaa eli 29. joulukuuta klo 3.30 Suomen aikaa. Kellonajan kertoo [Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/), joka viittaa Retroidin Discord-ilmoitukseen. Joulukuun 28. päivän tarkistushetkellä kaupassa luki "Sold out".
 
 ## GameNative 1.4.3: PC-pelit Androidilla, testiversiona
 
 GameNative pyörittää Androidilla Windows-pelejä esimerkiksi Steam-, Epic- ja GOG-kirjastoista. [25. joulukuuta julkaistu 1.4.3](https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.3-prerelease) on ennakkoversio eli vielä testausvaiheessa.
 
-Julkaisutietojen mukaan Rockstarin pelit toimivat taas Social Clubin päivityksen jälkeen, mukaan lukien GTA V ja Red Dead Redemption 2. Rocket League toimii Anti-Cheat-tilassa, joka on otettu käyttöön myös 26 muussa Epicin pelissä: kehittäjät huomauttavat, ettei kaikkia ole testattu.
+Julkaisutietojen mukaan Rockstarin pelit toimivat taas Social Clubin päivityksen jälkeen, mukaan lukien GTA V ja Red Dead Redemption 2. Rocket League toimii Anti-Cheat-tilassa, joka on otettu käyttöön myös 26 muussa Epicin pelissä: kehittäjät huomauttavat, ettei kaikkia ole testattu. [gHacksin](https://www.ghacks.net/2026/12/26/gamenative-prerelease-anti-cheat-rockstar-games-android/) mukaan GameNative varoittaa, että Anti-Cheat-tilan käyttäminen laitteella, jota peli ei virallisesti tue, voi johtaa pelitilin sulkemiseen.
 
 Proton 11.0-3 on nyt oletus uusissa säilöissä eli ympäristöissä, joissa pelit pyörivät. Vanhoille säilöille on painike "Newer components". NeuralScale-skaalaus voi käyttää NPU:ta Odin 3:ssa, Retroid Pocket Novassa ja Pocket 6:ssa ilman root-oikeuksia.
 

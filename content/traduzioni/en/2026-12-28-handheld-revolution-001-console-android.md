@@ -20,13 +20,13 @@ List prices are in US dollars:
 
 The code FLIP3SAVE$10 takes $10 off every version. Shipping costs are calculated at checkout, and units start shipping in late January.
 
-Pre-orders open on 28 December at 8:30 PM US Eastern time, which is 01:30 GMT on 29 December. The time comes from [Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/), which cites Retroid's announcement on Discord. Until then the store shows "Sold out".
+Pre-orders open on 28 December at 8:30 PM US Eastern time, which is 01:30 GMT on 29 December. The time comes from [Retro Handhelds](https://retrohandhelds.gg/retroid-pocket-flip-3-pre-orders-open-on-december-28-starting-at-279/), which cites Retroid's announcement on Discord. At the time of our check on 28 December, the store showed "Sold out".
 
 ## GameNative 1.4.3: PC games on Android, in a test version
 
 GameNative runs Windows games from libraries such as Steam, Epic and GOG on Android. [Version 1.4.3 from 25 December](https://github.com/utkarshdalal/GameNative/releases/tag/v1.4.3-prerelease) is a pre-release, so it is still being tested.
 
-According to the notes, Rockstar games work again after a Social Club update, including GTA V and Red Dead Redemption 2. Rocket League runs with Anti-Cheat mode, which is also turned on for another 26 Epic games: the developers specify that they have not tested them all.
+According to the notes, Rockstar games work again after a Social Club update, including GTA V and Red Dead Redemption 2. Rocket League runs with Anti-Cheat mode, which is also turned on for another 26 Epic games: the developers specify that they have not tested them all. As [gHacks](https://www.ghacks.net/2026/12/26/gamenative-prerelease-anti-cheat-rockstar-games-android/) reports, GameNative warns that using Anti-Cheat mode on devices not officially supported by the game may result in an account ban.
 
 Proton 11.0-3 becomes the default for new containers, the environments the games run in. Existing ones get a "Newer components" button. NeuralScale upscaling can use the NPU on the Odin 3, Retroid Pocket Nova and Pocket 6 without root access.
 
