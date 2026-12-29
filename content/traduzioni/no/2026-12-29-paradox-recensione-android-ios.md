@@ -4,8 +4,6 @@ titolo_seo: "Paradox: anmeldelse av puslespillet for Android og iOS"
 sommario: "Paradox er puslespillet fra Skewbit Games som handler om tyngdekraft. Les vår anmeldelse, spilt på iOS, med styrker, svakheter og den endelige karakteren."
 parola_chiave: "paradox anmeldelse"
 slug: "paradox-anmeldelse-android-ios"
-alt_immagine: "Den offisielle logoen til Paradox: en lysende kule mellom to grønne buer"
-crediti_immagine: "Bilde: Skewbit Games, skewbitgames.com"
 ---
 
 *Fra universitetsprosjekt til mobilspill: Skewbit Games byr på et puslespill der det å skifte perspektiv er nøkkelen til å nå målet.*

@@ -4,8 +4,6 @@ titolo_seo: "Paradox-arvostelu: pulmapeli Androidille ja iOS:lle"
 sommario: "Paradox on Skewbit Gamesin painovoimaan perustuva pulmapeli. Lue iOS-laitteella pelattu arvostelumme: vahvuudet, heikkoudet ja lopullinen arvosana."
 parola_chiave: "paradox arvostelu"
 slug: "paradox-arvostelu-android-ios"
-alt_immagine: "Paradoxin virallinen logo: hehkuva pallo kahden vihreän kaaren välissä"
-crediti_immagine: "Kuva: Skewbit Games, skewbitgames.com"
 ---
 
 *Yliopistoprojektista älypuhelinpeliksi: Skewbit Gamesin pulmapelissä näkökulman vaihtaminen on avain tavoitteeseen.*

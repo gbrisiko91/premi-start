@@ -4,8 +4,6 @@ titolo_seo: "Paradox: recension av pusselspelet för Android och iOS"
 sommario: "Paradox är Skewbit Games pusselspel som bygger på gravitation. Läs vår recension, spelad på iOS, med styrkor, svagheter och det slutliga betyget."
 parola_chiave: "paradox recension"
 slug: "paradox-recension-android-ios"
-alt_immagine: "Paradox officiella logotyp: en lysande kula mellan två gröna bågar"
-crediti_immagine: "Bild: Skewbit Games, skewbitgames.com"
 ---
 
 *Från universitetsprojekt till mobilspel: Skewbit Games bjuder på ett pusselspel där det gäller att byta perspektiv för att nå målet.*

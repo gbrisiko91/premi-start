@@ -4,8 +4,6 @@ titolo_seo: "Paradox review: the gravity puzzle game for Android and iOS"
 sommario: "Paradox is Skewbit Games' gravity-based puzzle game. Read our review, played on iOS: its strengths, the soundtrack that let us down and our final score."
 parola_chiave: "paradox review"
 slug: "paradox-review-android-ios"
-alt_immagine: "The official Paradox logo: a glowing sphere between two green arcs"
-crediti_immagine: "Image: Skewbit Games, skewbitgames.com"
 ---
 
 *From a university project to a smartphone video game: Skewbit Games offers a puzzle game in which changing perspective is the key to reaching the goal.*

@@ -4,8 +4,6 @@ titolo_seo: "Paradox: análisis del juego de puzles para Android e iOS"
 sommario: "Paradox es el juego de puzles de Skewbit Games basado en la gravedad. Lee nuestro análisis en iOS, con sus puntos fuertes, sus límites y la nota final."
 parola_chiave: "paradox análisis"
 slug: "paradox-analisis-android-ios"
-alt_immagine: "El logotipo oficial de Paradox: una esfera luminosa entre dos arcos verdes"
-crediti_immagine: "Imagen: Skewbit Games, skewbitgames.com"
 ---
 
 *De un proyecto universitario a un videojuego para smartphones: Skewbit Games propone un juego de puzles en el que cambiar de perspectiva es la clave para alcanzar el objetivo.*

@@ -4,8 +4,6 @@ titolo_seo: "Paradox: рецензия на головоломку для Androi
 sommario: "Paradox от Skewbit Games: головоломка, построенная на гравитации. Читайте нашу рецензию на iOS: сильные стороны, недостатки музыки и итоговая оценка."
 parola_chiave: "paradox рецензия"
 slug: "paradox-obzor-android-ios"
-alt_immagine: "Официальный логотип Paradox: светящийся шар между двумя зелёными дугами"
-crediti_immagine: "Изображение: Skewbit Games, skewbitgames.com"
 ---
 
 *От университетского проекта до игры для смартфонов: Skewbit Games предлагает головоломку, в которой смена взгляда становится ключом к цели.*

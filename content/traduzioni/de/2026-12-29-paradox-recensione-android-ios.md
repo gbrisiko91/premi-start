@@ -4,8 +4,6 @@ titolo_seo: "Paradox im Test: das Puzzlespiel für Android und iOS"
 sommario: "Paradox ist das Schwerkraft-Puzzlespiel von Skewbit Games. Unser Test auf iOS zeigt die Stärken, die Schwäche bei der Musik und die abschließende Wertung."
 parola_chiave: "paradox test"
 slug: "paradox-test-android-ios"
-alt_immagine: "Das offizielle Logo von Paradox: eine leuchtende Kugel zwischen zwei grünen Bögen"
-crediti_immagine: "Bild: Skewbit Games, skewbitgames.com"
 ---
 
 *Vom Universitätsprojekt zum Smartphone-Spiel: Skewbit Games präsentiert ein Puzzlespiel, bei dem ein Perspektivwechsel der Schlüssel zum Ziel ist.*

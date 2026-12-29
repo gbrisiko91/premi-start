@@ -4,8 +4,6 @@ titolo_seo: "Paradoxレビュー：Android・iOS向け重力パズルゲーム"
 sommario: "Skewbit Gamesの重力パズルゲーム「Paradox」をiOSでレビュー。なめらかな操作感という長所、気になった音楽、最終的な評価をまとめて紹介する。"
 parola_chiave: "Paradox レビュー"
 slug: "paradox-review-android-ios"
-alt_immagine: "Paradoxの公式ロゴ。2つの緑の弧の間で光る球"
-crediti_immagine: "画像：Skewbit Games、skewbitgames.com"
 ---
 
 *大学の課題からスマートフォン向けゲームへ。Skewbit Gamesが送り出すのは、視点を変えることがゴールへの鍵となるパズルゲームだ。*
