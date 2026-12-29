@@ -216,4 +216,32 @@
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Dolphin_Emulator_Logo_Refresh.svg/960px-Dolphin_Emulator_Logo_Refresh.svg.png"
     ]
   }
+,
+  {
+    "id": "skewbit-paradox-copertina",
+    "stato": "attiva",
+    "titolare": "Skewbit Games (Antonio Russo)",
+    "evidenza": "registro-privato:L-018 — consenso scritto per immagini, logo e video liberamente su sito e canali social, senza limitazioni; copertina ufficiale indicata, anteprime intese come uso ordinario sul sito e sui social",
+    "data": "2026-12-21",
+    "scadenza": null,
+    "ambiti": [
+      "sito",
+      "anteprime",
+      "social"
+    ],
+    "lingue": [
+      "it",
+      "en",
+      "de",
+      "es",
+      "no",
+      "sv",
+      "fi",
+      "ja",
+      "ru"
+    ],
+    "asset": [
+      "https://skewbitgames.com/paradox/img/og.jpg"
+    ]
+  }
 ]
