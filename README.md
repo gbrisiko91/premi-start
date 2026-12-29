@@ -55,6 +55,8 @@ Strumenti utili: `node strumenti/traduzioni.mjs mancanti` mostra cosa manca; `no
 
 Vedi la sezione 6 di `GUIDA-REDAZIONE.md`. Campi per le immagini: `immagine` e `immagine_riserva` (indirizzo `https://...` oppure un file in `public/`, es. `/img/foto.jpg`), `alt_immagine`, `crediti_immagine`. Campi SEO: `titolo_seo`, `parola_chiave`, `aggiornato`.
 
+Firma: senza indicazioni l'articolo è firmato dall'autore predefinito di `sito.config.mjs` (Gianmarco Buono). Per un altro autore si scrive `autore: agostino-di-carlo` nell'originale italiano, con l'eventuale `supervisione: gianmarco-buono` (riga separata sotto la firma). Gli identificativi ammessi sono quelli dell'elenco `autori` in `sito.config.mjs`; uno sconosciuto ferma la build. Le traduzioni ereditano i due campi.
+
 ## Materiali di terzi esclusi dalla licenza del codice
 
 I file in `public/img/articoli/honeystead/` e `public/media/honeystead/` sono catture e un breve estratto di gameplay di Honeystead, © Marchi Studio, realizzati da Soffia Cartuccia. Accompagnano esclusivamente l'articolo su Honeystead e le sue traduzioni.

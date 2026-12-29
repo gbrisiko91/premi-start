@@ -138,7 +138,9 @@ for (const lingua of Object.keys(LINGUE)) {
     assert.equal(options.length, 4, `Risposte non valide: ${lingua}`);
     assert.equal(new Set(options).size, 4, `Opzioni duplicate: ${lingua}`);
   }
-  const primo = indice.find(a=>a.url && a.url.startsWith('/') && a.url.endsWith('/'));
+  // Controlla la firma predefinita: gli articoli con "autore" esplicito sono verificati in tests/autori.mjs.
+  const firmaEsplicita = (id) => fs.readdirSync("content/articoli").some((f) => f.slice(11) === `${id}.md` && /^autore:/m.test(fs.readFileSync(`content/articoli/${f}`, "utf8")));
+  const primo = indice.find(a=>a.url && a.url.startsWith('/') && a.url.endsWith('/') && !firmaEsplicita(a.id));
   assert.ok(primo, `Nessun articolo disponibile per test redazionali: ${lingua}`);
   const urlArticolo = new URL(primo.url, 'https://soffiacartuccia.it').pathname;
   const paginaArticolo = fs.readFileSync(`dist${urlArticolo}index.html`, "utf8");
