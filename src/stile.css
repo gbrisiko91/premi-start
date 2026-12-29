@@ -378,7 +378,8 @@ main { max-width: 78rem; margin: 0 auto; padding: 0 1rem 5rem; }
 .articolo-firma { font-weight:650; color:var(--testo); }
 .articolo-firma a { color:inherit; text-decoration:underline; text-decoration-color:var(--giallo); text-underline-offset:.2rem; }
 .articolo-verifica { color:var(--giallo); text-underline-offset:.2rem; }
-.articolo-aggiornato { color:var(--tenue); }
+.articolo-supervisione, .articolo-aggiornato { color:var(--tenue); }
+.articolo-supervisione a { color:inherit; text-underline-offset:.2rem; }
 .fonti-testa { display:flex; flex-wrap:wrap; align-items:baseline; gap:.4rem 1rem; justify-content:space-between; margin-bottom:.7rem; }
 .fonti-testa h2 { margin:0; }
 .fonti-contatore { color:var(--tenue); font-size:.82rem; font-weight:600; }

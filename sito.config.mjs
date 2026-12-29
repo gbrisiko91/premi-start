@@ -8,7 +8,13 @@ export default {
   // Per la pagina privacy: nome e cognome (o ragione sociale) di chi gestisce il sito, e un'email di contatto.
   titolare: "Gianmarco Buono",
   // Firma degli articoli e autore nei dati strutturati. Distinto dall’editore (Soffia Cartuccia).
+  // È la firma predefinita: vale per ogni articolo che non indica "autore" nel front matter.
   autore: "Gianmarco Buono",
+  // Persone che possono firmare o supervisionare un articolo: identificativo (usato anche nell'indirizzo del profilo) e nome.
+  autori: {
+    "gianmarco-buono": { nome: "Gianmarco Buono" },
+    "agostino-di-carlo": { nome: "Agostino Di Carlo" },
+  },
   emailContatto: "redazione@soffiacartuccia.it",
   privacyAggiornata: "2026-12-01",
   // Newsletter "Il Soffio della settimana".

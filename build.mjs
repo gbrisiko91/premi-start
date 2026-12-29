@@ -23,6 +23,7 @@ import { QUIZ } from "./quiz.mjs";
 import { QUIZ_ARCHIVIO_LABEL } from "./strumenti/quiz-archivio-label.mjs";
 import { GUIDE_RUBRICHE } from "./strumenti/guide-rubriche.mjs";
 import { META_RUBRICHE } from "./strumenti/meta-rubriche.mjs";
+import { idPredefinito, risolviFirma, erroreFirmaTraduzione, TESTI_AUTORI } from "./strumenti/autori.mjs";
 import { localizzaLinkArticoli } from "./strumenti/localizza-link-articoli.mjs";
 import { strutturaIntervista } from "./strumenti/intervista.mjs";
 import { srcLocale } from "./strumenti/url-immagini.mjs";
@@ -52,6 +53,10 @@ const data = (l, d, tipo) => {
   return formati[k].format(d);
 };
 
+// Autori (sito.config.mjs): la firma predefinita vale per gli articoli senza "autore".
+const AUTORE_PREDEFINITO = idPredefinito(config);
+const nomeAutore = (id) => config.autori[id].nome;
+
 // Percorsi: l'italiano non ha prefisso, le altre lingue sì (/en/, /de/...)
 const pre = (l) => (l === PRINCIPALE ? "" : `/${l}`);
 const P = {
@@ -62,7 +67,7 @@ const P = {
   indie: (l) => `${pre(l)}/indie/`,
   specialeGta6: () => "/speciale-gta-6/",
   recensioni: () => "/recensioni/",
-  autore: (l) => `${pre(l)}/autore/gianmarco-buono/`,
+  autore: (l, id = AUTORE_PREDEFINITO) => `${pre(l)}/autore/${id}/`,
   rss: (l) => `${pre(l)}/rss.xml`,
   quiz: (l) => `${pre(l)}/quiz/`,
   uscite: (l) => `${pre(l)}/${R[l].seg.uscite}/`,
@@ -109,6 +114,8 @@ function leggiOriginali() {
       const slug = file.replace(/\.md$/, "").replace(/^\d{4}-\d{2}-\d{2}-/, "");
       const dataPub = leggiDataFm(d.data);
       if (!d.titolo) errori.push(`${file}: manca "titolo"`);
+      const firma = risolviFirma(d, config);
+      for (const problema of firma.errori) errori.push(`${file}: ${problema}`);
       if (Number.isNaN(dataPub.getTime())) errori.push(`${file}: "data" non valida (usa AAAA-MM-GG)`);
       if (d.categoria && !config.categorie[d.categoria]) {
         errori.push(`${file}: categoria "${d.categoria}" sconosciuta (usa: ${Object.keys(config.categorie).join(", ")})`);
@@ -117,6 +124,8 @@ function leggiOriginali() {
         lingua: PRINCIPALE, file, id: slug, slug,
         titolo: d.titolo || slug,
         sommario: d.sommario || "",
+        autore: firma.autore,
+        supervisione: firma.supervisione,
         data: dataPub,
         categoria: config.categorie[d.categoria] ? d.categoria : "industria",
         tag: Array.isArray(d.tag) ? d.tag : [],
@@ -170,6 +179,8 @@ function leggiTraduzioni(originali) {
       if (aggiornato && (!Number.isFinite(aggiornato.getTime()) || aggiornato < base.data)) {
         throw new Error(`Data aggiornamento non valida: traduzioni/${l}/${file}`);
       }
+      const erroreFirma = erroreFirmaTraduzione(d, base);
+      if (erroreFirma) throw new Error(`Firma non valida: traduzioni/${l}/${file}: ${erroreFirma}`);
       risultato.push({
         ...base,
         lingua: l, file, slug,
@@ -620,6 +631,9 @@ ${boxNewsletter(l)}
   return pagina({ l, percorso: P.home(l), corpo, ticker: articoli.slice(0, 8), alternative, descrizione: DESCRIZIONI_HOME[l] });
 }
 
+// Profili da generare in una lingua: quello predefinito sempre, gli altri solo se hanno almeno un articolo.
+const autoriConProfilo = (lista) => Object.keys(config.autori).filter((id) => id === AUTORE_PREDEFINITO || lista.some((a) => a.autore === id));
+
 function paginaArticolo(a, stessaLingua, versioni) {
   const l = a.lingua;
   const t = T[l];
@@ -652,6 +666,7 @@ function paginaArticolo(a, stessaLingua, versioni) {
   const notaTraduzione = a.originale ? `<p class="nota-traduzione">${t.tradotto(a.originale.url)}</p>` : "";
   const corpoLocalizzato = localizzaLinkArticoli(a.html, l, idDaUrlItaliano, linkTradottiPerLingua[l]);
   const altreLingue = versioni.filter((v) => v.lingua !== l);
+  const supervisoreHaProfilo = Boolean(a.supervisione) && autoriConProfilo(stessaLingua).includes(a.supervisione);
   const editore = { "@type": "Organization", name: config.nome, url: config.url, logo: { "@type": "ImageObject", url: urlAssoluto("/logo.png"), width: 512, height: 512 } };
   const jsonld = [
     {
@@ -661,7 +676,8 @@ function paginaArticolo(a, stessaLingua, versioni) {
       inLanguage: LINGUE[l].intl, articleSection: nomeCat(l, a.categoria),
       keywords: [a.parolaChiave, ...a.tag].filter(Boolean).join(", "),
       ...(a.immagine ? { image: [urlImmagine(a.immagine)] } : {}),
-      author: { "@type": "Person", name: config.autore, url: urlAssoluto(P.autore(l)) },
+      author: { "@type": "Person", name: nomeAutore(a.autore), url: urlAssoluto(P.autore(l, a.autore)) },
+      ...(a.supervisione ? { editor: { "@type": "Person", name: nomeAutore(a.supervisione), ...(supervisoreHaProfilo ? { url: urlAssoluto(P.autore(l, a.supervisione)) } : {}) } } : {}),
       publisher: editore, mainEntityOfPage: { "@type": "WebPage", "@id": urlAssoluto(a.url) },
       ...(a.originale ? { translationOfWork: { "@id": urlAssoluto(a.originale.url) } } : {}),
       ...(a.fonti.length ? { citation: a.fonti.map((f) => f.url) } : {}),
@@ -684,7 +700,8 @@ function paginaArticolo(a, stessaLingua, versioni) {
     <h1>${esc(a.titolo)}</h1>
     ${a.sommario ? `<p class="occhiello">${esc(a.sommario)}</p>` : ""}
     <div class="articolo-trasparenza">
-      <p class="articolo-firma">${esc(u.byline)} <a href="${P.autore(l)}" rel="author">${esc(config.autore)}</a></p>
+      <p class="articolo-firma">${esc(u.byline)} <a href="${P.autore(l, a.autore)}" rel="author">${esc(nomeAutore(a.autore))}</a></p>${a.supervisione ? `
+      <p class="articolo-supervisione">${esc(TESTI_AUTORI[l].supervisione)} ${supervisoreHaProfilo ? `<a href="${P.autore(l, a.supervisione)}">${esc(nomeAutore(a.supervisione))}</a>` : esc(nomeAutore(a.supervisione))}</p>` : ""}
       ${a.aggiornato && a.aggiornato.getTime() > a.data.getTime() ? `<p class="articolo-aggiornato">${esc(u.updatedLabel)} <time datetime="${a.aggiornato.toISOString()}">${data(l,a.aggiornato,"lunga")}</time></p>` : ""}
     </div>
     <div class="eroe-azioni-articolo">${hype(l, a.viralita)}${tastoLike(a)}${a.bozza ? "" : `<button type="button" hidden class="bottone-salva" data-salva-articolo="${esc(a.id)}" data-salva="${esc(u.save)}" data-salvato="${esc(u.saved)}" aria-pressed="false">${esc(u.save)}</button>`}${a.bozza ? "" : `<a class="tasto-vai-condividi" href="#condividi">${icona("condividi")}<span>${esc(t.condividi)}</span></a>`}</div>
@@ -1065,15 +1082,19 @@ ${lista.length
 }
 
 // Profilo autore: solo dati verificabili e articoli effettivamente pubblicati.
-function paginaAutore(l, lista) {
+// La biografia esiste solo per l'autore predefinito; gli altri profili hanno testi neutri (TESTI_AUTORI).
+function paginaAutore(l, lista, id = AUTORE_PREDEFINITO) {
   const u = U[l];
-  const percorso = P.autore(l);
-  const opere = lista.filter((a) => !a.bozza);
+  const predefinito = id === AUTORE_PREDEFINITO;
+  const nome = nomeAutore(id);
+  const percorso = P.autore(l, id);
+  const opere = lista.filter((a) => !a.bozza && a.autore === id);
+  const lingue = CODICI.filter((x) => autoriConProfilo(perLingua[x]).includes(id));
   const datiStrutturati = {
     "@context": "https://schema.org", "@type": "ProfilePage",
     mainEntity: {
       "@type": "Person",
-      name: config.autore,
+      name: nome,
       url: urlAssoluto(percorso),
       worksFor: { "@type": "Organization", name: config.nome, url: config.url },
     },
@@ -1081,12 +1102,12 @@ function paginaAutore(l, lista) {
   const corpo = `<section class="profilo-autore">
     <header class="intestazione-elenco profilo-autore-testa">
       <span class="eyebrow">${esc(u.authorTitle)} / ${esc(config.nome)}</span>
-      <h1>${esc(config.autore)}</h1>
-      <p>${esc(u.authorIntro)}</p>
+      <h1>${esc(nome)}</h1>
+      <p>${esc(predefinito ? u.authorIntro : TESTI_AUTORI[l].intro(nome))}</p>${predefinito ? `
       <div class="profilo-autore-biografia">
         <p>${esc(u.authorBio1)}</p>
         <p>${esc(u.authorBio2)}</p>
-      </div>
+      </div>` : ""}
       <a class="intro-link" href="${urlPaginaFissa(l, "chi-siamo")}">${esc(config.nome)} ↗</a>
     </header>
     <section aria-labelledby="t-autore-articoli">
@@ -1095,7 +1116,7 @@ function paginaAutore(l, lista) {
     </section>
     <script type="application/ld+json">${JSON.stringify(datiStrutturati).replace(/</g, "\\u003c")}</script>
   </section>`;
-  return pagina({ l, titolo: `${config.autore} — ${u.authorTitle}`, titoloSeo: TITOLI_AUTORE_SEO[l] || "", descrizione: META_RUBRICHE[l].author, percorso, corpo, alternative: tuttePerLingua(P.autore) });
+  return pagina({ l, titolo: `${nome} — ${u.authorTitle}`, titoloSeo: predefinito ? TITOLI_AUTORE_SEO[l] || "" : "", descrizione: predefinito ? META_RUBRICHE[l].author : TESTI_AUTORI[l].meta(nome), percorso, corpo, alternative: Object.fromEntries(lingue.map((x) => [x, P.autore(x, id)])) });
 }
 
 // Segnaposto utilizzabili nelle pagine fisse
@@ -1235,7 +1256,7 @@ for (const l of CODICI) {
   scriviPagina(P.quiz(l), paginaQuiz(l));
   scriviPagina(P.uscite(l), paginaUscite(l, lista));
   scriviPagina(P.sondaggio(l), paginaSondaggio(l));
-  scriviPagina(P.autore(l), paginaAutore(l, lista));
+  for (const id of autoriConProfilo(lista)) scriviPagina(P.autore(l, id), paginaAutore(l, lista, id));
   scriviPagina(P.indie(l), paginaElenco({ l, titolo: U[l].indieTitle, descrizione: META_RUBRICHE[l].indie, percorso: P.indie(l), lista: pubblicati(lista).filter(a => a.tag.some(x => String(x).toLowerCase() === "indie")), introduzione: introduzioneIndie(l), alternative: tuttePerLingua(P.indie) }));
   scrivi(`indice-${l}.json`, JSON.stringify(pubblicati(lista).map((a)=>({id:a.id,url:a.url,titolo:a.titolo,sommario:a.sommario,categoria:nomeCat(l,a.categoria),tag:a.tag,data:a.data.toISOString(),dataBreve:data(l,a.data,"breve")}))));
   for (const a of lista) scriviPagina(a.url, paginaArticolo(a, lista, versioniDi(a.id)));
@@ -1287,7 +1308,10 @@ gruppiSitemap.push({ versioni: CODICI.map((l) => ({ lingua: l, url: P.quiz(l) })
 gruppiSitemap.push({ versioni: CODICI.map((l) => ({ lingua: l, url: P.uscite(l) })) });
 gruppiSitemap.push({ versioni: CODICI.map((l) => ({ lingua: l, url: P.sondaggio(l) })) });
 gruppiSitemap.push({ versioni: CODICI.map((l) => ({ lingua: l, url: P.indie(l) })) });
-gruppiSitemap.push({ versioni: CODICI.map((l) => ({ lingua: l, url: P.autore(l) })) });
+for (const id of Object.keys(config.autori)) {
+  const versioni = CODICI.filter((l) => autoriConProfilo(pubblicati(perLingua[l])).includes(id)).map((l) => ({ lingua: l, url: P.autore(l, id) }));
+  if (versioni.length) gruppiSitemap.push({ versioni });
+}
 scriviPagina(P.newsletterGrazie, paginaGrazie());
 scriviPagina(PERCORSO_INSTAGRAM, paginaInstagram(perLingua[PRINCIPALE]));
 scriviPagina(P.newsletterConfermata, paginaConfermata());
