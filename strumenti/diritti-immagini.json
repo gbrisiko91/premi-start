@@ -92,6 +92,25 @@
     ]
   },
   {
+    "id": "skewbit-paradox",
+    "stato": "attiva",
+    "titolare": "Skewbit Games (Antonio Russo)",
+    "evidenza": "registro-privato:L-018",
+    "data": "2026-12-21",
+    "scadenza": null,
+    "ambiti": ["sito", "social"],
+    "lingue": ["it", "en", "de", "es", "no", "sv", "fi", "ja", "ru"],
+    "asset": [
+      "/img/articoli/paradox/paradox-livello-14.webp",
+      "/img/articoli/paradox/paradox-livello-15.webp",
+      "/img/articoli/paradox/paradox-mondo-vortice.webp",
+      "/img/articoli/paradox/paradox-traguardo-precisione.webp",
+      "/img/articoli/paradox/paradox-sfida-del-giorno.webp",
+      "/media/paradox/paradox-livelli-4-6-muto.mp4",
+      "/media/paradox/paradox-livelli-4-6-poster.webp"
+    ]
+  },
+  {
     "id": "marchi-honeystead-documentale",
     "stato": "attiva",
     "titolare": "Davide Marchi / Marchi Studio",

@@ -61,4 +61,6 @@ Firma: senza indicazioni l'articolo è firmato dall'autore predefinito di `sito.
 
 I file in `public/img/articoli/honeystead/` e `public/media/honeystead/` sono catture e un breve estratto di gameplay di Honeystead, © Marchi Studio, realizzati da Soffia Cartuccia. Accompagnano esclusivamente l'articolo su Honeystead e le sue traduzioni.
 
+I file in `public/img/articoli/paradox/` e `public/media/paradox/` sono catture e un breve estratto muto di gameplay di Paradox, sviluppato da Skewbit Games, realizzati da Soffia Cartuccia. Accompagnano esclusivamente l'articolo su Paradox e le sue traduzioni.
+
 Sono esclusi da qualsiasi licenza generale, presente o futura, applicata al codice di questo repository. La loro presenza qui non concede diritti di riutilizzo né di distribuzione separata. L'avviso è ripetuto nel file `NOTICE.txt` di ciascuna cartella.
