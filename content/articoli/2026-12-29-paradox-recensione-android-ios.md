@@ -16,7 +16,7 @@ autorizzazione_immagine: "skewbit-paradox-copertina"
 verifica:
   stato: verificata
   natura: recensione
-  revisione_umana: "Recensione con prova diretta di Agostino Di Carlo su iOS, voto 8/10 e testo italiano approvati da Gianmarco Buono. Dati del gioco confrontati con sito ufficiale, Google Play e App Store il 29/12/2026. Uso di IA generativa per la musica dichiarato dallo sviluppatore. Cinque catture e una clip muta nel corpo; voce skewbit-paradox del registro; copertina ufficiale registrata su main dalla PR #182, voce skewbit-paradox-copertina; consenso L-018 e scelta editoriale confermata. Anteprima approvata da Agostino Di Carlo; merge riservato alla verifica manuale finale."
+  revisione_umana: "Recensione con prova diretta di Agostino Di Carlo su iOS, voto 8/10 e testo italiano approvati da Gianmarco Buono. Dati del gioco confrontati con sito ufficiale, Google Play e App Store il 29/12/2026. Chiarimento dello sviluppatore del 29/12/2026: musica sintetizzata da zero con programma Python sviluppato con assistenza di Claude, senza campioni o brani di terzi; non usati Suno/Udio. Evidenza L-018 aggiornata. Cinque catture e una clip muta nel corpo; voce skewbit-paradox del registro; copertina ufficiale registrata su main dalla PR #182, voce skewbit-paradox-copertina; consenso L-018 e scelta editoriale confermata. Anteprima approvata da Agostino Di Carlo; merge riservato alla verifica manuale finale."
   fonti_primarie: 3
   fonti_indipendenti: 0
   controllata_il: 2026-12-29T15:20+01:00
@@ -117,7 +117,7 @@ Per gli appassionati di rompicapi su smartphone, Paradox rappresenta una propost
 
 Se cerchi un altro puzzle game indipendente per smartphone, leggi anche le nostre [prime impressioni su Glass Atelier: Mahjong](/articoli/glass-atelier-mahjong-android/).
 
-**Nota di trasparenza:** lo sviluppatore ha dichiarato l'utilizzo di intelligenza artificiale generativa per la realizzazione della musica del gioco. La valutazione è stata elaborata in piena indipendenza editoriale.
+**Nota di trasparenza:** secondo Skewbit Games, le musiche sono sintetizzate da zero mediante un programma Python sviluppato con l'assistenza di Claude, senza campioni audio o brani di terzi. Non sono state utilizzate piattaforme come Suno o Udio. La valutazione è stata elaborata in piena indipendenza editoriale.
 
 **Crediti:** Paradox – sviluppato da Skewbit Games (skewbitgames.com).
 
