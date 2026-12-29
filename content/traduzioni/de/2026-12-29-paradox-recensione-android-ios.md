@@ -93,7 +93,7 @@ Für Fans von Rätselspielen auf dem Smartphone ist Paradox ein unabhängiges Sp
 
 Wer ein weiteres unabhängiges Puzzlespiel fürs Smartphone sucht, liest auch unsere [ersten Eindrücke von Glass Atelier: Mahjong](/articoli/glass-atelier-mahjong-android/).
 
-**Transparenzhinweis:** Der Entwickler hat angegeben, für die Musik des Spiels generative künstliche Intelligenz eingesetzt zu haben. Die Bewertung ist in voller redaktioneller Unabhängigkeit entstanden.
+**Transparenzhinweis:** Laut Skewbit Games wird die Musik mit einem Python-Programm, das mit Unterstützung von Claude entwickelt wurde, von Grund auf synthetisiert, ohne Audiosamples oder Musikstücke Dritter. Plattformen wie Suno oder Udio wurden nicht verwendet. Die Bewertung ist in voller redaktioneller Unabhängigkeit entstanden.
 
 **Credits:** Paradox – entwickelt von Skewbit Games (skewbitgames.com).
 
