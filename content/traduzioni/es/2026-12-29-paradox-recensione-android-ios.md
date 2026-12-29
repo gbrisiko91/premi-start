@@ -93,7 +93,7 @@ Para los aficionados a los rompecabezas en el smartphone, Paradox es una propues
 
 Si buscas otro juego de puzles independiente para el smartphone, lee también nuestras [primeras impresiones de Glass Atelier: Mahjong](/articoli/glass-atelier-mahjong-android/).
 
-**Nota de transparencia:** el desarrollador ha declarado el uso de inteligencia artificial generativa para crear la música del juego. La valoración se ha elaborado con plena independencia editorial.
+**Nota de transparencia:** según Skewbit Games, la música se sintetiza desde cero mediante un programa en Python desarrollado con la ayuda de Claude, sin muestras de audio ni piezas de terceros. No se utilizaron plataformas como Suno o Udio. La valoración se ha elaborado con plena independencia editorial.
 
 **Créditos:** Paradox – desarrollado por Skewbit Games (skewbitgames.com).
 
