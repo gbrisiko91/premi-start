@@ -6,7 +6,7 @@ export const ID_GUIDE_GTA6 = Object.freeze([
   "gta-6-vendite-record",
 ]);
 
-export function raccogliSpecialeGta6(articoli, limiteNotizie = 24) {
+export function raccogliSpecialeGta6(articoli, limiteNotizie = 60) {
   if (!Array.isArray(articoli)) throw new TypeError("Elenco articoli non valido");
   const tutti = articoli
     .filter((a) => a && !a.bozza && typeof a.url === "string"
