@@ -93,7 +93,7 @@ Sujuva pelattavuus, intuitiivinen ohjaus ja vain vähän häiritsevä mainonta o
 
 Jos etsit toista itsenäistä pulmapeliä älypuhelimelle, lue myös [ensivaikutelmamme Glass Atelier: Mahjongista](/articoli/glass-atelier-mahjong-android/).
 
-**Avoimuushuomautus:** kehittäjä on ilmoittanut käyttäneensä generatiivista tekoälyä pelin musiikin tekemiseen. Arvio on laadittu täysin toimituksellisesti riippumattomasti.
+**Avoimuushuomautus:** Skewbit Gamesin mukaan musiikki syntetisoidaan alusta asti Clauden avustuksella kehitetyllä Python-ohjelmalla ilman ääninäytteitä tai kolmansien osapuolten kappaleita. Sunon tai Udion kaltaisia alustoja ei käytetty. Arvio on laadittu täysin toimituksellisesti riippumattomasti.
 
 **Tekijätiedot:** Paradox – kehittänyt Skewbit Games (skewbitgames.com).
 
