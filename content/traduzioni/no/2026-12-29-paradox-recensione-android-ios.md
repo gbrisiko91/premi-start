@@ -93,7 +93,7 @@ For dem som liker puslespill på mobilen, er Paradox et uavhengig spill som fort
 
 Er du på jakt etter et annet uavhengig puslespill til mobilen, kan du også lese [førsteinntrykket vårt av Glass Atelier: Mahjong](/articoli/glass-atelier-mahjong-android/).
 
-**Åpenhetsnotat:** Utvikleren har opplyst at generativ kunstig intelligens er brukt til å lage musikken i spillet. Vurderingen er gjort med full redaksjonell uavhengighet.
+**Åpenhetsnotat:** Ifølge Skewbit Games er musikken syntetisert fra bunnen av med et Python-program utviklet med hjelp fra Claude, uten lydsampler eller musikkverk fra tredjeparter. Plattformer som Suno eller Udio ble ikke brukt. Vurderingen er gjort med full redaksjonell uavhengighet.
 
 **Kreditering:** Paradox – utviklet av Skewbit Games (skewbitgames.com).
 
