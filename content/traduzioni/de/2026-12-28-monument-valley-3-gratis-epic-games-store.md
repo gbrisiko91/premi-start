@@ -1,26 +1,16 @@
 ---
-titolo: "Monument Valley 3 ist bis heute 17 Uhr gratis im Epic Games Store"
-titolo_seo: "Monument Valley 3 gratis bei Epic bis 28. Dezember"
-sommario: "Das Rätselspiel von ustwo games gibt es bis heute, 28. Dezember, 17 Uhr gratis im Epic Games Store für PC, samt der Erweiterung The Garden of Life."
+titolo: "Monument Valley 3: Gratisaktion bei Epic beendet"
+titolo_seo: "Monument Valley 3: Gratisaktion bei Epic beendet"
+sommario: "Die PC-Gratisaktion endete am 28. Dezember 2026 um 17 Uhr MEZ (16:00 UTC). Wer das Spiel rechtzeitig abgeholt hat, kann es aus seiner Bibliothek herunterladen."
 parola_chiave: "monument valley 3 gratis epic games"
 slug: "monument-valley-3-gratis-epic-games-store"
 alt_immagine: "Noor steht auf ihrem Segelboot zwischen halb versunkenen Türmen unter einem roten Mond in Monument Valley 3"
 crediti_immagine: "Bild: ustwo games, offizieller Screenshot von der Steam-Seite zu Monument Valley 3"
 ---
 
-**Monument Valley 3** ist das heutige Gratisspiel im **Epic Games Store**. Bis Montag, 28. Dezember 2026, 17 Uhr (MEZ) könnt ihr es kostenlos eurer PC-Bibliothek hinzufügen und behalten.
+**Die PC-Gratisaktion endete am 28. Dezember 2026 um 17 Uhr MEZ (16:00 UTC). Wer das Spiel rechtzeitig abgeholt hat, kann es aus seiner Bibliothek herunterladen.**
 
-Das Angebot gilt für das Hauptspiel für Windows. Bei unserer Prüfung um 8:59 Uhr war es aktiv, mit 100 % Rabatt und dem Ende um 16:00 UTC, also 17 Uhr in Deutschland.
-
-## So holt ihr euch Monument Valley 3 gratis
-
-1. Öffnet die [Seite von Monument Valley 3 im Epic Games Store](https://store.epicgames.com/de/p/monument-valley-3-e8f642).
-2. Meldet euch mit eurem Epic-Games-Konto an.
-3. Klickt auf Holen und bestätigt die Bestellung über null Euro.
-
-Entscheidend ist, wann ihr das Spiel abholt: Herunterladen könnt ihr es auch später. Bedingungen und Verfügbarkeit solltet ihr trotzdem in eurem eigenen Konto und im Store eures Landes prüfen.
-
-Achtet auf die Version: Das Geschenk gilt für PC. Die Android-Seite bei Epic ist davon getrennt und zeigte bei unserer Prüfung weiterhin einen Preis.
+Aktuelle Preise und Angebote: [Epic Games Store](https://store.epicgames.com/de/p/monument-valley-3-e8f642).
 
 ## Was für ein Spiel Monument Valley 3 ist
 
@@ -34,8 +24,4 @@ Die Erweiterung **The Garden of Life** bringt vier weitere Kapitel und ist laut 
 
 Die Texte gibt es auch auf Deutsch, eine Sprachausgabe hat das Spiel nicht. Es genügen Windows 10, ein Intel Core i5, 8 GB RAM, eine GeForce GTX 460 und 1 GB freier Speicher. Die Seite nennt die Einstufung ESRB Everyone.
 
-Zum Vergleich: Im italienischen Steam-Store kostet Monument Valley 3 regulär 13,99 Euro und ist auf 9,09 Euro reduziert.
-
-## Das nächste Gratisspiel bei Epic
-
-Um 17 Uhr macht Monument Valley 3 Platz für ein weiteres geheimes Spiel, dessen Titel Epic nicht verrät. Das gestrige Geschenk war [UNBEATABLE](/articoli/unbeatable-gratis-epic-games-store/).
+Im italienischen Steam-Store lag der Preis bei der Prüfung am 28. Dezember vor Aktionsende bei 13,99 Euro, reduziert auf 9,09 Euro.
