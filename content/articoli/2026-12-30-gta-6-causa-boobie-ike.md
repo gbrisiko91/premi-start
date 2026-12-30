@@ -13,7 +13,7 @@ verifica:
   natura: report
   fonti_primarie: 2
   fonti_indipendenti: 3
-  controllata_il: 2026-12-30T15:05+01:00
+  controllata_il: 2026-12-30T15:00+01:00
   revisione_umana: "Causa in corso tra persone reali: pubblica solo Gianmarco"
   dubbi: []
 fonti:
