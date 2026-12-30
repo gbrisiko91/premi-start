@@ -15,11 +15,15 @@ const TIPI = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "
 const PROD = "https://soffiacartuccia.it";
 const LINGUE = Object.keys(CONSENSO);
 const home = (l) => (l === "it" ? "/" : `/${l}/`);
-// Sostituto del tag Google: scrive i cookie e conta un page_view per ogni «config», come il tag reale.
-const FINTO = `(()=>{const id="G-NEVJW1PHM5";const invia=(a)=>{a=[...a];if(a[0]!=="config"||window["ga-disable-"+id])return;
-document.cookie="_ga=GA1.1.1.1; path=/; domain=.soffiacartuccia.it; max-age=999";document.cookie="_ga_NEVJW1PHM5=GS2.1; path=/; domain=.soffiacartuccia.it; max-age=999";
-fetch("https://region1.google-analytics.com/g/collect?en=page_view&dl="+encodeURIComponent(a[2].page_location)+"&dr="+encodeURIComponent(a[2].page_referrer),{mode:"no-cors"})};
-window.dataLayer.forEach(invia);const p=window.dataLayer.push.bind(window.dataLayer);window.dataLayer.push=(a)=>{invia(a);return p(a)}})()`;
+// Sostituto fedele al tag reale: si avvia da solo con «js», ignora i parametri di «config» e legge solo quelli di «set».
+// Senza cookie_expires usa la durata reale osservata (400 giorni); senza page_location invia l'indirizzo completo.
+const FINTO = `(()=>{const id="G-NEVJW1PHM5";let campi={},inviato=false;const elabora=(a)=>{a=[...a];
+if(a[0]==="set")Object.assign(campi,a[1]);
+if(a[0]!=="js"||inviato||window["ga-disable-"+id])return;inviato=true;
+const durata=campi.cookie_expires||400*86400;
+for(const n of ["_ga","_ga_NEVJW1PHM5"])document.cookie=n+"=GS2.1; path=/; domain=.soffiacartuccia.it; max-age="+durata;
+fetch("https://region1.google-analytics.com/g/collect?en=page_view&dl="+encodeURIComponent(campi.page_location||location.href)+"&dr="+encodeURIComponent(campi.page_referrer??document.referrer)+"&ngs="+(campi.allow_google_signals===false?1:0)+"&npa="+(campi.allow_ad_personalization_signals===false?1:0),{mode:"no-cors"})};
+window.dataLayer.forEach(elabora);const p=window.dataLayer.push.bind(window.dataLayer);window.dataLayer.push=(a)=>{elabora(a);return p(a)}})()`;
 
 let browser;
 test.before(async () => { if (!skip) browser = await pw.chromium.launch({ ...(chrome ? { executablePath: chrome } : {}), args: ["--no-sandbox"] }); });
@@ -72,6 +76,8 @@ for (const [nome, viewport] of [["desktop", { width: 1366, height: 800 }], ["mob
       await pausa(page);
       assert.equal(google.filter((u) => u.pathname === "/gtag/js").length, 1, l);
       assert.equal(viste().length, 1, l);
+      assert.equal(viste()[0].searchParams.get("ngs") + viste()[0].searchParams.get("npa"), "11", `${l}: segnali pubblicitari`);
+      for (const c of (await ctx.cookies()).filter((x) => x.name.startsWith("_ga"))) assert.ok(c.expires - Date.now() / 1000 <= 180 * 86400 + 60, `${l}: ${c.name} dura più di 180 giorni`);
       await page.goto(PROD + home(l));
       await pausa(page);
       assert.equal(await page.locator(RIQUADRO).isVisible(), false, l);

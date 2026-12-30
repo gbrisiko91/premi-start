@@ -60,14 +60,15 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
     window.gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "granted" });
-    window.gtag("set", { allow_google_signals: false, allow_ad_personalization_signals: false });
-    window.gtag("js", new Date());
-    // Un solo «config» per caricamento: è l'unica origine di page_view (nessun contenitore GTM).
-    window.gtag("config", ID, {
-      page_location: indirizzo(), page_referrer: provenienza(),
+    // Tutti i parametri passano da «set»: il tag Google di questa proprietà avvia da sé la misurazione e ignora
+    // i parametri di un «config» scritto nella pagina (verificato sul tag reale il 30/12/2026).
+    window.gtag("set", {
       allow_google_signals: false, allow_ad_personalization_signals: false,
+      page_location: indirizzo(), page_referrer: provenienza(),
       cookie_expires: DURATA_COOKIE, cookie_update: false,
     });
+    window.gtag("js", new Date());
+    window.gtag("config", ID); // un solo page_view per caricamento, nessun contenitore GTM
     const tag = document.createElement("script");
     tag.async = true;
     tag.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ID)}`;

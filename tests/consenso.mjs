@@ -49,6 +49,10 @@ test("riquadro e informativa sono collegati e aggiornati in ogni lingua", () => 
 test("lo script usa un solo config, nessuna funzione pubblicitaria e nessun contenitore GTM", () => {
   const js = fs.readFileSync("public/consenso.js", "utf8");
   assert.equal(js.split('gtag("config"').length, 2);
+  // I parametri vanno in «set»: quelli di «config» vengono ignorati dal tag di questa proprietà.
+  assert.ok(js.includes('gtag("config", ID);'));
+  const impostati = js.slice(js.indexOf('gtag("set", {'), js.indexOf('gtag("js"'));
+  for (const k of ["page_location", "page_referrer", "cookie_expires", "cookie_update: false", "allow_google_signals: false", "allow_ad_personalization_signals: false"]) assert.ok(impostati.includes(k), k);
   assert.doesNotMatch(js, /gtm\.js|GTM-[A-Z0-9]{5,}|user_data"|send_page_view|"granted".*ad_/);
   for (const k of ["ad_storage", "ad_user_data", "ad_personalization"]) assert.ok(js.includes(`${k}: "denied"`), k);
 });
