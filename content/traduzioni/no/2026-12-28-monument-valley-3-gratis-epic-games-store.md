@@ -1,26 +1,16 @@
 ---
-titolo: "Monument Valley 3 er gratis i Epic Games Store til klokken 17 i dag"
-titolo_seo: "Monument Valley 3 gratis hos Epic til 28. desember"
-sommario: "Puslespillet fra ustwo games er gratis til PC i Epic Games Store til klokken 17 i dag, 28. desember. Utvidelsen The Garden of Life er med."
+titolo: "Monument Valley 3: gratistilbudet hos Epic er avsluttet"
+titolo_seo: "Monument Valley 3: gratistilbudet hos Epic er avsluttet"
+sommario: "Gratistilbudet for PC sluttet 28. desember 2026 klokken 17 norsk tid (16:00 UTC). De som hentet spillet i tide, kan laste det ned fra biblioteket sitt."
 parola_chiave: "monument valley 3 gratis epic games"
 slug: "monument-valley-3-gratis-epic-games-store"
 alt_immagine: "Noor står på seilbåten sin mellom halvt sunkne tårn under en rød måne i Monument Valley 3"
 crediti_immagine: "Bilde: ustwo games, offisielt skjermbilde fra Steam-siden til Monument Valley 3"
 ---
 
-**Monument Valley 3** er dagens gratisspill i **Epic Games Store**. Fram til klokken 17 norsk tid mandag 28. desember 2026 kan du legge det til i PC-biblioteket ditt uten å betale, og beholde det.
+**Gratistilbudet for PC sluttet 28. desember 2026 klokken 17 norsk tid (16:00 UTC). De som hentet spillet i tide, kan laste det ned fra biblioteket sitt.**
 
-Tilbudet gjelder grunnspillet for Windows. Da vi sjekket klokken 8:59, var det aktivt, med 100 % rabatt og slutt klokken 16:00 UTC, altså klokken 17 i Norge.
-
-## Slik henter du Monument Valley 3 gratis
-
-1. Åpne [siden til Monument Valley 3 i Epic Games Store](https://store.epicgames.com/no/p/monument-valley-3-e8f642).
-2. Logg inn med Epic Games-kontoen din.
-3. Trykk på Hent og bekreft bestillingen, som koster null kroner.
-
-Det som teller, er når du henter spillet: Du kan laste det ned senere. Sjekk likevel vilkår og tilgjengelighet fra din egen konto, i butikken for landet ditt.
-
-Pass på versjonen: Gaven gjelder PC. Android-siden hos Epic er en egen side og kostet fortsatt penger da vi sjekket.
+Se gjeldende pris og tilbud i [Epic Games Store](https://store.epicgames.com/no/p/monument-valley-3-e8f642).
 
 ## Hva slags spill Monument Valley 3 er
 
@@ -34,8 +24,4 @@ Utvidelsen **The Garden of Life** gir fire kapitler til og er ifølge Epics side
 
 Spillet er ikke oversatt til norsk, men tekstene finnes blant annet på engelsk, svensk og dansk, og det har ikke stemmer. Du trenger Windows 10, en Intel Core i5, 8 GB RAM, et GeForce GTX 460 og 1 GB ledig plass. Siden oppgir aldersmerkingen ESRB Everyone.
 
-Til sammenligning koster Monument Valley 3 13,99 euro i den italienske Steam-butikken, nå satt ned til 9,09 euro.
-
-## Epics neste gratisspill
-
-Klokken 17 gir Monument Valley 3 plass til enda et hemmelig spill, som Epic ikke har røpet navnet på. Gårsdagens gave var [UNBEATABLE](/articoli/unbeatable-gratis-epic-games-store/).
+I den italienske Steam-butikken var prisen ved kontrollen 28. desember før tilbudet utløp 13,99 euro, redusert til 9,09 euro.
