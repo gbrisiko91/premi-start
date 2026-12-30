@@ -56,3 +56,12 @@ test("lo script usa un solo config, nessuna funzione pubblicitaria e nessun cont
   assert.doesNotMatch(js, /gtm\.js|GTM-[A-Z0-9]{5,}|user_data"|send_page_view|"granted".*ad_/);
   for (const k of ["ad_storage", "ad_user_data", "ad_personalization"]) assert.ok(js.includes(`${k}: "denied"`), k);
 });
+
+test("ogni campagna usata nei link del sito è ammessa e nessun valore è fuori formato", () => {
+  const ammesse = new Set(config.analytics.campagne);
+  for (const c of ammesse) assert.match(c, /^[a-z0-9_-]{3,40}$/, c);
+  const usate = new Set();
+  for (const f of pagine) for (const m of fs.readFileSync(f, "utf8").matchAll(/utm_campaign=([^"&#\s]+)/g)) usate.add(decodeURIComponent(m[1]));
+  assert.ok(usate.has("link-in-bio"));
+  for (const c of usate) assert.ok(ammesse.has(c), `Campagna da aggiungere a sito.config.mjs: ${c}`);
+});

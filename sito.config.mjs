@@ -40,7 +40,12 @@ export default {
   // Google Analytics 4 (SC-ANALYTICS-01): caricato solo dopo il consenso e solo sul dominio di "url".
   // Per spegnerlo lascia vuoto "ga4" e aggiorna l'informativa privacy. Non aggiungere il contenitore
   // GTM-P733LMPG: è lo stesso tag Google e conterebbe due volte le visite.
-  analytics: { ga4: "G-NEVJW1PHM5" },
+  analytics: {
+    ga4: "G-NEVJW1PHM5",
+    // Valori di utm_campaign ammessi nelle statistiche: gli altri vengono scartati, così un nome di persona
+    // finito in un link non arriva a Google. Aggiungi qui ogni nuova campagna, in minuscolo e senza nomi di persone.
+    campagne: ["link-in-bio", "missione-5k-2500", "creator_origins_2026", "mondiale_console_3k"],
+  },
   // Codice di verifica di Google Search Console (solo se scegli il metodo "tag HTML"), es. "abc123..."
   googleVerifica: "",
   articoliPerPagina: 12,

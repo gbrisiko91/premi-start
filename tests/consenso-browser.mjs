@@ -150,20 +150,65 @@ test("revoca in una scheda: vale subito nell'altra", { skip, timeout: 60000 }, a
   await ctx.close();
 });
 
-test("indirizzi: solo parametri di campagna, provenienza senza query, 404 senza percorso", { skip, timeout: 60000 }, async () => {
-  const { ctx, page, viste } = await apri();
-  await page.goto(PROD + "/?email=a%40b.it&utm_source=instagram&utm_campaign=a%40b.it&fbclid=1#x");
-  await page.locator('[data-consenso-scelta="si"]').click();
+// Apre un indirizzo con il consenso già dato e restituisce ciò che arriva a Google.
+async function inviato(indirizzo, referer) {
+  const { ctx, page, google, viste } = await apri();
+  await ctx.addInitScript(() => localStorage.setItem("sc-consenso", JSON.stringify({ v: 1, statistiche: true, data: new Date().toISOString() })));
+  if (referer) await ctx.addInitScript((r) => Object.defineProperty(document, "referrer", { get: () => r }), referer);
+  await page.goto(PROD + indirizzo);
   await pausa(page);
-  assert.equal(viste()[0].searchParams.get("dl"), PROD + "/?utm_source=instagram");
-  await page.evaluate(() => { location.href = "/privacy/"; });
-  await page.waitForURL("**/privacy/");
-  await pausa(page);
-  assert.equal(viste()[1].searchParams.get("dr"), PROD + "/");
-  await page.goto(PROD + "/mario.rossi%40example.com");
-  await pausa(page);
-  assert.equal(viste()[2].searchParams.get("dl"), PROD + "/404/");
+  assert.equal(viste().length, 1, indirizzo);
+  const esito = { dl: viste()[0].searchParams.get("dl"), dr: viste()[0].searchParams.get("dr"), tutto: decodeURIComponent(google.map(String).join(" ")) };
   await ctx.close();
+  return esito;
+}
+
+test("dati personali negli indirizzi: nessuno arriva a Google", { skip, timeout: 120000 }, async () => {
+  const PERSONALI = /mario|rossi|bianchi|example|333|RSSMRA|%40|@/i;
+  const casi = [
+    ["/?utm_source=mario-rossi&utm_medium=social&utm_campaign=link-in-bio", "/"],
+    ["/?utm_source=instagram&utm_medium=mario&utm_campaign=mario%20rossi", "/?utm_source=instagram"],
+    ["/?utm_source=instagram&utm_medium=social&utm_campaign=mario-rossi&utm_content=mario_rossi&utm_term=Mario+Rossi&utm_id=3331234567", "/?utm_source=instagram&utm_medium=social"],
+    ["/?utm_source=newsletter&utm_medium=email&utm_campaign=mario.rossi%40example.com", "/?utm_source=newsletter&utm_medium=email"],
+    ["/?utm_source=instagram&utm_content=mario-rossi_storia", "/?utm_source=instagram&utm_content=storia"],
+    ["/?utm_source=instagram&utm_campaign=link-in-bio-mario", "/?utm_source=instagram"],
+    ["/?utm_source=__proto__&utm_medium=constructor", "/"],
+    ["/?nome=Mario&telefono=3331234567&cf=RSSMRA80A01H501U&fbclid=mario&gclid=rossi#mario", "/"],
+    ["/mario.rossi%40example.com/?utm_source=instagram", "/404/"],
+  ];
+  for (const [url, atteso] of casi) {
+    const r = await inviato(url);
+    assert.equal(r.dl, PROD + atteso, url);
+    assert.doesNotMatch(r.tutto, PERSONALI, url);
+  }
+  for (const [ref, atteso] of [
+    ["https://www.example.org/utenti/mario.rossi?email=mario%40example.com#rossi", "https://www.example.org/"],
+    ["https://mario:rossi@forum.test.org:8443/profilo/mario", "https://forum.test.org/"],
+    ["http://192.168.1.20/mario", ""], ["http://pc-mario/", ""], ["file:///C:/Users/Mario/link.html", ""], ["non-valido-mario", ""],
+  ]) {
+    const r = await inviato("/", ref);
+    assert.equal(r.dr, atteso, ref);
+    assert.doesNotMatch(r.tutto.replaceAll("https://www.example.org/", ""), PERSONALI, ref);
+  }
+});
+
+test("attribuzione conservata: Instagram, newsletter, Google e altre fonti", { skip, timeout: 120000 }, async () => {
+  for (const [query, atteso] of [
+    ["?utm_source=instagram&utm_medium=social&utm_campaign=link-in-bio", null],
+    ["?utm_source=instagram&utm_medium=social&utm_campaign=missione-5k-2500", null],
+    ["?utm_source=instagram&utm_medium=social&utm_campaign=creator_origins_2026&utm_content=kcg_storia", "?utm_source=instagram&utm_medium=social&utm_campaign=creator_origins_2026&utm_content=storia"],
+    ["?utm_source=newsletter&utm_medium=email&utm_campaign=creator_origins_2026&utm_content=ep01_newsletter", "?utm_source=newsletter&utm_medium=email&utm_campaign=creator_origins_2026&utm_content=newsletter"],
+    ["?utm_source=ig&utm_medium=social&utm_content=link_in_bio", "?utm_source=instagram&utm_medium=social&utm_content=bio"],
+    ["?utm_source=Google&utm_medium=Organic", "?utm_source=google&utm_medium=organic"],
+    ["?utm_source=chatgpt.com", null],
+    ["?utm_source=collaudo&utm_medium=test", null],
+  ]) assert.equal((await inviato("/" + query)).dl, PROD + "/" + (atteso ?? query), query);
+  for (const [ref, atteso] of [
+    ["https://www.google.com/", "https://www.google.com/"], ["https://www.google.it/search?q=mario+rossi", "https://www.google.it/"],
+    ["https://l.instagram.com/?u=abc&e=mario", "https://l.instagram.com/"], ["https://www.reddit.com/user/mario/", "https://www.reddit.com/"],
+    ["android-app://com.google.android.googlequicksearchbox/https/www.google.com", "android-app://com.google.android.googlequicksearchbox/"],
+    [PROD + "/articoli/x/?a=mario", PROD + "/"],
+  ]) assert.equal((await inviato("/privacy/", ref)).dr, atteso, ref);
 });
 
 test("anteprime Netlify: riquadro sì, tag Google mai", { skip, timeout: 60000 }, async () => {

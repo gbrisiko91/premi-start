@@ -83,5 +83,5 @@ export function renderConsenso(l, urlPrivacy) {
 
 export const renderPreferenze = (l) => `<button type="button" data-consenso-apri hidden>${esc(CONSENSO[l].preferenze)}</button>`;
 
-export const renderScriptConsenso = ({ id, url, errore = false }) =>
-  `<script src="/consenso.js" defer data-ga4="${esc(id)}" data-host="${esc(new URL(url).hostname)}"${errore ? " data-errore" : ""}></script>`;
+export const renderScriptConsenso = ({ id, url, campagne = [], errore = false }) =>
+  `<script src="/consenso.js" defer data-ga4="${esc(id)}" data-host="${esc(new URL(url).hostname)}" data-campagne="${esc(campagne.join(","))}"${errore ? " data-errore" : ""}></script>`;

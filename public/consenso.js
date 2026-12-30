@@ -3,7 +3,8 @@
 // anteprime Netlify e copie locali mostrano il riquadro ma non inviano nulla.
 (() => {
   "use strict";
-  const { ga4: ID, host: HOST, errore } = document.currentScript.dataset;
+  const { ga4: ID, host: HOST, campagne = "", errore } = document.currentScript.dataset;
+  const CAMPAGNE = new Set(campagne.split(",").filter(Boolean));
   const PAGINA_ERRORE = errore !== undefined;
   const CHIAVE = "sc-consenso";
   const VERSIONE = 1; // da aumentare solo se cambiano finalità o fornitori: il consenso va richiesto di nuovo
@@ -40,17 +41,34 @@
     }
   }
 
-  // Solo percorso e campagna: ogni altro parametro dell'indirizzo resta nel browser.
-  function indirizzo() {
-    if (PAGINA_ERRORE) return `${location.origin}/404/`;
+  // Minimizzazione: passano solo valori presenti in elenchi chiusi. Un controllo sul formato non basterebbe,
+  // perché «mario-rossi» è fatto come «link-in-bio». utm_term, utm_id e ogni altro parametro non passano mai.
+  const FONTI = new Set(["instagram", "facebook", "threads", "youtube", "tiktok", "x", "telegram", "whatsapp", "reddit", "discord",
+    "linkedin", "google", "bing", "newsletter", "brevo", "chatgpt.com", "perplexity", "collaudo"]);
+  const SINONIMI = { ig: "instagram", fb: "facebook", twitter: "x" };
+  const MEZZI = new Set(["social", "email", "referral", "organic", "video", "qr", "test"]);
+  const FORMATI = /(?:^|_)(storia|story|carosello|reel|post|bio|newsletter)$/;
+  function campagna() {
+    const p = new URLSearchParams(location.search);
+    const leggiUtm = (nome) => (p.get(`utm_${nome}`) || "").trim().toLowerCase();
     const puliti = new URLSearchParams();
-    for (const [nome, valore] of new URLSearchParams(location.search))
-      if (/^utm_(source|medium|campaign|content|term)$/.test(nome) && /^[\w .+-]{1,80}$/.test(valore)) puliti.set(nome, valore);
-    const query = puliti.toString();
-    return location.origin + location.pathname + (query ? `?${query}` : "");
+    const letta = leggiUtm("source");
+    const fonte = Object.hasOwn(SINONIMI, letta) ? SINONIMI[letta] : letta;
+    if (!FONTI.has(fonte)) return ""; // fonte sconosciuta: l'attribuzione resta affidata al dominio di provenienza
+    puliti.set("utm_source", fonte);
+    if (MEZZI.has(leggiUtm("medium"))) puliti.set("utm_medium", leggiUtm("medium"));
+    if (CAMPAGNE.has(leggiUtm("campaign"))) puliti.set("utm_campaign", leggiUtm("campaign"));
+    const formato = FORMATI.exec(leggiUtm("content"));
+    if (formato) puliti.set("utm_content", formato[1]); // «kcg_storia» diventa «storia»
+    return `?${puliti}`;
   }
+  const indirizzo = () => (PAGINA_ERRORE ? `${location.origin}/404/` : location.origin + location.pathname + campagna());
+  // Solo il dominio: basta a riconoscere Google, Instagram e gli altri siti. Niente percorso, query, credenziali o porta.
   function provenienza() {
-    try { const u = new URL(document.referrer); return u.origin + u.pathname; } catch { return ""; }
+    try {
+      const { protocol, hostname } = new URL(document.referrer);
+      return /^(https?|android-app):$/.test(protocol) && /^(?=.*[a-z])[a-z0-9_-]+(\.[a-z0-9_-]+)+$/i.test(hostname) ? `${protocol}//${hostname}/` : "";
+    } catch { return ""; }
   }
 
   function attiva() {

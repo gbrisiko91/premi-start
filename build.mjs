@@ -473,7 +473,7 @@ ${corpo}
 </dialog>
 <script src="/esperienza.js" defer></script>
 <script src="/navigazione.js" defer></script>
-${CON_ANALYTICS ? renderScriptConsenso({ id: config.analytics.ga4, url: config.url, errore }) : ""}
+${CON_ANALYTICS ? renderScriptConsenso({ id: config.analytics.ga4, url: config.url, campagne: config.analytics.campagne, errore }) : ""}
 ${percorso === "/sfondi/" ? '<script src="/sfondi-contatore.js" defer></script>' : ""}
 <script>document.addEventListener("click",function(e){document.querySelectorAll("details.lingue[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});</script>
 </body>
