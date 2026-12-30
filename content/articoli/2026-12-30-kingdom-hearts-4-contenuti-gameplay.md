@@ -17,7 +17,7 @@ verifica:
   natura: ufficiale
   fonti_primarie: 5
   fonti_indipendenti: 2
-  controllata_il: 2026-12-30T12:30+01:00
+  controllata_il: 2026-12-30T12:10+01:00
   dubbi: []
 fonti:
   - titolo: "Famitsu – Le ambizioni di 182 creatori per il 2027, scheda di Tai Yasue"
