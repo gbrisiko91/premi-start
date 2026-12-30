@@ -16,9 +16,9 @@ El responsable del tratamiento es **{{TITOLARE}}**. Para cualquier pregunta sobr
 
 ## En resumen
 
-- {{NOME_SITO}} **no usa cookies**, ni de perfilado ni estadísticas.
-- No usamos servicios externos de análisis de tráfico ni publicidad. Solo contamos de forma agregada los clics en los tres botones de descarga de fondos, sin cookies ni identificadores de visitantes.
-- No te pedimos registrarte y no recogemos tu nombre, correo ni otros datos personales.
+- {{NOME_SITO}} usa **cookies estadísticas solo si las aceptas**; no usa cookies de perfilado.
+- Para las estadísticas, con tu consentimiento, usamos Google Analytics 4. No mostramos publicidad. También contamos de forma agregada los clics en los botones de descarga de fondos, sin cookies ni identificadores de visitantes.
+- No te pedimos registrarte ni te solicitamos tu nombre o correo.
 - Las fuentes tipográficas están alojadas en nuestro propio sitio: tu visita no se comunica a Google Fonts.
 
 ## Datos recogidos durante la navegación
@@ -28,6 +28,20 @@ El sitio está alojado en **Netlify, Inc.**, que para prestar el servicio regist
 **Recuento de clics en los fondos.** Al pulsar **Descargar** en la página de fondos, una función de Netlify recibe únicamente el identificador del fondo elegido. Guardamos la fecha (zona horaria de Roma) y un código aleatorio distinto por clic, no por persona. Nuestro registro de recuento no almacena direcciones IP, datos del navegador, cookies ni identificadores de visitantes. Las cifras agregadas por fondo y día no representan usuarios únicos ni confirman que una descarga se haya completado. Conservamos estos registros mientras sirvan para evaluar los regalos de la comunidad. Los registros técnicos de Netlify descritos arriba son independientes.
 
 La base jurídica es nuestro interés legítimo en ofrecer el sitio de forma segura (art. 6.1.f del RGPD).
+
+## Estadísticas de navegación (Google Analytics 4)
+
+Solo si pulsas **Aceptar** en el aviso de cookies, el sitio carga Google Analytics 4, un servicio de **Google Ireland Limited**, que trata los datos por nuestra cuenta como encargado del tratamiento. Antes de tu consentimiento, y si lo rechazas, el servicio no se carga y no recibe nada.
+
+**Para qué sirve.** Para saber qué páginas se leen, en qué idiomas y desde qué sitios o campañas llegan los lectores. La base jurídica es tu consentimiento (art. 6.1.a del RGPD y art. 122 del Código de privacidad italiano).
+
+**Qué datos.** Un identificador aleatorio del navegador, las páginas visitadas y la duración de la visita, el sitio de procedencia, el tipo de dispositivo y navegador, el idioma y la zona geográfica aproximada. Google obtiene la zona a partir de la dirección IP y declara que no conserva la IP de los usuarios de la UE. No enviamos nombres ni correos, y eliminamos de la dirección de las páginas los parámetros ajenos a las campañas. No usamos funciones publicitarias, remarketing ni Google Signals.
+
+**Cookies y memoria del navegador.** Las cookies `_ga` y `_ga_NEVJW1PHM5` distinguen navegadores y sesiones y duran como máximo 180 días. Tu elección se guarda en *localStorage* con el nombre `sc-consenso`: es válida durante 6 meses y después volvemos a preguntarte.
+
+**Conservación y transferencias.** Los datos de cada navegador se conservan como máximo 14 meses; los informes agregados pueden seguir disponibles más tiempo. Google también puede tratar datos en Estados Unidos en virtud del Marco de Privacidad de Datos UE-EE. UU. Más información en la [política de privacidad de Google](https://policies.google.com/privacy).
+
+**Cómo cambiar de opinión.** Pulsa **Revisar tus opciones de cookies** al final de cualquier página. Si rechazas, los envíos se detienen de inmediato y se borran las cookies estadísticas. La retirada no afecta a los tratamientos ya realizados.
 
 ## El botón "Me gusta"
 

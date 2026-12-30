@@ -16,9 +16,9 @@ Verantwortlicher für die Datenverarbeitung ist **{{TITOLARE}}**. Bei Fragen zum
 
 ## Kurz gesagt
 
-- {{NOME_SITO}} **verwendet keine Cookies**, weder für Profiling noch für Statistiken.
-- Wir nutzen keine externen Analyse-Tools und keine Werbung. Wir zählen ausschließlich die aggregierten Klicks auf die drei Hintergrundbild-Downloads, ohne Cookies oder Besucherkennungen.
-- Wir verlangen keine Registrierung und erheben weder Namen noch E-Mail-Adresse noch andere personenbezogene Daten.
+- {{NOME_SITO}} verwendet **Statistik-Cookies nur, wenn du sie akzeptierst**; Profiling-Cookies verwenden wir nicht.
+- Für Statistiken nutzen wir mit deiner Einwilligung Google Analytics 4. Wir schalten keine Werbung. Außerdem zählen wir zusammengefasst die Klicks auf die Hintergrundbild-Downloads, ohne Cookies oder Besucherkennungen.
+- Wir verlangen keine Registrierung und fragen dich weder nach deinem Namen noch nach deiner E-Mail-Adresse.
 - Die Schriftarten liegen direkt auf unserer Seite: Dein Besuch wird nicht an Google Fonts übermittelt.
 
 ## Beim Surfen erhobene Daten
@@ -28,6 +28,20 @@ Die Seite wird von **Netlify, Inc.** gehostet, das für den Betrieb automatisch 
 **Klickzählung für Hintergrundbilder.** Beim Klick auf **Herunterladen** erhält eine Netlify-Funktion nur die Kennung des ausgewählten Hintergrundbilds. Wir speichern das Datum (Zeitzone Rom) und einen zufälligen Code pro Klick, nicht pro Person. Unser Zählspeicher enthält weder IP-Adressen noch Browserdaten, Cookies oder Besucherkennungen. Die Zahlen sind nur aggregierte Klicks pro Bild und Tag; sie zeigen keine einzelnen Personen und bestätigen keinen abgeschlossenen Download. Die Einträge bleiben gespeichert, solange sie für die Auswertung der Community-Geschenke benötigt werden. Die oben erläuterten technischen Netlify-Protokolle sind davon unabhängig.
 
 Rechtsgrundlage ist unser berechtigtes Interesse, die Seite sicher bereitzustellen (Art. 6 Abs. 1 lit. f DSGVO).
+
+## Besuchsstatistik (Google Analytics 4)
+
+Nur wenn du im Cookie-Fenster auf **Akzeptieren** klickst, lädt die Seite Google Analytics 4 von **Google Ireland Limited**, das die Daten in unserem Auftrag als Auftragsverarbeiter verarbeitet. Vor deiner Einwilligung und bei Ablehnung wird der Dienst nicht geladen und erhält keine Daten.
+
+**Zweck.** Wir möchten wissen, welche Seiten in welchen Sprachen gelesen werden und über welche Websites oder Kampagnen die Leser kommen. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und Art. 122 des italienischen Datenschutzgesetzbuchs).
+
+**Welche Daten.** Eine zufällige Browserkennung, die besuchten Seiten und die Besuchsdauer, die verweisende Website, Geräte- und Browsertyp, Sprache und ungefähre geografische Region. Google leitet die Region aus der IP-Adresse ab und erklärt, IP-Adressen von Nutzern in der EU nicht zu speichern. Wir übermitteln weder Namen noch E-Mail-Adressen und entfernen aus den Seitenadressen alle Parameter, die nicht zu Kampagnen gehören. Werbefunktionen, Remarketing und Google Signals nutzen wir nicht.
+
+**Cookies und Browserspeicher.** Die Cookies `_ga` und `_ga_NEVJW1PHM5` unterscheiden Browser und Sitzungen und sind höchstens 180 Tage gültig. Deine Auswahl wird unter dem Namen `sc-consenso` in *localStorage* gespeichert: Sie gilt 6 Monate, danach fragen wir erneut.
+
+**Speicherdauer und Übermittlung.** Daten zu einzelnen Browsern werden höchstens 14 Monate aufbewahrt; zusammengefasste Berichte können länger verfügbar bleiben. Google kann Daten auch in den USA auf Grundlage des EU-US Data Privacy Framework verarbeiten. Mehr dazu in der [Datenschutzerklärung von Google](https://policies.google.com/privacy).
+
+**Auswahl ändern.** Klicke unten auf einer beliebigen Seite auf **Cookie-Auswahl überprüfen**. Wenn du ablehnst, endet die Übermittlung sofort und die Statistik-Cookies werden gelöscht. Der Widerruf berührt die bereits erfolgte Verarbeitung nicht.
 
 ## Der „Gefällt mir“-Button
 

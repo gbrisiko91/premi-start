@@ -16,9 +16,9 @@ Rekisterinpitäjä on **{{TITOLARE}}**. Tietosuojaa koskevissa kysymyksissä voi
 
 ## Lyhyesti
 
-- {{NOME_SITO}} **ei käytä evästeitä** profilointiin eikä tilastointiin.
-- Emme käytä ulkoisia analytiikkapalveluja emmekä mainontaa. Laskemme vain kolmen taustakuvan latauspainikkeiden yhteenlasketut klikkaukset ilman evästeitä tai kävijätunnisteita.
-- Emme pyydä sinua rekisteröitymään emmekä kerää nimeäsi, sähköpostiasi tai muita henkilötietoja.
+- {{NOME_SITO}} käyttää **tilastoevästeitä vain, jos hyväksyt ne**; profilointievästeitä emme käytä.
+- Tilastointiin käytämme suostumuksellasi Google Analytics 4 -palvelua. Emme näytä mainoksia. Laskemme myös taustakuvien latauspainikkeiden yhteenlasketut klikkaukset ilman evästeitä tai kävijätunnisteita.
+- Emme pyydä sinua rekisteröitymään emmekä kysy nimeäsi tai sähköpostiasi.
 - Fontit ovat omalla sivustollamme: käyntiäsi ei välitetä Google Fontsille.
 
 ## Selatessa kerättävät tiedot
@@ -28,6 +28,20 @@ Sivuston palvelinympäristön tarjoaa **Netlify, Inc.**, joka palvelun toimimise
 **Taustakuvien klikkausten laskenta.** Kun painat **Lataa** taustakuvasivulla, Netlify-toiminto saa vain valitun taustakuvan tunnisteen. Tallennamme päivämäärän (Rooman aikavyöhyke) ja uuden satunnaisen koodin joka klikkaukselle, emme henkilölle. Laskentatietokanta ei tallenna IP-osoitteita, selaintietoja, evästeitä tai kävijätunnisteita. Päivä- ja kuvakohtaiset kokonaismäärät eivät tarkoita yksilöllisiä kävijöitä eivätkä vahvista latauksen valmistumista. Tietoja säilytetään niin kauan kuin niitä tarvitaan yhteisöpalkintojen arviointiin. Netlifyn yllä kuvatut tekniset lokit ovat erillisiä.
 
 Käsittelyn oikeusperuste on oikeutettu etumme tarjota sivusto turvallisesti (GDPR 6 artiklan 1 kohdan f alakohta).
+
+## Käyntitilastot (Google Analytics 4)
+
+Sivusto lataa Google Analytics 4 -palvelun vain, jos painat evästeikkunassa **Hyväksy**. Palvelun tarjoaa **Google Ireland Limited**, joka käsittelee tietoja puolestamme henkilötietojen käsittelijänä. Ennen suostumusta ja sen epäämisen jälkeen palvelua ei ladata eikä sille lähetetä mitään.
+
+**Tarkoitus.** Haluamme tietää, mitä sivuja luetaan, millä kielillä ja miltä sivustoilta tai mistä kampanjoista lukijat tulevat. Oikeusperuste on suostumuksesi (GDPR 6 artiklan 1 kohdan a alakohta ja Italian tietosuojalain 122 artikla).
+
+**Mitä tietoja.** Satunnainen selaintunniste, vieraillut sivut ja käynnin kesto, viittaava sivusto, laitteen ja selaimen tyyppi, kieli ja likimääräinen maantieteellinen alue. Google päättelee alueen IP-osoitteesta ja ilmoittaa, ettei se säilytä EU:n käyttäjien IP-osoitteita. Emme lähetä nimiä tai sähköpostiosoitteita, ja poistamme sivujen osoitteista muut kuin kampanjoihin liittyvät parametrit. Emme käytä mainosominaisuuksia, uudelleenmarkkinointia emmekä Google Signals -toimintoa.
+
+**Evästeet ja selaimen muisti.** Evästeet `_ga` ja `_ga_NEVJW1PHM5` erottavat selaimet ja istunnot toisistaan ja ovat voimassa enintään 180 päivää. Valintasi tallennetaan *localStorage*-muistiin nimellä `sc-consenso`: se on voimassa 6 kuukautta, minkä jälkeen kysymme uudelleen.
+
+**Säilytys ja siirrot.** Yksittäisiin selaimiin liittyviä tietoja säilytetään enintään 14 kuukautta; koostetut raportit voivat olla saatavilla pidempään. Google voi käsitellä tietoja myös Yhdysvalloissa EU:n ja Yhdysvaltojen Data Privacy Framework -järjestelyn nojalla. Lisätietoja on [Googlen tietosuojakäytännössä](https://policies.google.com/privacy).
+
+**Mielen muuttaminen.** Paina minkä tahansa sivun alareunassa **Tarkista evästevalintasi**. Jos hylkäät tilastot, lähetys loppuu heti ja tilastoevästeet poistetaan. Peruuttaminen ei vaikuta jo tehtyyn käsittelyyn.
 
 ## ”Tykkää”-painike
 

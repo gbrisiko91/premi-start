@@ -16,7 +16,7 @@ export default {
     "agostino-di-carlo": { nome: "Agostino Di Carlo" },
   },
   emailContatto: "redazione@soffiacartuccia.it",
-  privacyAggiornata: "2026-12-01",
+  privacyAggiornata: "2026-12-30",
   // Newsletter "Il Soffio della settimana".
   // Se "azione" è vuoto, le iscrizioni arrivano nel pannello di Netlify (Forms → newsletter).
   // Se usi un servizio di newsletter (es. Brevo), incolla qui l'indirizzo del suo modulo di iscrizione
@@ -37,6 +37,10 @@ export default {
     rispondiA: "redazione@soffiacartuccia.it", // indirizzo a cui arrivano le risposte alla newsletter
     brevo: { lista: 3, modello: 2, confermata: "https://soffiacartuccia.it/newsletter/confermata/" },
   },
+  // Google Analytics 4 (SC-ANALYTICS-01): caricato solo dopo il consenso e solo sul dominio di "url".
+  // Per spegnerlo lascia vuoto "ga4" e aggiorna l'informativa privacy. Non aggiungere il contenitore
+  // GTM-P733LMPG: è lo stesso tag Google e conterebbe due volte le visite.
+  analytics: { ga4: "G-NEVJW1PHM5" },
   // Codice di verifica di Google Search Console (solo se scegli il metodo "tag HTML"), es. "abc123..."
   googleVerifica: "",
   articoliPerPagina: 12,

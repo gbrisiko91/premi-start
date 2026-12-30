@@ -1,0 +1,118 @@
+// SC-ANALYTICS-01: consenso e Google Analytics 4.
+// Nessuna richiesta a Google e nessun cookie prima di «Accetta». Il tag parte solo sul dominio di produzione:
+// anteprime Netlify e copie locali mostrano il riquadro ma non inviano nulla.
+(() => {
+  "use strict";
+  const { ga4: ID, host: HOST, errore } = document.currentScript.dataset;
+  const PAGINA_ERRORE = errore !== undefined;
+  const CHIAVE = "sc-consenso";
+  const VERSIONE = 1; // da aumentare solo se cambiano finalità o fornitori: il consenso va richiesto di nuovo
+  const MESI = 6; // Linee guida del Garante 10/6/2021: non riproporre la richiesta prima di 6 mesi
+  const DURATA_COOKIE = 180 * 24 * 60 * 60;
+  const riquadro = document.querySelector("[data-consenso]");
+  const apri = document.querySelector("[data-consenso-apri]");
+  if (!riquadro || !apri || !ID) return;
+  const chiudi = riquadro.querySelector("[data-consenso-chiudi]");
+  const stato = riquadro.querySelector("[data-consenso-stato]");
+  let memoria = null; // scelta valida per questa pagina se localStorage non è disponibile
+  let caricato = false;
+
+  function leggi() {
+    let voce = memoria;
+    try { voce = JSON.parse(localStorage.getItem(CHIAVE)) || memoria; } catch { /* memoria non disponibile o dato non valido */ }
+    if (!voce || voce.v !== VERSIONE || typeof voce.statistiche !== "boolean") return null;
+    const data = new Date(voce.data);
+    const scadenza = new Date(data);
+    scadenza.setMonth(scadenza.getMonth() + MESI);
+    return data <= new Date() && new Date() < scadenza ? voce.statistiche : null;
+  }
+  function scrivi(statistiche) {
+    memoria = { v: VERSIONE, statistiche, data: new Date().toISOString() };
+    try { localStorage.setItem(CHIAVE, JSON.stringify(memoria)); } catch { /* vale solo per questa pagina */ }
+  }
+
+  function cancellaCookie() {
+    for (const voce of document.cookie.split(";")) {
+      const nome = voce.split("=")[0].trim();
+      if (!/^_ga(_|$)/.test(nome)) continue;
+      for (const dominio of ["", `; domain=${location.hostname}`, `; domain=.${location.hostname}`])
+        document.cookie = `${nome}=; Max-Age=0; path=/${dominio}`;
+    }
+  }
+
+  // Solo percorso e campagna: ogni altro parametro dell'indirizzo resta nel browser.
+  function indirizzo() {
+    if (PAGINA_ERRORE) return `${location.origin}/404/`;
+    const puliti = new URLSearchParams();
+    for (const [nome, valore] of new URLSearchParams(location.search))
+      if (/^utm_(source|medium|campaign|content|term)$/.test(nome) && /^[\w .+-]{1,80}$/.test(valore)) puliti.set(nome, valore);
+    const query = puliti.toString();
+    return location.origin + location.pathname + (query ? `?${query}` : "");
+  }
+  function provenienza() {
+    try { const u = new URL(document.referrer); return u.origin + u.pathname; } catch { return ""; }
+  }
+
+  function attiva() {
+    window[`ga-disable-${ID}`] = false;
+    if (caricato || location.hostname !== HOST) return;
+    caricato = true;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { window.dataLayer.push(arguments); };
+    window.gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "granted" });
+    window.gtag("set", { allow_google_signals: false, allow_ad_personalization_signals: false });
+    window.gtag("js", new Date());
+    // Un solo «config» per caricamento: è l'unica origine di page_view (nessun contenitore GTM).
+    window.gtag("config", ID, {
+      page_location: indirizzo(), page_referrer: provenienza(),
+      allow_google_signals: false, allow_ad_personalization_signals: false,
+      cookie_expires: DURATA_COOKIE, cookie_update: false,
+    });
+    const tag = document.createElement("script");
+    tag.async = true;
+    tag.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ID)}`;
+    document.head.append(tag);
+  }
+  function disattiva() {
+    window[`ga-disable-${ID}`] = true; // prima il blocco, poi la pulizia: il tag non può riscrivere i cookie
+    cancellaCookie();
+  }
+
+  function mostra(daPreferenze) {
+    const scelta = leggi();
+    const etichetta = scelta === null ? chiudi.dataset.prima : chiudi.dataset.poi;
+    chiudi.setAttribute("aria-label", etichetta);
+    stato.hidden = scelta === null;
+    if (scelta !== null) stato.textContent = scelta ? stato.dataset.si : stato.dataset.no;
+    riquadro.hidden = false;
+    if (daPreferenze) riquadro.focus();
+  }
+  function nascondi() {
+    const fuoco = riquadro.contains(document.activeElement);
+    riquadro.hidden = true;
+    if (fuoco) apri.focus({ preventScroll: true });
+  }
+  function applica() {
+    const scelta = leggi();
+    if (scelta === true) attiva(); else disattiva();
+    return scelta;
+  }
+  function scegli(statistiche) {
+    scrivi(statistiche);
+    applica();
+    nascondi();
+  }
+
+  for (const b of riquadro.querySelectorAll("[data-consenso-scelta]"))
+    b.addEventListener("click", () => scegli(b.dataset.consensoScelta === "si"));
+  // La X mantiene l'impostazione predefinita (nessun cookie statistico) o, se si riapre il riquadro, la scelta già fatta.
+  chiudi.addEventListener("click", () => { if (leggi() === null) scegli(false); else nascondi(); });
+  apri.hidden = false;
+  apri.addEventListener("click", () => mostra(true));
+
+  // Una revoca vale subito anche nelle altre schede e nelle pagine riprese con «Indietro».
+  const allinea = () => { if (applica() === null) mostra(false); else if (!riquadro.contains(document.activeElement)) riquadro.hidden = true; };
+  window.addEventListener("storage", (e) => { if (e.key === CHIAVE || e.key === null) { memoria = null; allinea(); } });
+  window.addEventListener("pageshow", (e) => { if (e.persisted) allinea(); });
+  allinea();
+})();

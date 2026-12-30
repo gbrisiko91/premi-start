@@ -16,9 +16,9 @@ Personuppgiftsansvarig är **{{TITOLARE}}**. Har du frågor om integritet kan du
 
 ## I korthet
 
-- {{NOME_SITO}} **använder inga kakor (cookies)**, varken för profilering eller statistik.
-- Vi använder inga externa trafikanalysverktyg och ingen reklam. Vi räknar endast sammanlagda klick på de tre knapparna för att ladda ned bakgrundsbilder, utan cookies eller besökaridentifierare.
-- Vi ber dig inte registrera dig och samlar inte in namn, e-post eller andra personuppgifter.
+- {{NOME_SITO}} använder **statistikkakor bara om du godkänner dem**; vi använder inga kakor (cookies) för profilering.
+- För statistik använder vi Google Analytics 4, med ditt samtycke. Vi visar ingen reklam. Vi räknar också sammanlagda klick på knapparna för att ladda ned bakgrundsbilder, utan kakor eller besökaridentifierare.
+- Vi ber dig inte registrera dig och frågar inte efter namn eller e-post.
 - Typsnitten ligger på vår egen sajt: ditt besök delas inte med Google Fonts.
 
 ## Uppgifter som samlas in när du surfar
@@ -28,6 +28,20 @@ Sajten drivs av **Netlify, Inc.**, som för att kunna leverera tjänsten automat
 **Klickräkning för bakgrundsbilder.** När du trycker på **Ladda ned** på bakgrundsbildssidan får en Netlify-funktion endast ID:t för vald bild. Vi lagrar datumet (romersk tidszon) och en slumpmässig kod för varje klick, inte för varje person. Vårt räknelager sparar inte IP-adresser, webbläsaruppgifter, cookies eller besökaridentifierare. Siffrorna är sammanlagda klick per bild och dag, inte unika personer eller bekräftade nedladdningar. Uppgifterna sparas så länge de behövs för att utvärdera community-belöningar. Netlifys tekniska begärandeloggar ovan är separata.
 
 Den rättsliga grunden är vårt berättigade intresse av att tillhandahålla sajten på ett säkert sätt (artikel 6.1 f i GDPR).
+
+## Besöksstatistik (Google Analytics 4)
+
+Bara om du trycker på **Godkänn** i kakrutan laddar sajten Google Analytics 4 från **Google Ireland Limited**, som behandlar uppgifterna för vår räkning som personuppgiftsbiträde. Innan du samtycker, och om du nekar, laddas tjänsten inte och tar inte emot något.
+
+**Ändamål.** Att veta vilka sidor som läses, på vilka språk och från vilka sajter eller kampanjer läsarna kommer. Den rättsliga grunden är ditt samtycke (artikel 6.1 a i GDPR och artikel 122 i den italienska integritetslagen).
+
+**Vilka uppgifter.** En slumpmässig webbläsaridentifierare, besökta sidor och besökets längd, hänvisande sajt, typ av enhet och webbläsare, språk och ungefärligt geografiskt område. Google härleder området från IP-adressen och uppger att IP-adresser från användare i EU inte sparas. Vi skickar inte namn eller e-post och tar bort parametrar som inte rör kampanjer från sidadresserna. Vi använder inte annonsfunktioner, remarketing eller Google Signals.
+
+**Kakor och webbläsarens lagring.** Kakorna `_ga` och `_ga_NEVJW1PHM5` skiljer mellan webbläsare och sessioner och gäller i högst 180 dagar. Ditt val sparas i *localStorage* under namnet `sc-consenso`: det gäller i 6 månader, sedan frågar vi igen.
+
+**Lagringstid och överföring.** Uppgifter om enskilda webbläsare sparas i högst 14 månader; sammanställda rapporter kan finnas kvar längre. Google kan även behandla uppgifter i USA med stöd av EU-US Data Privacy Framework. Mer information finns i [Googles integritetspolicy](https://policies.google.com/privacy).
+
+**Ändra dig.** Tryck på **Se över dina val för kakor** längst ned på valfri sida. Om du nekar upphör sändningen genast och statistikkakorna raderas. Återkallelsen påverkar inte behandling som redan har utförts.
 
 ## Knappen ”Gilla”
 

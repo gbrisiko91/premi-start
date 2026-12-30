@@ -1,0 +1,54 @@
+// SC-ANALYTICS-01: controlli statici sulla build (nessuna richiesta a Google senza consenso, nove lingue).
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import matter from "gray-matter";
+import config from "../sito.config.mjs";
+import { LINGUE } from "../lingue.mjs";
+import { CONSENSO, idGa4Valido } from "../strumenti/consenso.mjs";
+
+const CODICI = Object.keys(LINGUE);
+const pagine = fs.readdirSync("dist", { recursive: true }).filter((f) => f.endsWith(".html")).map((f) => path.join("dist", f));
+const privacy = (l) => {
+  const { slug } = matter(fs.readFileSync(`content/pagine/${l}/privacy.md`, "utf8")).data;
+  return { url: `/${l === "it" ? "" : `${l}/`}${slug}/`, html: fs.readFileSync(`dist/${l === "it" ? "" : `${l}/`}${slug}/index.html`, "utf8") };
+};
+
+test("l'ID GA4 è valido e i testi del consenso sono completi in nove lingue", () => {
+  assert.ok(idGa4Valido(config.analytics.ga4));
+  for (const id of ["", undefined, "GTM-P733LMPG", 'G-A"B', "UA-1234-1"]) assert.equal(idGa4Valido(id), false);
+  assert.deepEqual(Object.keys(CONSENSO).sort(), [...CODICI].sort());
+  for (const l of CODICI) for (const k of Object.keys(CONSENSO.it)) assert.ok(CONSENSO[l][k]?.trim(), `${l}.${k}`);
+});
+
+test("ogni pagina ha un solo riquadro nascosto, una voce nel piede, uno script e nessun tag Google", () => {
+  assert.ok(pagine.length > 1000);
+  for (const f of pagine) {
+    const html = fs.readFileSync(f, "utf8");
+    assert.equal(html.split(" data-consenso ").length, 2, f);
+    assert.match(html, /<section class="consenso"[^>]* hidden>/, f);
+    assert.equal(html.split("data-consenso-apri").length, 2, f);
+    assert.equal(html.split('src="/consenso.js"').length, 2, f);
+    assert.doesNotMatch(html, /googletagmanager|google-analytics\.com|GTM-[A-Z0-9]{5,}/, f);
+    assert.equal(/ data-errore><\/script>/.test(html), f.endsWith("404.html"), f);
+  }
+});
+
+test("riquadro e informativa sono collegati e aggiornati in ogni lingua", () => {
+  for (const l of CODICI) {
+    const { url, html } = privacy(l);
+    const riquadro = html.slice(html.indexOf('<section class="consenso"'), html.indexOf("</section>", html.indexOf('<section class="consenso"')));
+    assert.ok(riquadro.includes(`href="${url}"`), l);
+    for (const atteso of ["Google Analytics 4", "Google Ireland Limited", "_ga_NEVJW1PHM5", "sc-consenso", "180", "14"]) assert.ok(html.includes(atteso), `${l}: ${atteso}`);
+    // I nomi dei pulsanti citati nell'informativa sono quelli veri.
+    for (const k of ["accetta", "preferenze"]) assert.ok(html.includes(`<strong>${CONSENSO[l][k]}</strong>`), `${l}: ${k}`);
+  }
+});
+
+test("lo script usa un solo config, nessuna funzione pubblicitaria e nessun contenitore GTM", () => {
+  const js = fs.readFileSync("public/consenso.js", "utf8");
+  assert.equal(js.split('gtag("config"').length, 2);
+  assert.doesNotMatch(js, /gtm\.js|GTM-[A-Z0-9]{5,}|user_data"|send_page_view|"granted".*ad_/);
+  for (const k of ["ad_storage", "ad_user_data", "ad_personalization"]) assert.ok(js.includes(`${k}: "denied"`), k);
+});
