@@ -16,8 +16,8 @@ Il titolare del trattamento è **{{TITOLARE}}**. Per qualsiasi domanda sulla pri
 
 ## In breve
 
-- {{NOME_SITO}} **non usa cookie**, né di profilazione né statistici.
-- Non usiamo strumenti esterni di analisi del traffico né pubblicità. Rileviamo solo il numero aggregato di clic sui pulsanti per scaricare gli sfondi, senza cookie o identificatori dei visitatori.
+- {{NOME_SITO}} usa **cookie statistici solo se li accetti**; non usa cookie di profilazione.
+- Per le statistiche, con il tuo consenso, usiamo Google Analytics 4. Non facciamo pubblicità. Contiamo anche, in forma aggregata, i clic sui pulsanti per scaricare gli sfondi, senza cookie o identificatori dei visitatori.
 - Non ti chiediamo di registrarti: raccogliamo direttamente il tuo indirizzo email solo se scegli di iscriverti alla newsletter o se ci scrivi, ad esempio per proporci un videogioco.
 - I caratteri tipografici sono ospitati direttamente sul nostro sito: la tua visita non viene comunicata a Google Fonts.
 
@@ -28,6 +28,22 @@ Il sito è ospitato da **Netlify, Inc.**, che per far funzionare il servizio reg
 **Conteggio dei clic sugli sfondi.** Quando premi **Scarica** nella pagina degli sfondi, il sito invia a una funzione Netlify soltanto l'identificativo dello sfondo scelto. Memorizziamo la data del clic (fuso di Roma) e un codice casuale diverso per ogni clic, non per ogni persona. Nel nostro archivio di conteggio non salviamo IP, user agent, cookie o altri identificatori del visitatore. I conteggi sono mostrati soltanto in forma aggregata, per sfondo e per giorno; non indicano le persone uniche né garantiscono il completamento del download. I dati aggregati vengono conservati finché servono a misurare l'interesse per i premi della community. Restano applicabili i log tecnici gestiti da Netlify, descritti sopra.
 
 La base giuridica è il nostro legittimo interesse a rendere disponibile il sito in modo sicuro (art. 6, par. 1, lett. f del GDPR).
+
+## Statistiche di navigazione (Google Analytics 4)
+
+Solo se premi **Accetta** nel riquadro dei cookie, il sito carica Google Analytics 4, fornito da **Google Ireland Limited**, che tratta i dati per nostro conto come responsabile del trattamento. Prima del consenso, e se rifiuti, il servizio non viene caricato e non riceve nulla.
+
+**A cosa serve.** A sapere quali pagine vengono lette, in quali lingue e da quali siti o campagne arrivano i lettori. La base giuridica è il tuo consenso (art. 6, par. 1, lett. a del GDPR e art. 122 del Codice privacy).
+
+**Quali dati.** Un identificativo casuale del browser, le pagine visitate e la durata della visita, il sito di provenienza, il tipo di dispositivo e di browser, la lingua e l'area geografica approssimativa. Google ricava l'area dall'indirizzo IP e dichiara di non conservare l'IP degli utenti dell'UE. Non inviamo nome o email, ed escludiamo dall'indirizzo delle pagine i parametri che non riguardano le campagne. Non usiamo funzioni pubblicitarie, remarketing o Google Signals.
+
+**Cookie e memoria del browser.** I cookie `_ga` e `_ga_NEVJW1PHM5` distinguono browser e sessioni e durano al massimo 180 giorni. La tua scelta è salvata in *localStorage* con il nome `sc-consenso`: vale 6 mesi, poi te la chiediamo di nuovo. Insieme alla scelta il browser conserva data, pulsante premuto e versione del testo mostrato, per documentarla. Queste informazioni restano sul tuo dispositivo.
+
+**Conservazione e trasferimenti.** I dati riferiti ai singoli browser sono conservati al massimo 14 mesi; i rapporti aggregati possono restare disponibili più a lungo. Google può trattare i dati anche negli Stati Uniti, sulla base del Data Privacy Framework UE-USA. Maggiori informazioni nell'[informativa privacy di Google](https://policies.google.com/privacy).
+
+**Se hai meno di 14 anni.** In Italia puoi dare questo consenso da solo dai 14 anni; in altri Paesi la soglia può arrivare a 16. Se sei più giovane, scegli **Rifiuta**: il sito funziona allo stesso modo. Non ti chiediamo l'età, per non raccogliere altri dati. Se hai già accettato, puoi rifiutare in ogni momento come spiegato qui sotto.
+
+**Come cambiare idea.** Premi **Rivedi le scelte sui cookie** in fondo a ogni pagina. Se rifiuti, gli invii si fermano subito e i cookie statistici vengono cancellati. La revoca non incide sui trattamenti già effettuati.
 
 ## Il tasto "Mi piace"
 
@@ -81,9 +97,11 @@ Gli articoli contengono anche link a fonti esterne: quando li apri, si applicano
 
 ## I tuoi diritti
 
-Puoi chiedere in qualsiasi momento di accedere ai tuoi dati, di correggerli o cancellarli, di limitarne il trattamento o di opporti, scrivendo a **{{EMAIL}}** (articoli 15-22 del GDPR). Tieni presente che l'impronta del "Mi piace" non ci permette di identificarti: per cancellarla basta togliere il "Mi piace" dall'articolo.
+Puoi chiedere in qualsiasi momento di accedere ai tuoi dati, di correggerli o cancellarli, di limitarne il trattamento, di riceverli in un formato leggibile da un computer (portabilità) o di opporti, scrivendo a **{{EMAIL}}** (articoli 15-22 del GDPR). Puoi anche **revocare un consenso** quando vuoi, senza effetti sui trattamenti già svolti. Rispondiamo entro un mese, prorogabile nei casi previsti dal GDPR.
 
-Se ritieni che i tuoi dati siano trattati in modo non conforme, puoi presentare un reclamo al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
+Dare il consenso alle statistiche è facoltativo: se rifiuti, puoi leggere tutto il sito. Le statistiche non ci dicono chi sei: per trovare i dati del tuo browser ci serve il codice contenuto nel cookie `_ga`, che puoi comunicarci nella richiesta. Tieni presente che l'impronta del "Mi piace" non ci permette di identificarti: per cancellarla basta togliere il "Mi piace" dall'articolo.
+
+Se ritieni che i tuoi dati siano trattati in modo non conforme, puoi presentare un reclamo al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it) o all'autorità del Paese UE in cui vivi o lavori.
 
 ## Funzioni personali: ricerca, preferiti e Checkpoint
 
@@ -95,4 +113,4 @@ Puoi togliere ogni articolo dai preferiti, disattivare Checkpoint (cancellando l
 
 ## Modifiche
 
-Se cambieremo il modo in cui trattiamo i dati, ad esempio aggiungendo statistiche o pubblicità, aggiorneremo questa pagina prima di farlo.
+Se cambieremo il modo in cui trattiamo i dati, ad esempio aggiungendo pubblicità, aggiorneremo questa pagina prima di farlo.

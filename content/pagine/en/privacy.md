@@ -16,8 +16,8 @@ The data controller is **{{TITOLARE}}**. For any privacy question you can write 
 
 ## In short
 
-- {{NOME_SITO}} **does not use cookies**, neither for profiling nor for statistics.
-- We do not use third-party traffic analytics or advertising. We only count aggregate clicks on the three wallpaper download buttons, without cookies or visitor identifiers.
+- {{NOME_SITO}} uses **statistics cookies only if you accept them**; it does not use profiling cookies.
+- For statistics, with your consent, we use Google Analytics 4. We do not run advertising. We also count aggregate clicks on the wallpaper download buttons, without cookies or visitor identifiers.
 - We don't ask you to register. We only collect your email address directly if you choose to subscribe to the newsletter or write to us, for example to pitch a game.
 - Our fonts are hosted on our own site: your visit is not shared with Google Fonts.
 
@@ -28,6 +28,22 @@ The site is hosted by **Netlify, Inc.**, which automatically logs some technical
 **Wallpaper click counts.** When you press **Download** on the wallpapers page, a Netlify function receives only the selected wallpaper ID. We store the date (Rome time) and a new random event code for each click, not for each person. Our counting store does not record IP addresses, browser identifiers, cookies or visitor IDs. Results are aggregate counts by wallpaper and day: they do not identify unique visitors or prove a download completed. We retain these aggregate records while they are useful for assessing community rewards. Netlify's technical request logs, described above, are separate.
 
 The legal basis is our legitimate interest in making the site available securely (Art. 6(1)(f) GDPR).
+
+## Visit statistics (Google Analytics 4)
+
+Only if you press **Accept** in the cookie box does the site load Google Analytics 4, provided by **Google Ireland Limited**, which processes the data on our behalf as a data processor. Before you consent, and if you decline, the service is not loaded and receives nothing.
+
+**What it is for.** To know which pages are read, in which languages, and which sites or campaigns readers come from. The legal basis is your consent (Art. 6(1)(a) GDPR and Art. 122 of the Italian Privacy Code).
+
+**Which data.** A random browser identifier, the pages visited and the length of the visit, the referring site, the type of device and browser, the language and the approximate geographic area. Google derives the area from the IP address and states that it does not store the IP addresses of EU users. We do not send names or email addresses, and we remove from page addresses any parameters unrelated to campaigns. We do not use advertising features, remarketing or Google Signals.
+
+**Cookies and browser storage.** The `_ga` and `_ga_NEVJW1PHM5` cookies distinguish browsers and sessions and last no longer than 180 days. Your choice is saved in *localStorage* under the name `sc-consenso`: it is valid for 6 months, then we ask you again. Along with your choice, the browser keeps the date, the button pressed and the version of the text shown, to document it. This information stays on your device.
+
+**Retention and transfers.** Data relating to individual browsers is kept for no more than 14 months; aggregate reports may remain available for longer. Google may also process data in the United States, under the EU-US Data Privacy Framework. More information in [Google's privacy policy](https://policies.google.com/privacy).
+
+**If you are under 16.** In Italy you can give this consent yourself from the age of 14; in other countries the threshold can be as high as 16. If you are younger, choose **Decline**: the site works in the same way. We do not ask your age, so as not to collect more data. If you have already accepted, you can decline at any time as explained below.
+
+**Changing your mind.** Press **Review your cookie choices** at the bottom of any page. If you decline, sending stops immediately and the statistics cookies are deleted. Withdrawing consent does not affect processing already carried out.
 
 ## The "Like" button
 
@@ -81,7 +97,9 @@ Articles also contain links to external sources: when you open them, those sites
 
 ## Your rights
 
-You can ask at any time to access your data, correct or delete it, restrict its processing or object to it, by writing to **{{EMAIL}}** (Articles 15-22 GDPR). Please note that the "Like" fingerprint doesn't allow us to identify you: to delete it, simply remove your "Like" from the article.
+You can ask at any time to access your data, correct or delete it, restrict its processing, receive it in a machine-readable format (portability) or object to its processing, by writing to **{{EMAIL}}** (Articles 15-22 GDPR). You can also **withdraw consent** whenever you like, without affecting processing already carried out. We reply within one month, which may be extended in the cases provided for by the GDPR.
+
+Consenting to statistics is optional: if you decline, you can read the whole site. The statistics do not tell us who you are: to find the data relating to your browser we need the code in the `_ga` cookie, which you can include in your request. Please note that the "Like" fingerprint doesn't allow us to identify you: to delete it, simply remove your "Like" from the article.
 
 If you believe your data is being processed unlawfully, you can lodge a complaint with the Italian data protection authority, the [Garante per la protezione dei dati personali](https://www.garanteprivacy.it), or with the authority in your own country.
 
@@ -95,4 +113,4 @@ You can remove articles from saved items, disable Checkpoint (which clears its h
 
 ## Changes
 
-If we change the way we process data, for example by adding statistics or advertising, we will update this page before doing so.
+If we change the way we process data, for example by adding advertising, we will update this page before doing so.

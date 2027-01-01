@@ -30,6 +30,7 @@ import { srcLocale } from "./strumenti/url-immagini.mjs";
 import { selezionaCarosello, urlImmagineSicuro, TESTI_CAROSELLO, FALLBACK_CAROSELLO, ROTAZIONE_MS } from "./strumenti/carosello-home.mjs";
 import { R, USCITE, SONDAGGI, NEWSLETTER } from "./rubriche.mjs";
 import { TESTI_NAV, renderNavigazione, tastoMenu, selezionaOriginali, pianoHome, ancoreHome, filtraAncore, selezionaRecensioni, selezionaRecensioneHome } from "./strumenti/navigazione.mjs";
+import { idGa4Valido, renderConsenso, renderPreferenze, renderScriptConsenso } from "./strumenti/consenso.mjs";
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname);
 const CONTENUTI = path.join(ROOT, "content", "articoli");
@@ -379,6 +380,9 @@ function vociMenu(l) {
   ];
 }
 
+// Statistiche solo con un ID GA4 valido: con "ga4" vuoto spariscono riquadro, voce nel piede e script.
+const CON_ANALYTICS = idGa4Valido(config.analytics?.ga4);
+
 function pagina({ l, titolo, titoloSeo = "", descrizione, percorso, corpo, tipo = "website", ticker = [], articolo = null, alternative = {}, robots = "index, follow, max-image-preview:large, max-snippet:-1", errore = false }) {
   // Pagine di errore (404): fuori da Google, senza canonical, hreflang né og:url
   if (errore) robots = "noindex, follow";
@@ -400,7 +404,7 @@ function pagina({ l, titolo, titoloSeo = "", descrizione, percorso, corpo, tipo 
   const nastro = ticker.length
     ? `<div class="ticker" aria-label="${esc(t.ultimeNotizie)}"><span class="ticker-etichetta">${esc(t.live)}</span><div class="ticker-finestra"><div class="ticker-nastro">${vociTicker}<span class="ticker-copia" aria-hidden="true">${vociTicker.replace(/<a /g, '<a tabindex="-1" ')}</span></div></div></div>`
     : "";
-  const linkPiede = [`<a href="${P.archivio(l)}">${esc(t.archivio)}</a>`, `<a href="${P.autore(l)}">${esc(config.autore)}</a>`, `<a href="${P.indie(l)}">${esc(U[l].indieTitle)}</a>`, `<a href="${P.uscite(l)}">${esc(R[l].uscite.nome)}</a>`, `<a href="${P.sondaggio(l)}">${esc(R[l].poll.nome)}</a>`, ...pagineDi(l).map((p) => `<a href="${p.url}">${esc(p.menu)}</a>`), `<a href="${P.rss(l)}">${esc(t.feedRss)}</a>`].join("");
+  const linkPiede = [`<a href="${P.archivio(l)}">${esc(t.archivio)}</a>`, `<a href="${P.autore(l)}">${esc(config.autore)}</a>`, `<a href="${P.indie(l)}">${esc(U[l].indieTitle)}</a>`, `<a href="${P.uscite(l)}">${esc(R[l].uscite.nome)}</a>`, `<a href="${P.sondaggio(l)}">${esc(R[l].poll.nome)}</a>`, ...pagineDi(l).map((p) => `<a href="${p.url}">${esc(p.menu)}</a>`), `<a href="${P.rss(l)}">${esc(t.feedRss)}</a>`, ...(CON_ANALYTICS ? [renderPreferenze(l)] : [])].join("");
   return `<!doctype html>
 <html lang="${LINGUE[l].hreflang}">
 <head>
@@ -435,6 +439,7 @@ ${FONT_PRECARICA}<link rel="stylesheet" href="/font.css">
 <body>
 ${CON_BOZZE ? `<div class="banner-anteprima">${esc(t.banner)}</div>` : ""}
 <a class="salta" href="#contenuto">${esc(t.vaiContenuto)}</a>
+${CON_ANALYTICS ? renderConsenso(l, urlPaginaFissa(l, "privacy"), config.privacyAggiornata) : ""}
 <header class="testata">
   <div class="testata-riga">
     ${tastoMenu(l)}
@@ -468,6 +473,7 @@ ${corpo}
 </dialog>
 <script src="/esperienza.js" defer></script>
 <script src="/navigazione.js" defer></script>
+${CON_ANALYTICS ? renderScriptConsenso({ id: config.analytics.ga4, url: config.url, campagne: config.analytics.campagne, errore }) : ""}
 ${percorso === "/sfondi/" ? '<script src="/sfondi-contatore.js" defer></script>' : ""}
 <script>document.addEventListener("click",function(e){document.querySelectorAll("details.lingue[open]").forEach(function(d){if(!d.contains(e.target))d.removeAttribute("open")})});</script>
 </body>
