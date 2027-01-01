@@ -439,7 +439,7 @@ ${FONT_PRECARICA}<link rel="stylesheet" href="/font.css">
 <body>
 ${CON_BOZZE ? `<div class="banner-anteprima">${esc(t.banner)}</div>` : ""}
 <a class="salta" href="#contenuto">${esc(t.vaiContenuto)}</a>
-${CON_ANALYTICS ? renderConsenso(l, urlPaginaFissa(l, "privacy")) : ""}
+${CON_ANALYTICS ? renderConsenso(l, urlPaginaFissa(l, "privacy"), config.privacyAggiornata) : ""}
 <header class="testata">
   <div class="testata-riga">
     ${tastoMenu(l)}

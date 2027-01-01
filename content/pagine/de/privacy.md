@@ -37,9 +37,11 @@ Nur wenn du im Cookie-Fenster auf **Akzeptieren** klickst, lädt die Seite Googl
 
 **Welche Daten.** Eine zufällige Browserkennung, die besuchten Seiten und die Besuchsdauer, die verweisende Website, Geräte- und Browsertyp, Sprache und ungefähre geografische Region. Google leitet die Region aus der IP-Adresse ab und erklärt, IP-Adressen von Nutzern in der EU nicht zu speichern. Wir übermitteln weder Namen noch E-Mail-Adressen und entfernen aus den Seitenadressen alle Parameter, die nicht zu Kampagnen gehören. Werbefunktionen, Remarketing und Google Signals nutzen wir nicht.
 
-**Cookies und Browserspeicher.** Die Cookies `_ga` und `_ga_NEVJW1PHM5` unterscheiden Browser und Sitzungen und sind höchstens 180 Tage gültig. Deine Auswahl wird unter dem Namen `sc-consenso` in *localStorage* gespeichert: Sie gilt 6 Monate, danach fragen wir erneut.
+**Cookies und Browserspeicher.** Die Cookies `_ga` und `_ga_NEVJW1PHM5` unterscheiden Browser und Sitzungen und sind höchstens 180 Tage gültig. Deine Auswahl wird unter dem Namen `sc-consenso` in *localStorage* gespeichert: Sie gilt 6 Monate, danach fragen wir erneut. Zusammen mit der Auswahl speichert der Browser Datum, angeklickte Schaltfläche und Version des angezeigten Textes, um sie zu dokumentieren. Diese Angaben bleiben auf deinem Gerät.
 
 **Speicherdauer und Übermittlung.** Daten zu einzelnen Browsern werden höchstens 14 Monate aufbewahrt; zusammengefasste Berichte können länger verfügbar bleiben. Google kann Daten auch in den USA auf Grundlage des EU-US Data Privacy Framework verarbeiten. Mehr dazu in der [Datenschutzerklärung von Google](https://policies.google.com/privacy).
+
+**Wenn du unter 16 bist.** In Italien kannst du diese Einwilligung ab 14 Jahren selbst erteilen; in anderen Ländern, etwa in Deutschland, liegt die Grenze bei bis zu 16 Jahren. Wenn du jünger bist, wähle **Ablehnen**: Die Seite funktioniert genauso. Wir fragen nicht nach deinem Alter, um keine weiteren Daten zu erheben. Wenn du bereits zugestimmt hast, kannst du jederzeit wie unten beschrieben ablehnen.
 
 **Auswahl ändern.** Klicke unten auf einer beliebigen Seite auf **Cookie-Auswahl überprüfen**. Wenn du ablehnst, endet die Übermittlung sofort und die Statistik-Cookies werden gelöscht. Der Widerruf berührt die bereits erfolgte Verarbeitung nicht.
 
@@ -63,7 +65,9 @@ Die Artikel enthalten außerdem Links zu externen Quellen: Wenn du sie öffnest,
 
 ## Deine Rechte
 
-Du kannst jederzeit Auskunft über deine Daten verlangen, sie berichtigen oder löschen lassen, ihre Verarbeitung einschränken oder ihr widersprechen, indem du an **{{EMAIL}}** schreibst (Art. 15–22 DSGVO). Beachte, dass uns der „Gefällt mir“-Fingerabdruck keine Identifizierung erlaubt: Um ihn zu löschen, nimm einfach dein „Gefällt mir“ beim Artikel zurück.
+Du kannst jederzeit Auskunft über deine Daten verlangen, sie berichtigen oder löschen lassen, ihre Verarbeitung einschränken, sie in einem maschinenlesbaren Format erhalten (Datenübertragbarkeit) oder der Verarbeitung widersprechen, indem du an **{{EMAIL}}** schreibst (Art. 15–22 DSGVO). Du kannst außerdem jederzeit **eine Einwilligung widerrufen**, ohne dass die bisherige Verarbeitung davon berührt wird. Wir antworten innerhalb eines Monats; die DSGVO sieht in bestimmten Fällen eine Verlängerung vor.
+
+Die Einwilligung in Statistiken ist freiwillig: Auch wenn du ablehnst, kannst du die ganze Seite lesen. Die Statistiken verraten uns nicht, wer du bist: Um die Daten deines Browsers zu finden, benötigen wir den Code aus dem Cookie `_ga`, den du uns in deiner Anfrage mitteilen kannst. Beachte, dass uns der „Gefällt mir“-Fingerabdruck keine Identifizierung erlaubt: Um ihn zu löschen, nimm einfach dein „Gefällt mir“ beim Artikel zurück.
 
 Wenn du der Meinung bist, dass deine Daten rechtswidrig verarbeitet werden, kannst du Beschwerde bei der italienischen Datenschutzbehörde, dem [Garante per la protezione dei dati personali](https://www.garanteprivacy.it), oder bei der Aufsichtsbehörde deines Landes einlegen.
 
@@ -77,4 +81,4 @@ Du kannst Artikel aus der Merkliste entfernen, Checkpoint deaktivieren (wodurch 
 
 ## Änderungen
 
-Wenn wir die Art der Datenverarbeitung ändern, zum Beispiel durch Statistiken, Werbung oder einen Newsletter, aktualisieren wir diese Seite vorher.
+Wenn wir die Art der Datenverarbeitung ändern, zum Beispiel durch Werbung oder einen Newsletter, aktualisieren wir diese Seite vorher.

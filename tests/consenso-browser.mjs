@@ -97,6 +97,21 @@ for (const [nome, viewport] of [["desktop", { width: 1366, height: 800 }], ["mob
   });
 }
 
+test("schermo di 320 px: «Rifiuta» e «Accetta» larghi uguali e testo intero in nove lingue", { skip, timeout: 120000 }, async () => {
+  for (const l of LINGUE) {
+    const { ctx, page } = await apri({ viewport: { width: 320, height: 640 } });
+    await page.goto(PROD + home(l));
+    const m = await page.evaluate(() => {
+      const b = [...document.querySelectorAll("[data-consenso-scelta]")];
+      const r = document.querySelector("[data-consenso]").getBoundingClientRect();
+      return { larghezze: b.map((x) => Math.round(x.getBoundingClientRect().width)), tagliati: b.some((x) => x.scrollWidth > x.clientWidth), dentro: r.top >= 0 && r.bottom <= innerHeight };
+    });
+    assert.equal(m.larghezze[0], m.larghezze[1], `${l}: ${JSON.stringify(m)}`);
+    assert.ok(!m.tagliati && m.dentro, `${l}: ${JSON.stringify(m)}`);
+    await ctx.close();
+  }
+});
+
 test("rifiuto e X: nessuna richiesta, scelta ricordata per 6 mesi e poi richiesta di nuovo", { skip, timeout: 60000 }, async () => {
   for (const sel of ['[data-consenso-scelta="no"]', "[data-consenso-chiudi]"]) {
     const { ctx, page, google } = await apri();
@@ -113,6 +128,25 @@ test("rifiuto e X: nessuna richiesta, scelta ricordata per 6 mesi e poi richiest
     await page.reload();
     assert.equal(await page.locator(RIQUADRO).isVisible(), true);
     assert.equal(google.length, 0);
+    await ctx.close();
+  }
+});
+
+test("prova del consenso: data, pulsante e versione del testo, solo nel browser e senza identificativi", { skip, timeout: 60000 }, async () => {
+  for (const [sel, statistiche, azione] of [['[data-consenso-scelta="si"]', true, "accetta"], ['[data-consenso-scelta="no"]', false, "rifiuta"], ["[data-consenso-chiudi]", false, "chiudi"]]) {
+    const { ctx, page, google } = await apri();
+    const inviate = [];
+    page.on("request", (r) => inviate.push(r.url() + (r.postData() || "")));
+    await page.goto(PROD + "/de/");
+    const versione = await page.locator(RIQUADRO).getAttribute("data-versione");
+    assert.match(versione, /^de-\d{4}-\d{2}-\d{2}-[0-9a-f]{10}$/);
+    await page.locator(sel).click();
+    await pausa(page);
+    const voce = await page.evaluate(() => JSON.parse(localStorage["sc-consenso"]));
+    assert.deepEqual(Object.keys(voce).sort(), ["azione", "data", "statistiche", "testo", "v"]);
+    assert.deepEqual([voce.statistiche, voce.azione, voce.testo], [statistiche, azione, versione]);
+    assert.ok(Math.abs(Date.now() - new Date(voce.data)) < 60000);
+    assert.ok(![...inviate, ...google.map(String)].some((u) => decodeURIComponent(u).includes(versione)), "la prova non lascia il browser");
     await ctx.close();
   }
 });

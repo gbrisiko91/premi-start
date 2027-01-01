@@ -6,7 +6,7 @@ import path from "node:path";
 import matter from "gray-matter";
 import config from "../sito.config.mjs";
 import { LINGUE } from "../lingue.mjs";
-import { CONSENSO, idGa4Valido } from "../strumenti/consenso.mjs";
+import { CONSENSO, idGa4Valido, versioneConsenso } from "../strumenti/consenso.mjs";
 
 const CODICI = Object.keys(LINGUE);
 const pagine = fs.readdirSync("dist", { recursive: true }).filter((f) => f.endsWith(".html")).map((f) => path.join("dist", f));
@@ -64,4 +64,26 @@ test("ogni campagna usata nei link del sito è ammessa e nessun valore è fuori 
   for (const f of pagine) for (const m of fs.readFileSync(f, "utf8").matchAll(/utm_campaign=([^"&#\s]+)/g)) usate.add(decodeURIComponent(m[1]));
   assert.ok(usate.has("link-in-bio"));
   for (const c of usate) assert.ok(ammesse.has(c), `Campagna da aggiungere a sito.config.mjs: ${c}`);
+});
+
+test("età del consenso: 14 anni in italiano, 16 nelle altre lingue, nel riquadro e nell'informativa", () => {
+  for (const l of CODICI) {
+    assert.match(CONSENSO[l].eta, l === "it" ? /14/ : /16/, l);
+    assert.ok(CONSENSO[l].eta.includes(CONSENSO[l].rifiuta), `${l}: indica il pulsante per rifiutare`);
+    const { html } = privacy(l);
+    const main = html.slice(html.indexOf("<main"), html.indexOf("</main>"));
+    assert.ok(/14/.test(main) && /16/.test(main) && main.includes(`<strong>${CONSENSO[l].rifiuta}</strong>`), l);
+    assert.ok(html.slice(0, html.indexOf("<main")).includes(`data-versione="${versioneConsenso(l, config.privacyAggiornata)}"`), l);
+  }
+});
+
+test("diritti: portabilità, revoca, termine di un mese, facoltatività e codice _ga in ogni lingua", () => {
+  const attesi = {
+    it: ["portabilità", "revocare un consenso", "entro un mese", "facoltativo"], en: ["portability", "withdraw consent", "within one month", "optional"],
+    de: ["Datenübertragbarkeit", "Einwilligung widerrufen", "eines Monats", "freiwillig"], es: ["portabilidad", "retirar un consentimiento", "un mes", "voluntario"],
+    no: ["dataportabilitet", "trekke tilbake et samtykke", "én måned", "frivillig"], sv: ["dataportabilitet", "återkalla ett samtycke", "en månad", "frivilligt"],
+    fi: ["siirrettävyys", "peruuttaa suostumuksen", "kuukauden kuluessa", "vapaaehtoinen"], ja: ["データポータビリティ", "同意を撤回", "1か月以内", "任意"],
+    ru: ["переносимость", "отозвать согласие", "в течение месяца", "добровольное"],
+  };
+  for (const l of CODICI) for (const t of [...attesi[l], "garanteprivacy.it", "<code>_ga</code>"]) assert.ok(privacy(l).html.includes(t), `${l}: ${t}`);
 });

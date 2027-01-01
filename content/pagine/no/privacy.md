@@ -37,9 +37,11 @@ Bare hvis du trykker **Godta** i ruten om informasjonskapsler, laster nettstedet
 
 **Hvilke data.** En tilfeldig nettleseridentifikator, besøkte sider og besøkets varighet, henvisende nettsted, type enhet og nettleser, språk og omtrentlig geografisk område. Google utleder området fra IP-adressen og oppgir at IP-adressene til brukere i EU ikke lagres. Vi sender ikke navn eller e-post, og vi fjerner parametere som ikke gjelder kampanjer, fra sideadressene. Vi bruker ikke annonsefunksjoner, remarketing eller Google Signals.
 
-**Informasjonskapsler og nettleserlagring.** Informasjonskapslene `_ga` og `_ga_NEVJW1PHM5` skiller mellom nettlesere og økter og varer i høyst 180 dager. Valget ditt lagres i *localStorage* under navnet `sc-consenso`: det gjelder i 6 måneder, deretter spør vi på nytt.
+**Informasjonskapsler og nettleserlagring.** Informasjonskapslene `_ga` og `_ga_NEVJW1PHM5` skiller mellom nettlesere og økter og varer i høyst 180 dager. Valget ditt lagres i *localStorage* under navnet `sc-consenso`: det gjelder i 6 måneder, deretter spør vi på nytt. Sammen med valget lagrer nettleseren dato, hvilken knapp du trykket på og versjonen av teksten som ble vist, for å dokumentere det. Disse opplysningene blir på enheten din.
 
 **Lagringstid og overføring.** Data om enkelte nettlesere lagres i høyst 14 måneder; samlede rapporter kan være tilgjengelige lenger. Google kan også behandle data i USA på grunnlag av EU-US Data Privacy Framework. Mer informasjon i [Googles personvernerklæring](https://policies.google.com/privacy).
+
+**Hvis du er under 16 år.** I Italia kan du gi dette samtykket selv fra du er 14 år; i andre land kan grensen være opptil 16. Er du yngre, velger du **Avslå**: nettstedet fungerer på samme måte. Vi spør ikke om alderen din, for ikke å samle inn flere data. Har du allerede godtatt, kan du når som helst avslå som forklart nedenfor.
 
 **Endre valget.** Trykk **Se over valgene dine for informasjonskapsler** nederst på en hvilken som helst side. Hvis du avslår, stanser sendingen umiddelbart og statistikkinformasjonskapslene slettes. Tilbaketrekkingen påvirker ikke behandling som allerede er utført.
 
@@ -63,7 +65,9 @@ Artiklene inneholder også lenker til eksterne kilder: når du åpner dem, gjeld
 
 ## Rettighetene dine
 
-Du kan når som helst be om innsyn i dataene dine, få dem rettet eller slettet, begrense behandlingen eller protestere mot den, ved å skrive til **{{EMAIL}}** (GDPR art. 15–22). Merk at «Lik»-fingeravtrykket ikke lar oss identifisere deg: for å slette det fjerner du bare «Lik» på artikkelen.
+Du kan når som helst be om innsyn i dataene dine, få dem rettet eller slettet, begrense behandlingen, få dem utlevert i et maskinlesbart format (dataportabilitet) eller protestere mot behandlingen, ved å skrive til **{{EMAIL}}** (GDPR art. 15–22). Du kan også **trekke tilbake et samtykke** når du vil, uten at det påvirker behandling som allerede er utført. Vi svarer innen én måned, med mulighet for forlengelse i tilfellene GDPR åpner for.
+
+Samtykke til statistikk er frivillig: hvis du avslår, kan du fortsatt lese hele nettstedet. Statistikken forteller oss ikke hvem du er: for å finne dataene om nettleseren din trenger vi koden i informasjonskapselen `_ga`, som du kan oppgi i henvendelsen. Merk at «Lik»-fingeravtrykket ikke lar oss identifisere deg: for å slette det fjerner du bare «Lik» på artikkelen.
 
 Mener du at dataene dine behandles i strid med regelverket, kan du klage til det italienske datatilsynet, [Garante per la protezione dei dati personali](https://www.garanteprivacy.it), eller til Datatilsynet i Norge.
 
@@ -77,4 +81,4 @@ Du kan fjerne lagrede artikler, slå av Checkpoint (som sletter historikken), el
 
 ## Endringer
 
-Hvis vi endrer måten vi behandler data på, for eksempel ved å legge til statistikk, reklame eller et nyhetsbrev, oppdaterer vi denne siden før vi gjør det.
+Hvis vi endrer måten vi behandler data på, for eksempel ved å legge til reklame eller et nyhetsbrev, oppdaterer vi denne siden før vi gjør det.

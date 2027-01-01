@@ -37,9 +37,11 @@ Sivusto lataa Google Analytics 4 -palvelun vain, jos painat evästeikkunassa **H
 
 **Mitä tietoja.** Satunnainen selaintunniste, vieraillut sivut ja käynnin kesto, viittaava sivusto, laitteen ja selaimen tyyppi, kieli ja likimääräinen maantieteellinen alue. Google päättelee alueen IP-osoitteesta ja ilmoittaa, ettei se säilytä EU:n käyttäjien IP-osoitteita. Emme lähetä nimiä tai sähköpostiosoitteita, ja poistamme sivujen osoitteista muut kuin kampanjoihin liittyvät parametrit. Emme käytä mainosominaisuuksia, uudelleenmarkkinointia emmekä Google Signals -toimintoa.
 
-**Evästeet ja selaimen muisti.** Evästeet `_ga` ja `_ga_NEVJW1PHM5` erottavat selaimet ja istunnot toisistaan ja ovat voimassa enintään 180 päivää. Valintasi tallennetaan *localStorage*-muistiin nimellä `sc-consenso`: se on voimassa 6 kuukautta, minkä jälkeen kysymme uudelleen.
+**Evästeet ja selaimen muisti.** Evästeet `_ga` ja `_ga_NEVJW1PHM5` erottavat selaimet ja istunnot toisistaan ja ovat voimassa enintään 180 päivää. Valintasi tallennetaan *localStorage*-muistiin nimellä `sc-consenso`: se on voimassa 6 kuukautta, minkä jälkeen kysymme uudelleen. Valinnan yhteyteen selain tallentaa päivämäärän, painetun painikkeen ja näytetyn tekstin version, jotta valinta voidaan dokumentoida. Nämä tiedot pysyvät laitteellasi.
 
 **Säilytys ja siirrot.** Yksittäisiin selaimiin liittyviä tietoja säilytetään enintään 14 kuukautta; koostetut raportit voivat olla saatavilla pidempään. Google voi käsitellä tietoja myös Yhdysvalloissa EU:n ja Yhdysvaltojen Data Privacy Framework -järjestelyn nojalla. Lisätietoja on [Googlen tietosuojakäytännössä](https://policies.google.com/privacy).
+
+**Jos olet alle 16-vuotias.** Italiassa voit antaa tämän suostumuksen itse 14 vuotta täytettyäsi; muissa maissa ikäraja voi olla jopa 16 vuotta. Jos olet nuorempi, valitse **Hylkää**: sivusto toimii samalla tavalla. Emme kysy ikääsi, jotta emme keräisi lisää tietoja. Jos olet jo hyväksynyt, voit hylätä milloin tahansa alla kuvatulla tavalla.
 
 **Mielen muuttaminen.** Paina minkä tahansa sivun alareunassa **Tarkista evästevalintasi**. Jos hylkäät tilastot, lähetys loppuu heti ja tilastoevästeet poistetaan. Peruuttaminen ei vaikuta jo tehtyyn käsittelyyn.
 
@@ -63,7 +65,9 @@ Artikkeleissa on myös linkkejä ulkoisiin lähteisiin: kun avaat ne, sovelletaa
 
 ## Oikeutesi
 
-Voit milloin tahansa pyytää pääsyä tietoihisi, niiden oikaisemista tai poistamista, käsittelyn rajoittamista tai vastustaa käsittelyä kirjoittamalla osoitteeseen **{{EMAIL}}** (GDPR 15–22 artikla). Huomaa, että tykkäyksen sormenjälki ei mahdollista tunnistamistasi: poistaaksesi sen riittää, että perut tykkäyksesi artikkelista.
+Voit milloin tahansa pyytää pääsyä tietoihisi, niiden oikaisemista tai poistamista, käsittelyn rajoittamista tai tietojen saamista koneellisesti luettavassa muodossa (siirrettävyys) sekä vastustaa käsittelyä kirjoittamalla osoitteeseen **{{EMAIL}}** (GDPR 15–22 artikla). Voit myös **peruuttaa suostumuksen** milloin haluat, ilman että se vaikuttaa jo tehtyyn käsittelyyn. Vastaamme kuukauden kuluessa; määräaikaa voidaan jatkaa GDPR:n mukaisissa tapauksissa.
+
+Suostumus tilastointiin on vapaaehtoinen: voit lukea koko sivustoa, vaikka hylkäisit sen. Tilastot eivät kerro meille, kuka olet: selaimesi tietojen löytämiseksi tarvitsemme `_ga`-evästeen koodin, jonka voit ilmoittaa pyynnössäsi. Huomaa, että tykkäyksen sormenjälki ei mahdollista tunnistamistasi: poistaaksesi sen riittää, että perut tykkäyksesi artikkelista.
 
 Jos katsot, että tietojasi käsitellään lainvastaisesti, voit tehdä valituksen Italian tietosuojaviranomaiselle, [Garante per la protezione dei dati personali](https://www.garanteprivacy.it), tai Suomen tietosuojavaltuutetun toimistolle.
 
@@ -77,4 +81,4 @@ Voit poistaa tallennettuja artikkeleita, ottaa Checkpointin pois käytöstä (jo
 
 ## Muutokset
 
-Jos muutamme tapaa, jolla käsittelemme tietoja, esimerkiksi lisäämällä tilastoinnin, mainontaa tai uutiskirjeen, päivitämme tämän sivun ennen muutosta.
+Jos muutamme tapaa, jolla käsittelemme tietoja, esimerkiksi lisäämällä mainontaa tai uutiskirjeen, päivitämme tämän sivun ennen muutosta.

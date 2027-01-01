@@ -37,9 +37,11 @@ Solo se premi **Accetta** nel riquadro dei cookie, il sito carica Google Analyti
 
 **Quali dati.** Un identificativo casuale del browser, le pagine visitate e la durata della visita, il sito di provenienza, il tipo di dispositivo e di browser, la lingua e l'area geografica approssimativa. Google ricava l'area dall'indirizzo IP e dichiara di non conservare l'IP degli utenti dell'UE. Non inviamo nome o email, ed escludiamo dall'indirizzo delle pagine i parametri che non riguardano le campagne. Non usiamo funzioni pubblicitarie, remarketing o Google Signals.
 
-**Cookie e memoria del browser.** I cookie `_ga` e `_ga_NEVJW1PHM5` distinguono browser e sessioni e durano al massimo 180 giorni. La tua scelta è salvata in *localStorage* con il nome `sc-consenso`: vale 6 mesi, poi te la chiediamo di nuovo.
+**Cookie e memoria del browser.** I cookie `_ga` e `_ga_NEVJW1PHM5` distinguono browser e sessioni e durano al massimo 180 giorni. La tua scelta è salvata in *localStorage* con il nome `sc-consenso`: vale 6 mesi, poi te la chiediamo di nuovo. Insieme alla scelta il browser conserva data, pulsante premuto e versione del testo mostrato, per documentarla. Queste informazioni restano sul tuo dispositivo.
 
 **Conservazione e trasferimenti.** I dati riferiti ai singoli browser sono conservati al massimo 14 mesi; i rapporti aggregati possono restare disponibili più a lungo. Google può trattare i dati anche negli Stati Uniti, sulla base del Data Privacy Framework UE-USA. Maggiori informazioni nell'[informativa privacy di Google](https://policies.google.com/privacy).
+
+**Se hai meno di 14 anni.** In Italia puoi dare questo consenso da solo dai 14 anni; in altri Paesi la soglia può arrivare a 16. Se sei più giovane, scegli **Rifiuta**: il sito funziona allo stesso modo. Non ti chiediamo l'età, per non raccogliere altri dati. Se hai già accettato, puoi rifiutare in ogni momento come spiegato qui sotto.
 
 **Come cambiare idea.** Premi **Rivedi le scelte sui cookie** in fondo a ogni pagina. Se rifiuti, gli invii si fermano subito e i cookie statistici vengono cancellati. La revoca non incide sui trattamenti già effettuati.
 
@@ -95,9 +97,11 @@ Gli articoli contengono anche link a fonti esterne: quando li apri, si applicano
 
 ## I tuoi diritti
 
-Puoi chiedere in qualsiasi momento di accedere ai tuoi dati, di correggerli o cancellarli, di limitarne il trattamento o di opporti, scrivendo a **{{EMAIL}}** (articoli 15-22 del GDPR). Tieni presente che l'impronta del "Mi piace" non ci permette di identificarti: per cancellarla basta togliere il "Mi piace" dall'articolo.
+Puoi chiedere in qualsiasi momento di accedere ai tuoi dati, di correggerli o cancellarli, di limitarne il trattamento, di riceverli in un formato leggibile da un computer (portabilità) o di opporti, scrivendo a **{{EMAIL}}** (articoli 15-22 del GDPR). Puoi anche **revocare un consenso** quando vuoi, senza effetti sui trattamenti già svolti. Rispondiamo entro un mese, prorogabile nei casi previsti dal GDPR.
 
-Se ritieni che i tuoi dati siano trattati in modo non conforme, puoi presentare un reclamo al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it).
+Dare il consenso alle statistiche è facoltativo: se rifiuti, puoi leggere tutto il sito. Le statistiche non ci dicono chi sei: per trovare i dati del tuo browser ci serve il codice contenuto nel cookie `_ga`, che puoi comunicarci nella richiesta. Tieni presente che l'impronta del "Mi piace" non ci permette di identificarti: per cancellarla basta togliere il "Mi piace" dall'articolo.
+
+Se ritieni che i tuoi dati siano trattati in modo non conforme, puoi presentare un reclamo al [Garante per la protezione dei dati personali](https://www.garanteprivacy.it) o all'autorità del Paese UE in cui vivi o lavori.
 
 ## Funzioni personali: ricerca, preferiti e Checkpoint
 
@@ -109,4 +113,4 @@ Puoi togliere ogni articolo dai preferiti, disattivare Checkpoint (cancellando l
 
 ## Modifiche
 
-Se cambieremo il modo in cui trattiamo i dati, ad esempio aggiungendo statistiche o pubblicità, aggiorneremo questa pagina prima di farlo.
+Se cambieremo il modo in cui trattiamo i dati, ad esempio aggiungendo pubblicità, aggiorneremo questa pagina prima di farlo.

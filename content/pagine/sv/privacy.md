@@ -37,9 +37,11 @@ Bara om du trycker på **Godkänn** i kakrutan laddar sajten Google Analytics 4 
 
 **Vilka uppgifter.** En slumpmässig webbläsaridentifierare, besökta sidor och besökets längd, hänvisande sajt, typ av enhet och webbläsare, språk och ungefärligt geografiskt område. Google härleder området från IP-adressen och uppger att IP-adresser från användare i EU inte sparas. Vi skickar inte namn eller e-post och tar bort parametrar som inte rör kampanjer från sidadresserna. Vi använder inte annonsfunktioner, remarketing eller Google Signals.
 
-**Kakor och webbläsarens lagring.** Kakorna `_ga` och `_ga_NEVJW1PHM5` skiljer mellan webbläsare och sessioner och gäller i högst 180 dagar. Ditt val sparas i *localStorage* under namnet `sc-consenso`: det gäller i 6 månader, sedan frågar vi igen.
+**Kakor och webbläsarens lagring.** Kakorna `_ga` och `_ga_NEVJW1PHM5` skiljer mellan webbläsare och sessioner och gäller i högst 180 dagar. Ditt val sparas i *localStorage* under namnet `sc-consenso`: det gäller i 6 månader, sedan frågar vi igen. Tillsammans med valet sparar webbläsaren datum, vilken knapp du tryckte på och versionen av texten som visades, för att dokumentera det. Uppgifterna stannar på din enhet.
 
 **Lagringstid och överföring.** Uppgifter om enskilda webbläsare sparas i högst 14 månader; sammanställda rapporter kan finnas kvar längre. Google kan även behandla uppgifter i USA med stöd av EU-US Data Privacy Framework. Mer information finns i [Googles integritetspolicy](https://policies.google.com/privacy).
+
+**Om du är under 16 år.** I Italien kan du själv lämna detta samtycke från 14 års ålder; i andra länder kan gränsen vara upp till 16. Om du är yngre väljer du **Neka**: sajten fungerar på samma sätt. Vi frågar inte efter din ålder, för att inte samla in fler uppgifter. Om du redan har godkänt kan du när som helst neka enligt beskrivningen nedan.
 
 **Ändra dig.** Tryck på **Se över dina val för kakor** längst ned på valfri sida. Om du nekar upphör sändningen genast och statistikkakorna raderas. Återkallelsen påverkar inte behandling som redan har utförts.
 
@@ -63,7 +65,9 @@ Artiklarna innehåller även länkar till externa källor: när du öppnar dem g
 
 ## Dina rättigheter
 
-Du kan när som helst begära tillgång till dina uppgifter, få dem rättade eller raderade, begränsa behandlingen eller invända mot den genom att skriva till **{{EMAIL}}** (artiklarna 15–22 i GDPR). Observera att fingeravtrycket för ”Gilla” inte låter oss identifiera dig: för att radera det tar du bara bort din ”Gilla” från artikeln.
+Du kan när som helst begära tillgång till dina uppgifter, få dem rättade eller raderade, begränsa behandlingen, få ut dem i ett maskinläsbart format (dataportabilitet) eller invända mot behandlingen genom att skriva till **{{EMAIL}}** (artiklarna 15–22 i GDPR). Du kan också **återkalla ett samtycke** när du vill, utan att det påverkar behandling som redan har utförts. Vi svarar inom en månad, med möjlighet till förlängning i de fall GDPR anger.
+
+Samtycke till statistik är frivilligt: om du nekar kan du ändå läsa hela sajten. Statistiken berättar inte för oss vem du är: för att hitta uppgifterna om din webbläsare behöver vi koden i kakan `_ga`, som du kan uppge i din begäran. Observera att fingeravtrycket för ”Gilla” inte låter oss identifiera dig: för att radera det tar du bara bort din ”Gilla” från artikeln.
 
 Om du anser att dina uppgifter behandlas felaktigt kan du lämna klagomål till den italienska dataskyddsmyndigheten, [Garante per la protezione dei dati personali](https://www.garanteprivacy.it), eller till Integritetsskyddsmyndigheten (IMY) i Sverige.
 
@@ -77,4 +81,4 @@ Du kan ta bort sparade artiklar, inaktivera Checkpoint (vilket raderar historike
 
 ## Ändringar
 
-Om vi ändrar hur vi behandlar uppgifter, till exempel genom att lägga till statistik, reklam eller ett nyhetsbrev, uppdaterar vi den här sidan innan vi gör det.
+Om vi ändrar hur vi behandlar uppgifter, till exempel genom att lägga till reklam eller ett nyhetsbrev, uppdaterar vi den här sidan innan vi gör det.

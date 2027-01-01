@@ -16,7 +16,7 @@ export default {
     "agostino-di-carlo": { nome: "Agostino Di Carlo" },
   },
   emailContatto: "redazione@soffiacartuccia.it",
-  privacyAggiornata: "2026-12-30",
+  privacyAggiornata: "2027-01-01",
   // Newsletter "Il Soffio della settimana".
   // Se "azione" è vuoto, le iscrizioni arrivano nel pannello di Netlify (Forms → newsletter).
   // Se usi un servizio di newsletter (es. Brevo), incolla qui l'indirizzo del suo modulo di iscrizione

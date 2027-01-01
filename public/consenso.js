@@ -27,8 +27,10 @@
     scadenza.setMonth(scadenza.getMonth() + MESI);
     return data <= new Date() && new Date() < scadenza ? voce.statistiche : null;
   }
-  function scrivi(statistiche) {
-    memoria = { v: VERSIONE, statistiche, data: new Date().toISOString() };
+  // Prova della scelta (art. 7.1 GDPR): quando, con quale pulsante e davanti a quale testo. Resta solo in questo
+  // browser: nessun registro sul server, che richiederebbe un nuovo identificativo del lettore.
+  function scrivi(statistiche, azione) {
+    memoria = { v: VERSIONE, statistiche, data: new Date().toISOString(), azione, testo: riquadro.dataset.versione };
     try { localStorage.setItem(CHIAVE, JSON.stringify(memoria)); } catch { /* vale solo per questa pagina */ }
   }
 
@@ -116,16 +118,16 @@
     if (scelta === true) attiva(); else disattiva();
     return scelta;
   }
-  function scegli(statistiche) {
-    scrivi(statistiche);
+  function scegli(statistiche, azione) {
+    scrivi(statistiche, azione);
     applica();
     nascondi();
   }
 
   for (const b of riquadro.querySelectorAll("[data-consenso-scelta]"))
-    b.addEventListener("click", () => scegli(b.dataset.consensoScelta === "si"));
+    b.addEventListener("click", () => (b.dataset.consensoScelta === "si" ? scegli(true, "accetta") : scegli(false, "rifiuta")));
   // La X mantiene l'impostazione predefinita (nessun cookie statistico) o, se si riapre il riquadro, la scelta già fatta.
-  chiudi.addEventListener("click", () => { if (leggi() === null) scegli(false); else nascondi(); });
+  chiudi.addEventListener("click", () => { if (leggi() === null) scegli(false, "chiudi"); else nascondi(); });
   apri.hidden = false;
   apri.addEventListener("click", () => mostra(true));
 

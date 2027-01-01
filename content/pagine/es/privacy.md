@@ -37,9 +37,11 @@ Solo si pulsas **Aceptar** en el aviso de cookies, el sitio carga Google Analyti
 
 **Qué datos.** Un identificador aleatorio del navegador, las páginas visitadas y la duración de la visita, el sitio de procedencia, el tipo de dispositivo y navegador, el idioma y la zona geográfica aproximada. Google obtiene la zona a partir de la dirección IP y declara que no conserva la IP de los usuarios de la UE. No enviamos nombres ni correos, y eliminamos de la dirección de las páginas los parámetros ajenos a las campañas. No usamos funciones publicitarias, remarketing ni Google Signals.
 
-**Cookies y memoria del navegador.** Las cookies `_ga` y `_ga_NEVJW1PHM5` distinguen navegadores y sesiones y duran como máximo 180 días. Tu elección se guarda en *localStorage* con el nombre `sc-consenso`: es válida durante 6 meses y después volvemos a preguntarte.
+**Cookies y memoria del navegador.** Las cookies `_ga` y `_ga_NEVJW1PHM5` distinguen navegadores y sesiones y duran como máximo 180 días. Tu elección se guarda en *localStorage* con el nombre `sc-consenso`: es válida durante 6 meses y después volvemos a preguntarte. Junto con la elección, el navegador guarda la fecha, el botón pulsado y la versión del texto mostrado, para documentarla. Esta información permanece en tu dispositivo.
 
 **Conservación y transferencias.** Los datos de cada navegador se conservan como máximo 14 meses; los informes agregados pueden seguir disponibles más tiempo. Google también puede tratar datos en Estados Unidos en virtud del Marco de Privacidad de Datos UE-EE. UU. Más información en la [política de privacidad de Google](https://policies.google.com/privacy).
+
+**Si tienes menos de 16 años.** En Italia puedes dar este consentimiento por tu cuenta a partir de los 14 años; en otros países el límite puede llegar a los 16. Si eres más joven, elige **Rechazar**: el sitio funciona igual. No te preguntamos la edad para no recoger más datos. Si ya has aceptado, puedes rechazar en cualquier momento como se explica a continuación.
 
 **Cómo cambiar de opinión.** Pulsa **Revisar tus opciones de cookies** al final de cualquier página. Si rechazas, los envíos se detienen de inmediato y se borran las cookies estadísticas. La retirada no afecta a los tratamientos ya realizados.
 
@@ -63,7 +65,9 @@ Los artículos también contienen enlaces a fuentes externas: cuando los abres, 
 
 ## Tus derechos
 
-Puedes solicitar en cualquier momento el acceso a tus datos, su rectificación o supresión, la limitación de su tratamiento u oponerte a él, escribiendo a **{{EMAIL}}** (artículos 15 a 22 del RGPD). Ten en cuenta que la huella del "Me gusta" no nos permite identificarte: para borrarla basta con quitar tu "Me gusta" del artículo.
+Puedes solicitar en cualquier momento el acceso a tus datos, su rectificación o supresión, la limitación de su tratamiento, recibirlos en un formato de lectura mecánica (portabilidad) u oponerte al tratamiento, escribiendo a **{{EMAIL}}** (artículos 15 a 22 del RGPD). También puedes **retirar un consentimiento** cuando quieras, sin que ello afecte a los tratamientos ya realizados. Respondemos en el plazo de un mes, prorrogable en los casos previstos por el RGPD.
+
+El consentimiento para las estadísticas es voluntario: si lo rechazas, puedes leer todo el sitio. Las estadísticas no nos dicen quién eres: para encontrar los datos de tu navegador necesitamos el código de la cookie `_ga`, que puedes indicarnos en tu solicitud. Ten en cuenta que la huella del "Me gusta" no nos permite identificarte: para borrarla basta con quitar tu "Me gusta" del artículo.
 
 Si consideras que tus datos se tratan de forma ilícita, puedes presentar una reclamación ante la autoridad italiana de protección de datos, el [Garante per la protezione dei dati personali](https://www.garanteprivacy.it), o ante la autoridad de tu país (en España, la Agencia Española de Protección de Datos).
 
@@ -77,4 +81,4 @@ Puedes quitar artículos de guardados, desactivar Checkpoint (lo que borra su hi
 
 ## Cambios
 
-Si cambiamos la forma en que tratamos los datos, por ejemplo añadiendo estadísticas, publicidad o un boletín, actualizaremos esta página antes de hacerlo.
+Si cambiamos la forma en que tratamos los datos, por ejemplo añadiendo publicidad o un boletín, actualizaremos esta página antes de hacerlo.
