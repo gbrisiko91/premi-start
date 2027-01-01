@@ -243,5 +243,35 @@
     "asset": [
       "https://skewbitgames.com/paradox/img/og.jpg"
     ]
+  },
+  {
+    "id": "monkeyforge-bust-em-remastered",
+    "stato": "attiva",
+    "titolare": "MonkeyForge Games EOOD",
+    "evidenza": "registro-privato:L-019",
+    "data": "2027-01-01",
+    "scadenza": null,
+    "ambiti": [
+      "sito",
+      "anteprime",
+      "social"
+    ],
+    "lingue": [
+      "it",
+      "en",
+      "de",
+      "es",
+      "no",
+      "sv",
+      "fi",
+      "ja",
+      "ru"
+    ],
+    "asset": [
+      "https://soffiacartuccia.it/img/articoli/bust-em-remastered/bust-em-remastered-copertina.webp",
+      "https://soffiacartuccia.it/img/articoli/bust-em-remastered/bust-em-remastered-copertina.jpg",
+      "/img/articoli/bust-em-remastered/bust-em-remastered-original-livello-5.webp",
+      "/img/articoli/bust-em-remastered/bust-em-remastered-remastered-livello-5-sabbia.webp"
+    ]
   }
 ]
